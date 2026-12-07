@@ -1,0 +1,430 @@
+
+========================================================================================
+0. PROBLEM FORMULATION, HYPOTHESES, UNIVERSE & SAMPLE
+========================================================================================
+Problem : what does official data say about the case for, and design of, an MLI framework for responsible
+          domestic firearms manufacturing - illicit supply, enforcement, industrial base, technology transfer?
+H1: unlicensed arms > 90% of arms seized.          H2: illicit-arms seizure intensity differs by region.
+H3: 2019 Arms Act cases correlate with 2023 unlicensed seizures.   H4: seizures unchanged 2021-2023.
+H5: licence status of seized arms independent of source (NE insurgents vs others).
+Universe: all States/UTs; sample = 35 harmonised units (J&K+Ladakh, DNH+DD combined); State-year panel 2021-23.
+
+========================================================================================
+1. DATA ACQUISITION & EXPLORATION (CSV + free text -> JSON)
+========================================================================================
+--- seizures 2021: (39, 12); header style: 'nsed - Arms - Col. (3)'
+--- seizures 2022: (39, 12); header style: 'orists - Licensed Arms'
+--- seizures 2023: (39, 12); header style: 'sed - Arms - ( Col. 3)'
+--- Arms Act cases 2019: (39, 8) 
+   sl               unit   CR  CCS  CON  PAR  PCS  PCV
+0  1     Andhra Pradesh   48   35    0   77   74    0
+1  2  Arunachal Pradesh   30   15    0   21   17    0
+2  3              Assam  304  279   11  617  354   11
+--- defence production:
+                                Year  2017-18  2018-19  2019-20  2020-21  2021-22
+Value of Production (in Rs. Crores)    78820    81120    79071    84643    94846
+--- FDI approvals (free text):
+    S. NO.         NAME OF THE INDIAN COMPANY             NAME OF THE JV COMPANY        PROPOSED FOREIGN INVESTMENT  \
+0       1  M/s. Hats Off Helicopters Trai...              M/s. CAE Inc., Canada  Post Facto Approval for the is...   
+1       2  M/s. Ideaforge Technology (P) ...                     NRI Investment                             17.04%   
+2       3  M/s. Punj Lloyd Ltd. (PLL), da...             FII and NRI Investment  Foreign Shareholder NRI IPO Al...   
+3       4  M/s. Quest Global Mfg. (P) Ltd...  Aequs Mfg. Investment (P) Ltd....       FDI 49% from existing 17.29%   
+4       5  M/s Fokker Elmo Sasmos Interco...         Fokker Elmo BV Netherlands                            FDI 49%   
+5       6  M/s Star Wire (I) Ltd., dated ...        M/s Aubert and Duval France                             FDI 5%   
+6  TOTAL:                             TOTAL:                             TOTAL:                             TOTAL:   
+
+   AMOUNT INVOLVED  
+0  Rs. 37.82 Crore  
+1              NaN  
+2              NaN  
+3     Rs. 40 Crore  
+4      Rs. 6 Crore  
+5  Rs. 12.28 Crore  
+6   Rs. 96.1 Crore  
+  [json saved] data/processed/topic1_fdi_semistructured.json
+parsed & flattened FDI JSON:
+                      company approval_date       partner.country investment.route investment.stake_pct_mentioned  \
+0  Hats Off Helicopters T...    2014-08-21                Canada     Equity issue                         []       
+1  Ideaforge Technology (...    2014-09-30  Not stated (NRI/FII)     Equity issue                    [17.04]       
+2      Punj Lloyd Ltd. (PLL)    2014-09-30  Not stated (NRI/FII)          NRI/FII        [22.79, 2.52, 7.68]       
+3  Quest Global Mfg. (P) ...    2014-10-27             Mauritius              FDI              [49.0, 17.29]       
+4  Fokker Elmo Sasmos Int...    2014-12-10           Netherlands              FDI                     [49.0]       
+5         Star Wire (I) Ltd.    2015-01-13                France              FDI                      [5.0]       
+
+   investment.amount_crore  
+0                    37.82  
+1                      NaN  
+2                      NaN  
+3                    40.00  
+4                     6.00  
+5                    12.28  
+
+========================================================================================
+2. VERACITY AUDIT
+========================================================================================
+  [PASS] 2021: arms & ammunition components add to totals 
+  [PASS] 2021: State/UT rows add to All-India total arms (84,623)
+  [PASS] 2021: serial numbers unique 
+  [PASS] 2022: arms & ammunition components add to totals 
+  [PASS] 2022: State/UT rows add to All-India total arms (104,390)
+  [FLAG] 2022: serial numbers unique -> Sl. No. '1' used for ['Andhra Pradesh', 'Madhya Pradesh'] (source typo; rows
+      keyed by name)
+  [PASS] 2023: arms & ammunition components add to totals 
+  [PASS] 2023: State/UT rows add to All-India total arms (82,756)
+  [PASS] 2023: serial numbers unique 
+  [FLAG] 2019: charge-sheeted <= registered -> ['Meghalaya', 'Uttar Pradesh', 'Dadra & Nagar Haveli']: charge-sheets
+      include earlier-year cases (rate capped at 100%)
+  [PASS] 2019: rows add to All-India cases 
+  [PASS] FDI: parsed amounts reproduce published total (Rs 96.1 crore) 
+  [json saved] outputs/topic1/veracity_audit.json
+
+========================================================================================
+3a. ENTITY / CONFLICT RESOLUTION & MULTI-SOURCE INTEGRATION
+========================================================================================
+2019 lists 'Dadra & Nagar Haveli' and 'Daman & Diu' separately -> summed; 2019 J&K includes Ladakh -> J&K and Ladakh
+    combined in every year (coarser common geography).
+units: seizures 35, cases 35; unmatched: []
+integrated master: (35, 13); missing cells:
+illicit_share_2023       4
+ne_share_2023            4
+ne_share_2021            4
+ammo_per_arm_2021        4
+chargesheet_rate_2019    2
+conviction_proxy_2019    2
+
+========================================================================================
+3b. MISSING VALUES - Mean, Median, k-NN, Regression (masking experiment, log scale)
+========================================================================================
+21 of 140 known cells hidden (seeded) and re-imputed:
+                method  RMSE   MAE
+Regression (iterative) 0.954 0.584
+            k-NN (k=5) 1.079 0.774
+                  Mean 3.186 2.775
+                Median 3.198 2.786
+genuine gaps in the conviction proxy (imputed inside models only):
+              mean  median  k-NN
+state                          
+Lakshadweep  23.2    11.9  27.3
+Sikkim       23.2    11.9  27.3
+  [figure saved] outputs/topic1/figures/t1_01_imputation_comparison.png
+
+========================================================================================
+3c. OUTLIERS - Z-score and Tukey fences, raw vs log scale
+========================================================================================
+                     variable  n         |z|>3                         |z|>2        Tukey fences  \
+   Unlicensed arms 2023 (raw) 35 Uttar Pradesh Madhya Pradesh, Uttar Pradesh [-2,743.0, 4,605.0]   
+   Unlicensed arms 2023 (log) 35             -                             -        [-4.8, 14.9]   
+    Arms Act cases 2019 (raw) 35 Uttar Pradesh Madhya Pradesh, Uttar Pradesh [-1,624.5, 2,747.5]   
+    Arms Act cases 2019 (log) 35             -                 Uttar Pradesh        [-3.6, 13.4]   
+Conviction proxy % 2019 (raw) 33     Meghalaya                     Meghalaya       [-55.7, 92.8]   
+Conviction proxy % 2019 (log) 33             -                             -         [-5.5, 9.1]   
+
+                                  Tukey outliers  
+Bihar, Madhya Pradesh, Maharashtra, Rajasthan...  
+                                               -  
+Bihar, Delhi, Madhya Pradesh, Rajasthan, Utta...  
+                                               -  
+                                       Meghalaya  
+                                               -  
+Raw-scale outliers vanish on the log scale -> scale effects of large States, kept.
+  [figure saved] outputs/topic1/figures/t1_02_outliers.png
+
+========================================================================================
+3d. NOISE SMOOTHING BY BINNING (ammunition per seized arm, 2021)
+========================================================================================
+                                 bin    raw  by_bin_mean  by_bin_median
+state                                                                  
+Puducherry                        Q1   0.00         0.25           0.21
+Chhattisgarh                      Q1   0.11         0.25           0.21
+Madhya Pradesh                    Q1   0.16         0.25           0.21
+Uttar Pradesh                     Q1   0.19         0.25           0.21
+Himachal Pradesh                  Q1   0.23         0.25           0.21
+Tamil Nadu                        Q1   0.41         0.25           0.21
+Maharashtra                       Q1   0.43         0.25           0.21
+Tripura                           Q1   0.48         0.25           0.21
+Uttarakhand                       Q2   0.49         1.02           0.97
+Rajasthan                         Q2   0.57         1.02           0.97
+Telangana                         Q2   0.69         1.02           0.97
+Karnataka                         Q2   0.73         1.02           0.97
+Andhra Pradesh                    Q2   1.21         1.02           0.97
+Haryana                           Q2   1.44         1.02           0.97
+Odisha                            Q2   1.53         1.02           0.97
+Gujarat                           Q2   1.54         1.02           0.97
+West Bengal                       Q3   2.17         3.03           2.50
+Goa                               Q3   2.25         3.03           2.50
+Arunachal Pradesh                 Q3   2.38         3.03           2.50
+Chandigarh                        Q3   2.50         3.03           2.50
+Delhi                             Q3   2.64         3.03           2.50
+Bihar                             Q3   2.68         3.03           2.50
+Jharkhand                         Q3   6.58         3.03           2.50
+Punjab                            Q4   6.61        16.99          12.97
+Mizoram                           Q4   7.36        16.99          12.97
+Assam                             Q4   8.09        16.99          12.97
+Kerala                            Q4  10.09        16.99          12.97
+Manipur                           Q4  15.85        16.99          12.97
+Nagaland                          Q4  18.11        16.99          12.97
+Jammu and Kashmir (incl. Ladakh)  Q4  33.38        16.99          12.97
+Meghalaya                         Q4  36.44        16.99          12.97
+
+========================================================================================
+3e. REDUNDANCY - Pearson r and chi-square
+========================================================================================
+Most correlated attribute pairs:
+     attribute A           attribute B     r
+arms_cases_2019 persons_arrested_2019 0.990
+  unl_arms_2021         unl_arms_2022 0.984
+  unl_arms_2022         unl_arms_2023 0.974
+  unl_arms_2021         unl_arms_2023 0.973
+  unl_arms_2023       arms_cases_2019 0.962
+  unl_arms_2021       arms_cases_2019 0.955
+  unl_arms_2022       arms_cases_2019 0.952
+  unl_arms_2021 persons_arrested_2019 0.950
+-> cases vs persons arrested r = 0.99 (keep cases); yearly seizures collinear (2021 is enough as a model input).
+  [figure saved] outputs/topic1/figures/t1_03_correlation_heatmap.png
+               Licensed  Unlicensed
+NE insurgents       129        3342
+Others             2024       77261
+H5 source x licence status (2023): chi2 = 17.32, dof = 1, p = 3.17e-05, Cramer's V = 0.014; 0% of expected counts < 5
+
+========================================================================================
+3f. LEAKAGE-FREE PIPELINE - 2019/2021 information -> 2023 hot-spots (temporal hold-out)
+========================================================================================
+target: unlicensed arms 2023 > median (323); classes [18 17]
+                                                 setup  balanced_accuracy    sd
+Leakage-free Pipeline (preprocessing inside each fold)              0.869 0.126
+       Leakage-free Pipeline - decision tree (depth 2)              0.785 0.142
+                          Baseline: 2021 seizures only              0.900 0.115
+    LEAKY: imputer/scaler fitted on all rows before CV              0.868 0.121
+                LEAKY: target-derived feature included              0.901 0.100
+-> 2021 seizures alone almost determine 2023: hot-spots are persistent, so leakage adds little here.
+
+========================================================================================
+4a. OUTLIER-ROBUST NORMALISATION
+========================================================================================
+mean 2,303, SD 5,511 | median 323, IQR 1,837
+                                    raw  z_score  robust  robust_on_log
+state                                                                  
+Andaman and Nicobar Islands           0    -0.42   -0.18          -1.18
+Mizoram                              12    -0.42   -0.17          -0.65
+Jammu and Kashmir (incl. Ladakh)    323    -0.36    0.00           0.00
+Uttarakhand                        2003    -0.05    0.91           0.37
+Rajasthan                          7577     0.96    3.95           0.64
+Madhya Pradesh                    13891     2.10    7.39           0.76
+Uttar Pradesh                     30099     5.04   16.21           0.92
+
+========================================================================================
+4b. PCA -> Illicit Supply Pressure Index
+========================================================================================
+explained variance %: {'PC1': 34.3, 'PC2': 19.7, 'PC3': 14.9, 'PC4': 13.1, 'PC5': 7.9, 'PC6': 5.8, 'PC7': 4.1, 'PC8':
+    0.3} -> 6 PCs keep 90%
+                        PC1   PC2
+unl_arms_2023          0.50  0.36
+arms_cases_2019        0.51  0.31
+chargesheet_rate_2019  0.19  0.02
+conviction_proxy_2019 -0.13  0.58
+illicit_share_2023     0.33  0.22
+ne_share_2023         -0.43  0.33
+ammo_per_arm_2021     -0.32  0.47
+growth_21_23           0.21 -0.25 
+Illicit Supply Pressure Index, top 8:
+ state
+Uttar Pradesh     2.48
+Madhya Pradesh    2.48
+Maharashtra       2.08
+Rajasthan         2.00
+Uttarakhand       1.84
+Haryana           1.72
+Bihar             1.63
+Chhattisgarh      1.61
+  [figure saved] outputs/topic1/figures/t1_04_pca.png
+
+========================================================================================
+4c. HAAR WAVELETS - each State's 8-component seizure profile (2^3, no padding)
+========================================================================================
+ coefficients_kept compression  energy_retained_%  mean_RMSE  max_RMSE
+                 1       8.0:1             58.453      2.064     3.999
+                 2       4.0:1             84.061      1.141     3.046
+                 3       2.7:1             94.215      0.685     2.354
+                 4       2.0:1             97.526      0.410     1.562
+                 8       1.0:1            100.000      0.000     0.000
+  [figure saved] outputs/topic1/figures/t1_05_haar_wavelet.png
+
+========================================================================================
+4d. NUMEROSITY - parametric regression
+========================================================================================
+     fy  value_cr  t
+2017-18   78820.0  0
+2018-19   81120.0  1
+2019-20   79071.0  2
+2020-21   84643.0  3
+2021-22   94846.0  4
+production: log-linear growth 4.21%/yr, R^2 = 0.723; CAGR 4.74% (5 values -> 2 parameters)
+log(unlicensed 2023) = 0.11 + 1.024 log(cases 2019), R^2 = 0.883, n = 31
+
+========================================================================================
+4e. k-MEANS - State typology for a phased roll-out
+========================================================================================
+excluded (< 20 unlicensed arms seized in 2023, shares unstable): ['Andaman and Nicobar Islands', 'Dadra and Nagar Haveli
+    and Daman and Diu', 'Goa', 'Himachal Pradesh', 'Lakshadweep', 'Meghalaya', 'Mizoram', 'Puducherry', 'Sikkim',
+    'Tripura']
+silhouette by k: {3: 0.448, 4: 0.402, 5: 0.288, 6: 0.306} -> k = 3
+   unl_arms_2023  illicit_share_2023  ne_share_2023  conviction_proxy_2019  chargesheet_rate_2019   n  \
+0            7.4                98.9            0.0                   12.9                   89.5  19   
+1            5.8                99.4           84.6                    0.6                   64.6   1   
+2            5.8                99.7           18.7                   26.1                   73.7   5   
+
+                                                                 members  
+0  Andhra Pradesh, Assam, Bihar, Chandigarh, Delhi, Gujarat, Haryana,...  
+1                                             Jammu and Kashmir + Ladakh  
+2          Arunachal Pradesh, Chhattisgarh, Jharkhand, Manipur, Nagaland  
+
+========================================================================================
+4f. STRATIFIED SAMPLING (State-year panel, by region)
+========================================================================================
+n = 43 of 105
+                 population  stratified  simple_random
+region                                                
+Central               0.114       0.116          0.093
+East                  0.114       0.116          0.047
+North                 0.200       0.186          0.209
+North-East            0.229       0.233          0.233
+South                 0.229       0.233          0.233
+West                  0.114       0.116          0.186
+mean of log_unl       5.033       4.625          4.526
+
+========================================================================================
+4g. SUPERVISED (ENTROPY) DISCRETISATION vs 2023 hot-spot class
+========================================================================================
+chargesheet_rate_2019: cut [95.62]
+high_illicit_2023       0   1
+chargesheet_rate_2019        
+(-inf, 95.616]         13  10
+(95.616, inf]           3   7
+ammo_per_arm_2021: cut [6.98]
+high_illicit_2023  0   1
+ammo_per_arm_2021       
+(-inf, 6.983]      8  16
+(6.983, inf]       6   1
+
+========================================================================================
+4h. OLAP CUBE - Year x Region x State x Source x Licence x Item
+========================================================================================
+ROLLUP:
+year         2021   2022   2023
+region                         
+North       14902  30465  17229
+Central     55261  57889  49538
+East         7943   9816   8109
+North-East    627    409    694
+West         4560   4656   5586
+South        1330   1155   1600
+DRILL:
+year             2021   2022   2023
+state                              
+Chhattisgarh      812   1426   1699
+Madhya Pradesh  13097  13168  13919
+Uttar Pradesh   40212  41838  31888
+Uttarakhand      1140   1457   2032
+SLICE:
+year          2021  2022  2023
+source                        
+NE insurgent   504   150   129
+Other         3540  3459  2024
+DICE:
+year                    2022            2023     
+item              Ammunition Arms Ammunition Arms
+state                                            
+Arunachal Pradesh         16   13         24    7
+Assam                    243   41          0    0
+Manipur                  487   55        154   85
+Meghalaya                833    6          0    6
+Mizoram                  132   14        589   17
+Nagaland                   0   12        121   13
+Sikkim                     0    2          0    0
+Tripura                    3    3          0    5
+PIVOT:
+item        Ammunition   Arms
+licence                      
+Licensed          2171   2153
+Unlicensed      107083  80603
+ROLL-UP to All-India: {2021: 84623, 2022: 104390, 2023: 82756}
+
+========================================================================================
+5a. DISTRIBUTIONS - histogram, ECDF, box, violin (log scale)
+========================================================================================
+       unl_arms_2021  unl_arms_2022  unl_arms_2023
+count           35.0           35.0           35.0
+mean          2302.3         2879.5         2302.9
+std           6483.5         7301.6         5591.7
+min              0.0            0.0            0.0
+25%             19.0           13.0           12.5
+50%            213.0          112.0          323.0
+75%           1222.5         1541.5         1849.5
+max          36574.0        38473.0        30099.0
+  [figure saved] outputs/topic1/figures/t1_06_distributions.png
+
+========================================================================================
+5b. HYPOTHESIS TESTS
+========================================================================================
+H1 2021: unlicensed 95.22% of 84,623 (Wilson low 95.08%), binomial p vs 90% = 0.0e+00
+H1 2022: unlicensed 96.54% of 104,390 (Wilson low 96.43%), binomial p vs 90% = 0.0e+00
+H1 2023: unlicensed 97.40% of 82,756 (Wilson low 97.29%), binomial p vs 90% = 0.0e+00
+H2 log unlicensed 2023 ~ region: F = 4.424, p = 0.00408, eta^2 = 0.433; Levene p = 0.173; Kruskal-Wallis p = 0.00901
+H3 Pearson r = 0.962, p = 3.94e-20, n = 35
+H4 log seizures ~ year: F = 0.006, p = 0.994, eta^2 = 0.000; Levene p = 0.967; Kruskal-Wallis p = 0.991
+   Friedman (repeated measures) p = 0.412; All-India arms seized {2021: 84623, 2022: 104390, 2023: 82756}
+            count  median    sum
+region                          
+North           7  1574.0  17065
+Central         4  7947.0  47689
+East            4  1489.0   8099
+North-East      8    17.0    654
+West            4   324.0   5532
+South           8    54.5   1564
+  [figure saved] outputs/topic1/figures/t1_07_anova_and_h3.png
+
+========================================================================================
+5c. CONCENTRATION
+========================================================================================
+state
+Uttar Pradesh     37.3
+Madhya Pradesh    17.2
+Rajasthan          9.4
+Maharashtra        6.1
+Bihar              5.9
+Delhi              5.4
+Haryana            3.9
+West Bengal        2.7 
+top 6 = 81.3% of unlicensed seizures (2023)
+  [figure saved] outputs/topic1/figures/t1_08_concentration.png
+
+========================================================================================
+5d. EXECUTIVE DASHBOARD
+========================================================================================
+  [figure saved] outputs/topic1/figures/t1_09_executive_dashboard.png
+
+========================================================================================
+6. KEY NUMBERS
+========================================================================================
+{
+ "unl_share_2023": 97.3983759485717,
+ "arms_2023": 82756,
+ "top6": 81.34808878081462,
+ "conviction_median": 11.93853427895981,
+ "prod_first": 78820.0,
+ "prod_last": 94846.0,
+ "cagr": 4.735918896450442,
+ "fdi_total": 96.1,
+ "fdi_n": 6,
+ "arms_by_year": {
+  "2021": 84623,
+  "2022": 104390,
+  "2023": 82756
+ },
+ "unl_by_year": {
+  "2021": 80579,
+  "2022": 100781,
+  "2023": 80603
+ }
+}
+  [json saved] outputs/topic1/results.json

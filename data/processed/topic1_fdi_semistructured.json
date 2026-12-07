@@ -1,0 +1,93 @@
+[
+  {
+    "company": "Hats Off Helicopters Training (P) Ltd.",
+    "approval_date": "2014-08-21",
+    "partner": {
+      "name": "CAE Inc., Canada",
+      "country": "Canada"
+    },
+    "investment": {
+      "route": "Equity issue",
+      "stake_pct_mentioned": [],
+      "amount_crore": 37.82
+    }
+  },
+  {
+    "company": "Ideaforge Technology (P) Ltd.",
+    "approval_date": "2014-09-30",
+    "partner": {
+      "name": "NRI Investment",
+      "country": "Not stated (NRI/FII)"
+    },
+    "investment": {
+      "route": "Equity issue",
+      "stake_pct_mentioned": [
+        17.04
+      ],
+      "amount_crore": null
+    }
+  },
+  {
+    "company": "Punj Lloyd Ltd. (PLL)",
+    "approval_date": "2014-09-30",
+    "partner": {
+      "name": "FII and NRI Investment",
+      "country": "Not stated (NRI/FII)"
+    },
+    "investment": {
+      "route": "NRI/FII",
+      "stake_pct_mentioned": [
+        22.79,
+        2.52,
+        7.68
+      ],
+      "amount_crore": null
+    }
+  },
+  {
+    "company": "Quest Global Mfg. (P) Ltd.",
+    "approval_date": "2014-10-27",
+    "partner": {
+      "name": "Aequs Mfg. Investment (P) Ltd., Mauritius",
+      "country": "Mauritius"
+    },
+    "investment": {
+      "route": "FDI",
+      "stake_pct_mentioned": [
+        49.0,
+        17.29
+      ],
+      "amount_crore": 40.0
+    }
+  },
+  {
+    "company": "Fokker Elmo Sasmos Interconnection Systems Ltd.",
+    "approval_date": "2014-12-10",
+    "partner": {
+      "name": "Fokker Elmo BV Netherlands",
+      "country": "Netherlands"
+    },
+    "investment": {
+      "route": "FDI",
+      "stake_pct_mentioned": [
+        49.0
+      ],
+      "amount_crore": 6.0
+    }
+  },
+  {
+    "company": "Star Wire (I) Ltd.",
+    "approval_date": "2015-01-13",
+    "partner": {
+      "name": "Aubert and Duval France",
+      "country": "France"
+    },
+    "investment": {
+      "route": "FDI",
+      "stake_pct_mentioned": [
+        5.0
+      ],
+      "amount_crore": 12.28
+    }
+  }
+]

@@ -1,0 +1,1177 @@
+{
+  "fdi": {
+    "columns": [
+      "approval_date",
+      "partner.name",
+      "partner.country",
+      "investment.route",
+      "investment.stake_pct_mentioned",
+      "investment.amount_crore"
+    ],
+    "index": [
+      "Hats Off Helicopters Training (P) Ltd.",
+      "Ideaforge Technology (P) Ltd.",
+      "Punj Lloyd Ltd. (PLL)",
+      "Quest Global Mfg. (P) Ltd.",
+      "Fokker Elmo Sasmos Interconnection Systems Ltd.",
+      "Star Wire (I) Ltd."
+    ],
+    "data": [
+      [
+        "2014-08-21",
+        "CAE Inc., Canada",
+        "Canada",
+        "Equity issue",
+        [],
+        37.82
+      ],
+      [
+        "2014-09-30",
+        "NRI Investment",
+        "Not stated (NRI/FII)",
+        "Equity issue",
+        [
+          17.04
+        ],
+        null
+      ],
+      [
+        "2014-09-30",
+        "FII and NRI Investment",
+        "Not stated (NRI/FII)",
+        "NRI/FII",
+        [
+          22.79,
+          2.52,
+          7.68
+        ],
+        null
+      ],
+      [
+        "2014-10-27",
+        "Aequs Mfg. Investment (P) Ltd., Mauritius",
+        "Mauritius",
+        "FDI",
+        [
+          49.0,
+          17.29
+        ],
+        40.0
+      ],
+      [
+        "2014-12-10",
+        "Fokker Elmo BV Netherlands",
+        "Netherlands",
+        "FDI",
+        [
+          49.0
+        ],
+        6.0
+      ],
+      [
+        "2015-01-13",
+        "Aubert and Duval France",
+        "France",
+        "FDI",
+        [
+          5.0
+        ],
+        12.28
+      ]
+    ]
+  },
+  "audit": {
+    "columns": [
+      "check",
+      "result",
+      "detail"
+    ],
+    "index": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "data": [
+      [
+        "2021: arms & ammunition components add to totals",
+        "PASS",
+        ""
+      ],
+      [
+        "2021: State/UT rows add to All-India total arms",
+        "PASS",
+        "(84,623)"
+      ],
+      [
+        "2021: serial numbers unique",
+        "PASS",
+        ""
+      ],
+      [
+        "2022: arms & ammunition components add to totals",
+        "PASS",
+        ""
+      ],
+      [
+        "2022: State/UT rows add to All-India total arms",
+        "PASS",
+        "(104,390)"
+      ],
+      [
+        "2022: serial numbers unique",
+        "FLAG",
+        "-> Sl. No. '1' used for ['Andhra Pradesh', 'Madhya Pradesh'] (source typo; rows keyed by name)"
+      ],
+      [
+        "2023: arms & ammunition components add to totals",
+        "PASS",
+        ""
+      ],
+      [
+        "2023: State/UT rows add to All-India total arms",
+        "PASS",
+        "(82,756)"
+      ],
+      [
+        "2023: serial numbers unique",
+        "PASS",
+        ""
+      ],
+      [
+        "2019: charge-sheeted <= registered",
+        "FLAG",
+        "-> ['Meghalaya', 'Uttar Pradesh', 'Dadra & Nagar Haveli']: charge-sheets include earlier-year cases (rate capped at 100%)"
+      ],
+      [
+        "2019: rows add to All-India cases",
+        "PASS",
+        ""
+      ],
+      [
+        "FDI: parsed amounts reproduce published total (Rs 96.1 crore)",
+        "PASS",
+        ""
+      ]
+    ]
+  },
+  "imputation": {
+    "columns": [
+      "RMSE",
+      "MAE"
+    ],
+    "index": [
+      "Regression (iterative)",
+      "k-NN (k=5)",
+      "Mean",
+      "Median"
+    ],
+    "data": [
+      [
+        0.9536327575234824,
+        0.584142831141766
+      ],
+      [
+        1.079435911517078,
+        0.7736937711925146
+      ],
+      [
+        3.186379797667351,
+        2.7753935901774116
+      ],
+      [
+        3.198061145305903,
+        2.7859923200151817
+      ]
+    ]
+  },
+  "gap_fills": {
+    "columns": [
+      "mean",
+      "median",
+      "k-NN"
+    ],
+    "index": [
+      "Lakshadweep",
+      "Sikkim"
+    ],
+    "data": [
+      [
+        23.2,
+        11.9,
+        27.3
+      ],
+      [
+        23.2,
+        11.9,
+        27.3
+      ]
+    ]
+  },
+  "outliers": {
+    "columns": [
+      "n",
+      "|z|>3",
+      "|z|>2",
+      "Tukey fences",
+      "Tukey outliers"
+    ],
+    "index": [
+      "Unlicensed arms 2023 (raw)",
+      "Unlicensed arms 2023 (log)",
+      "Arms Act cases 2019 (raw)",
+      "Arms Act cases 2019 (log)",
+      "Conviction proxy % 2019 (raw)",
+      "Conviction proxy % 2019 (log)"
+    ],
+    "data": [
+      [
+        35,
+        "Uttar Pradesh",
+        "Madhya Pradesh, Uttar Pradesh",
+        "[-2,743.0, 4,605.0]",
+        "Bihar, Madhya Pradesh, Maharashtra, Rajasthan, Uttar Pradesh"
+      ],
+      [
+        35,
+        "-",
+        "-",
+        "[-4.8, 14.9]",
+        "-"
+      ],
+      [
+        35,
+        "Uttar Pradesh",
+        "Madhya Pradesh, Uttar Pradesh",
+        "[-1,624.5, 2,747.5]",
+        "Bihar, Delhi, Madhya Pradesh, Rajasthan, Uttar Pradesh"
+      ],
+      [
+        35,
+        "-",
+        "Uttar Pradesh",
+        "[-3.6, 13.4]",
+        "-"
+      ],
+      [
+        33,
+        "Meghalaya",
+        "Meghalaya",
+        "[-55.7, 92.8]",
+        "Meghalaya"
+      ],
+      [
+        33,
+        "-",
+        "-",
+        "[-5.5, 9.1]",
+        "-"
+      ]
+    ]
+  },
+  "binning": {
+    "columns": [
+      "n",
+      "low",
+      "high",
+      "mean",
+      "median"
+    ],
+    "index": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "data": [
+      [
+        8,
+        0.0,
+        0.48,
+        0.25,
+        0.21
+      ],
+      [
+        8,
+        0.49,
+        1.54,
+        1.02,
+        0.97
+      ],
+      [
+        7,
+        2.17,
+        6.58,
+        3.03,
+        2.5
+      ],
+      [
+        8,
+        6.61,
+        36.44,
+        16.99,
+        12.97
+      ]
+    ]
+  },
+  "pairs": {
+    "columns": [
+      "attribute A",
+      "attribute B",
+      "r"
+    ],
+    "index": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "data": [
+      [
+        "arms_cases_2019",
+        "persons_arrested_2019",
+        0.9900489958072685
+      ],
+      [
+        "unl_arms_2021",
+        "unl_arms_2022",
+        0.9836115559670183
+      ],
+      [
+        "unl_arms_2022",
+        "unl_arms_2023",
+        0.9737082094889593
+      ],
+      [
+        "unl_arms_2021",
+        "unl_arms_2023",
+        0.9730559071844255
+      ],
+      [
+        "unl_arms_2023",
+        "arms_cases_2019",
+        0.9617573918295483
+      ],
+      [
+        "unl_arms_2021",
+        "arms_cases_2019",
+        0.9545996640614295
+      ],
+      [
+        "unl_arms_2022",
+        "arms_cases_2019",
+        0.951959891294065
+      ],
+      [
+        "unl_arms_2021",
+        "persons_arrested_2019",
+        0.949617361495968
+      ]
+    ]
+  },
+  "ct_h5": {
+    "columns": [
+      "Licensed",
+      "Unlicensed"
+    ],
+    "index": [
+      "NE insurgents",
+      "Others"
+    ],
+    "data": [
+      [
+        129,
+        3342
+      ],
+      [
+        2024,
+        77261
+      ]
+    ]
+  },
+  "leakage": {
+    "columns": [
+      "balanced_accuracy",
+      "sd"
+    ],
+    "index": [
+      "Leakage-free Pipeline (preprocessing inside each fold)",
+      "Leakage-free Pipeline - decision tree (depth 2)",
+      "Baseline: 2021 seizures only",
+      "LEAKY: imputer/scaler fitted on all rows before CV",
+      "LEAKY: target-derived feature included"
+    ],
+    "data": [
+      [
+        0.8691666666666665,
+        0.1261089696342898
+      ],
+      [
+        0.785,
+        0.14224392195567914
+      ],
+      [
+        0.9,
+        0.11547005383792518
+      ],
+      [
+        0.8683333333333333,
+        0.12115187896924166
+      ],
+      [
+        0.9008333333333333,
+        0.09961383772682725
+      ]
+    ]
+  },
+  "scaling": {
+    "columns": [
+      "raw",
+      "z_score",
+      "robust",
+      "robust_on_log"
+    ],
+    "index": [
+      "Andaman and Nicobar Islands",
+      "Mizoram",
+      "Jammu and Kashmir (incl. Ladakh)",
+      "Uttarakhand",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Uttar Pradesh"
+    ],
+    "data": [
+      [
+        0,
+        -0.42,
+        -0.18,
+        -1.18
+      ],
+      [
+        12,
+        -0.42,
+        -0.17,
+        -0.65
+      ],
+      [
+        323,
+        -0.36,
+        0.0,
+        0.0
+      ],
+      [
+        2003,
+        -0.05,
+        0.91,
+        0.37
+      ],
+      [
+        7577,
+        0.96,
+        3.95,
+        0.64
+      ],
+      [
+        13891,
+        2.1,
+        7.39,
+        0.76
+      ],
+      [
+        30099,
+        5.04,
+        16.21,
+        0.92
+      ]
+    ]
+  },
+  "pca_ev": {
+    "PC1": 0.34303115094991754,
+    "PC2": 0.19701496300288626,
+    "PC3": 0.14870830791501594,
+    "PC4": 0.13084571992192198,
+    "PC5": 0.07871847383171218,
+    "PC6": 0.05783848503484745,
+    "PC7": 0.0409882078448345,
+    "PC8": 0.002854691498864159
+  },
+  "pca_load": {
+    "columns": [
+      "PC1",
+      "PC2"
+    ],
+    "index": [
+      "unl_arms_2023",
+      "arms_cases_2019",
+      "chargesheet_rate_2019",
+      "conviction_proxy_2019",
+      "illicit_share_2023",
+      "ne_share_2023",
+      "ammo_per_arm_2021",
+      "growth_21_23"
+    ],
+    "data": [
+      [
+        0.4959175318512464,
+        0.35740865097160596
+      ],
+      [
+        0.5082353770634287,
+        0.31344693259374656
+      ],
+      [
+        0.18974509841083192,
+        0.022905219832665757
+      ],
+      [
+        -0.12543535221406824,
+        0.5783689187645483
+      ],
+      [
+        0.3335531311791745,
+        0.22487669974992391
+      ],
+      [
+        -0.43106641080785923,
+        0.3267739928404425
+      ],
+      [
+        -0.32012036013208633,
+        0.46910380561554416
+      ],
+      [
+        0.2108847702667535,
+        -0.24812430038084599
+      ]
+    ]
+  },
+  "pressure_index": {
+    "Uttar Pradesh": 2.48,
+    "Madhya Pradesh": 2.48,
+    "Maharashtra": 2.08,
+    "Rajasthan": 2.0,
+    "Uttarakhand": 1.84,
+    "Haryana": 1.72,
+    "Bihar": 1.63,
+    "Chhattisgarh": 1.61
+  },
+  "haar": {
+    "columns": [
+      "compression",
+      "energy_retained_%",
+      "mean_RMSE",
+      "max_RMSE"
+    ],
+    "index": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "data": [
+      [
+        "8.0:1",
+        58.453039044485465,
+        2.0640070198811094,
+        3.9989920184191368
+      ],
+      [
+        "4.0:1",
+        84.06097270826542,
+        1.1409773584033744,
+        3.045968080478072
+      ],
+      [
+        "2.7:1",
+        94.21538444163696,
+        0.6854031741693438,
+        2.353857236021743
+      ],
+      [
+        "2.0:1",
+        97.5264128300998,
+        0.41044594061701645,
+        1.5618879349857089
+      ],
+      [
+        "1.0:1",
+        100.0,
+        1.2311983819344728e-15,
+        2.928969502107952e-15
+      ]
+    ]
+  },
+  "production": {
+    "columns": [
+      "value_cr"
+    ],
+    "index": [
+      "2017-18",
+      "2018-19",
+      "2019-20",
+      "2020-21",
+      "2021-22"
+    ],
+    "data": [
+      [
+        78820.0
+      ],
+      [
+        81120.0
+      ],
+      [
+        79071.0
+      ],
+      [
+        84643.0
+      ],
+      [
+        94846.0
+      ]
+    ]
+  },
+  "regression": {
+    "prod_growth": 0.042132232178365925,
+    "prod_r2": 0.7231588173700202,
+    "cagr": 0.04735918896450442,
+    "case_slope": 1.0238302372795045,
+    "case_r2": 0.8830960960299116,
+    "case_n": 31
+  },
+  "kmeans": {
+    "columns": [
+      "unl_arms_2023",
+      "illicit_share_2023",
+      "ne_share_2023",
+      "conviction_proxy_2019",
+      "chargesheet_rate_2019",
+      "n",
+      "members"
+    ],
+    "index": [
+      "0",
+      "1",
+      "2"
+    ],
+    "data": [
+      [
+        7.4,
+        98.9,
+        0.0,
+        12.9,
+        89.5,
+        19,
+        "Andhra Pradesh, Assam, Bihar, Chandigarh, Delhi, Gujarat, Haryana, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Odisha, Punjab, Rajasthan, Tamil Nadu, Telangana, Uttar Pradesh, Uttarakhand, West Bengal"
+      ],
+      [
+        5.8,
+        99.4,
+        84.6,
+        0.6,
+        64.6,
+        1,
+        "Jammu and Kashmir + Ladakh"
+      ],
+      [
+        5.8,
+        99.7,
+        18.7,
+        26.1,
+        73.7,
+        5,
+        "Arunachal Pradesh, Chhattisgarh, Jharkhand, Manipur, Nagaland"
+      ]
+    ]
+  },
+  "silhouette": {
+    "3": 0.44842337984378844,
+    "4": 0.4017837717044745,
+    "5": 0.28833702917450865,
+    "6": 0.30622812106127234
+  },
+  "sampling": {
+    "columns": [
+      "population",
+      "stratified",
+      "simple_random"
+    ],
+    "index": [
+      "Central",
+      "East",
+      "North",
+      "North-East",
+      "South",
+      "West",
+      "mean of log_unl"
+    ],
+    "data": [
+      [
+        0.114,
+        0.116,
+        0.093
+      ],
+      [
+        0.114,
+        0.116,
+        0.047
+      ],
+      [
+        0.2,
+        0.186,
+        0.209
+      ],
+      [
+        0.229,
+        0.233,
+        0.233
+      ],
+      [
+        0.229,
+        0.233,
+        0.233
+      ],
+      [
+        0.114,
+        0.116,
+        0.186
+      ],
+      [
+        5.033373251206885,
+        4.625173915160199,
+        4.525803922611621
+      ]
+    ]
+  },
+  "discretisation": {
+    "chargesheet_rate_2019": {
+      "cuts": [
+        95.62
+      ],
+      "table": [
+        [
+          13,
+          10
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "intervals": [
+        "(-inf, 95.616]",
+        "(95.616, inf]"
+      ]
+    },
+    "ammo_per_arm_2021": {
+      "cuts": [
+        6.98
+      ],
+      "table": [
+        [
+          8,
+          16
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "intervals": [
+        "(-inf, 6.983]",
+        "(6.983, inf]"
+      ]
+    }
+  },
+  "olap_rollup": {
+    "columns": [
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "index": [
+      "North",
+      "Central",
+      "East",
+      "North-East",
+      "West",
+      "South"
+    ],
+    "data": [
+      [
+        14902,
+        30465,
+        17229
+      ],
+      [
+        55261,
+        57889,
+        49538
+      ],
+      [
+        7943,
+        9816,
+        8109
+      ],
+      [
+        627,
+        409,
+        694
+      ],
+      [
+        4560,
+        4656,
+        5586
+      ],
+      [
+        1330,
+        1155,
+        1600
+      ]
+    ]
+  },
+  "olap_drill": {
+    "columns": [
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "index": [
+      "Chhattisgarh",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Uttarakhand"
+    ],
+    "data": [
+      [
+        812,
+        1426,
+        1699
+      ],
+      [
+        13097,
+        13168,
+        13919
+      ],
+      [
+        40212,
+        41838,
+        31888
+      ],
+      [
+        1140,
+        1457,
+        2032
+      ]
+    ]
+  },
+  "olap_slice": {
+    "columns": [
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "index": [
+      "NE insurgent",
+      "Other"
+    ],
+    "data": [
+      [
+        504,
+        150,
+        129
+      ],
+      [
+        3540,
+        3459,
+        2024
+      ]
+    ]
+  },
+  "olap_dice": {
+    "columns": [
+      "(2022, 'Ammunition')",
+      "(2022, 'Arms')",
+      "(2023, 'Ammunition')",
+      "(2023, 'Arms')"
+    ],
+    "index": [
+      "Arunachal Pradesh",
+      "Assam",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Sikkim",
+      "Tripura"
+    ],
+    "data": [
+      [
+        16,
+        13,
+        24,
+        7
+      ],
+      [
+        243,
+        41,
+        0,
+        0
+      ],
+      [
+        487,
+        55,
+        154,
+        85
+      ],
+      [
+        833,
+        6,
+        0,
+        6
+      ],
+      [
+        132,
+        14,
+        589,
+        17
+      ],
+      [
+        0,
+        12,
+        121,
+        13
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        0,
+        5
+      ]
+    ]
+  },
+  "olap_pivot": {
+    "columns": [
+      "Ammunition",
+      "Arms"
+    ],
+    "index": [
+      "Licensed",
+      "Unlicensed"
+    ],
+    "data": [
+      [
+        2171,
+        2153
+      ],
+      [
+        107083,
+        80603
+      ]
+    ]
+  },
+  "describe": {
+    "columns": [
+      "unl_arms_2021",
+      "unl_arms_2022",
+      "unl_arms_2023"
+    ],
+    "index": [
+      "count",
+      "mean",
+      "std",
+      "min",
+      "25%",
+      "50%",
+      "75%",
+      "max"
+    ],
+    "data": [
+      [
+        35.0,
+        35.0,
+        35.0
+      ],
+      [
+        2302.3,
+        2879.5,
+        2302.9
+      ],
+      [
+        6483.5,
+        7301.6,
+        5591.7
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        19.0,
+        13.0,
+        12.5
+      ],
+      [
+        213.0,
+        112.0,
+        323.0
+      ],
+      [
+        1222.5,
+        1541.5,
+        1849.5
+      ],
+      [
+        36574.0,
+        38473.0,
+        30099.0
+      ]
+    ]
+  },
+  "hypotheses": {
+    "H1": {
+      "2021": {
+        "share": 95.2211573685641,
+        "n": 84623,
+        "wilson_low": 95.075368365603,
+        "p_vs_90": 0.0
+      },
+      "2022": {
+        "share": 96.54277229619696,
+        "n": 104390,
+        "wilson_low": 96.43022221377896,
+        "p_vs_90": 0.0
+      },
+      "2023": {
+        "share": 97.3983759485717,
+        "n": 82756,
+        "wilson_low": 97.28770184004286,
+        "p_vs_90": 0.0
+      }
+    },
+    "H2": {
+      "F": 4.424097400059889,
+      "p": 0.004076972359444792,
+      "eta2": 0.43271275956682237,
+      "levene_p": 0.1734451669247646,
+      "kruskal_p": 0.009007998445864094
+    },
+    "H3": {
+      "r": 0.9617573918295484,
+      "p": 3.94464710838745e-20,
+      "n": 35
+    },
+    "H4": {
+      "F": 0.005993396027006683,
+      "p": 0.9940248785763552,
+      "eta2": 0.00011750376040070745,
+      "levene_p": 0.967431794788389,
+      "kruskal_p": 0.9909128105132418,
+      "friedman_p": 0.41222792697546395
+    },
+    "H5": {
+      "chi2": 17.315315491639844,
+      "dof": 1,
+      "p": 3.1662465270245524e-05,
+      "cramers_v": 0.01446490078017163,
+      "small_expected_pct": 0.0
+    }
+  },
+  "region_stats": {
+    "columns": [
+      "count",
+      "median",
+      "sum"
+    ],
+    "index": [
+      "North",
+      "Central",
+      "East",
+      "North-East",
+      "West",
+      "South"
+    ],
+    "data": [
+      [
+        7,
+        1574.0,
+        17065
+      ],
+      [
+        4,
+        7947.0,
+        47689
+      ],
+      [
+        4,
+        1489.0,
+        8099
+      ],
+      [
+        8,
+        17.0,
+        654
+      ],
+      [
+        4,
+        324.0,
+        5532
+      ],
+      [
+        8,
+        54.5,
+        1564
+      ]
+    ]
+  },
+  "concentration": {
+    "Uttar Pradesh": 37.3,
+    "Madhya Pradesh": 17.2,
+    "Rajasthan": 9.4,
+    "Maharashtra": 6.1,
+    "Bihar": 5.9,
+    "Delhi": 5.4,
+    "Haryana": 3.9,
+    "West Bengal": 2.7
+  },
+  "key": {
+    "unl_share_2023": 97.3983759485717,
+    "arms_2023": 82756,
+    "top6": 81.34808878081462,
+    "conviction_median": 11.93853427895981,
+    "prod_first": 78820.0,
+    "prod_last": 94846.0,
+    "cagr": 4.735918896450442,
+    "fdi_total": 96.1,
+    "fdi_n": 6,
+    "arms_by_year": {
+      "2021": 84623,
+      "2022": 104390,
+      "2023": 82756
+    },
+    "unl_by_year": {
+      "2021": 80579,
+      "2022": 100781,
+      "2023": 80603
+    }
+  }
+}

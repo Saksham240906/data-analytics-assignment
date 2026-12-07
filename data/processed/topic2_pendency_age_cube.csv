@@ -1,0 +1,331 @@
+group,crime_head,women_child_related,age_band,cases
+Offences Affecting the Human Body,Murder,False,m3_6,14205
+Offences Affecting the Human Body,Culpable Homicide not amounting to Murder,False,m3_6,1842
+Offences Affecting the Human Body,Causing Death by Negligence,False,m3_6,72899
+Offences Affecting the Human Body,Dowry Deaths,True,m3_6,5074
+Offences Affecting the Human Body,Abetment of Suicide,False,m3_6,3460
+Offences Affecting the Human Body,Attempt to Commit Murder,False,m3_6,23263
+Offences Affecting the Human Body,Attempt to commit Culpable Homicide,False,m3_6,3837
+Offences Affecting the Human Body,Attempt to Commit Suicide,False,m3_6,586
+Offences Affecting the Human Body,"Miscarriage, Infanticide, Foeticide and Abandonment",False,m3_6,206
+Offences Affecting the Human Body,Hurt,False,m3_6,293828
+Offences Affecting the Human Body,Wrongful Restraint/Confinement,False,m3_6,8761
+Offences Affecting the Human Body,Assault on Women with Intent to Outrage her Modesty,True,m3_6,47663
+Offences Affecting the Human Body,Kidnapping and Abduction,True,m3_6,27119
+Offences Affecting the Human Body,Human Trafficking,True,m3_6,332
+Offences Affecting the Human Body,Exploitation of Trafficked Person,False,m3_6,38
+Offences Affecting the Human Body,Selling of Minors for Prostitution,True,m3_6,9
+Offences Affecting the Human Body,Buying of Minors for Prostitution,True,m3_6,122
+Offences Affecting the Human Body,Rape,True,m3_6,16266
+Offences Affecting the Human Body,Attempt to Commit Rape,True,m3_6,1458
+Offences Affecting the Human Body,Unnatural Offences,False,m3_6,569
+Offences against the State,Offences against State,False,m3_6,14
+Offences against Public Tranquillity,Unlawful Assembly,False,m3_6,5325
+Offences against Public Tranquillity,Riots,False,m3_6,41797
+Offences against Public Tranquillity,Offences promoting enmity between different groups,False,m3_6,305
+Offences against Public Tranquillity,Affray,False,m3_6,3063
+Offences against Property,Theft,False,m3_6,84144
+Offences against Property,Burglary,False,m3_6,23944
+Offences against Property,Extortion & Blackmailing,False,m3_6,3628
+Offences against Property,Robbery,False,m3_6,11239
+Offences against Property,Attempt to Commit Dacoity/Robbery,False,m3_6,271
+Offences against Property,Dacoity,False,m3_6,1817
+Offences against Property,Making Preparation and Assembly for committing Dacoity,False,m3_6,1529
+Offences against Property,Criminal Misappropriation,False,m3_6,210
+Offences against Property,Criminal Breach of Trust,False,m3_6,9739
+Offences against Property,Dishonestly Receiving/Dealing-in Stolen Property,False,m3_6,5815
+Offences Relating to Documents & Property Marks,Counterfeiting,False,m3_6,426
+Offences Relating to Documents & Property Marks,"Forgery, Cheating & Fraud",False,m3_6,32219
+Miscellaneous IPC Crimes,Offences relating to Elections,False,m3_6,526
+Miscellaneous IPC Crimes,Disobedience to order duly promulgated by Public Servant,False,m3_6,174062
+Miscellaneous IPC Crimes,Harbouring an Offender,False,m3_6,30
+Miscellaneous IPC Crimes,Offences relating to Adulteration or Sale of Food/Drugs,False,m3_6,806
+Miscellaneous IPC Crimes,Rash Driving on Public way,False,m3_6,165621
+Miscellaneous IPC Crimes,Obstruction on Public way,False,m3_6,26286
+Miscellaneous IPC Crimes,Sale of obscene Books/Objects,False,m3_6,64
+Miscellaneous IPC Crimes,Obscene Acts and Songs at Public Places,False,m3_6,11206
+Miscellaneous IPC Crimes,Offences relating to Religion,False,m3_6,448
+Miscellaneous IPC Crimes,Cheating by Impersonation,False,m3_6,188
+Miscellaneous IPC Crimes,Offences related to Mischief,False,m3_6,918
+Miscellaneous IPC Crimes,Arson,False,m3_6,3572
+Miscellaneous IPC Crimes,Criminal Trespass,False,m3_6,15009
+Miscellaneous IPC Crimes,Cruelty by Husband or his Relatives,True,m3_6,59972
+Miscellaneous IPC Crimes,Circulate False/Fake News/Rumours,False,m3_6,194
+Miscellaneous IPC Crimes,Criminal Intimidation,False,m3_6,35105
+Miscellaneous IPC Crimes,Insult to the Modesty of Women,True,m3_6,3671
+Other IPC crimes,Other IPC crimes,False,m3_6,269033
+Offences Affecting the Human Body,Murder,False,m6_12,31552
+Offences Affecting the Human Body,Culpable Homicide not amounting to Murder,False,m6_12,3473
+Offences Affecting the Human Body,Causing Death by Negligence,False,m6_12,122993
+Offences Affecting the Human Body,Dowry Deaths,True,m6_12,9328
+Offences Affecting the Human Body,Abetment of Suicide,False,m6_12,5783
+Offences Affecting the Human Body,Attempt to Commit Murder,False,m6_12,54689
+Offences Affecting the Human Body,Attempt to commit Culpable Homicide,False,m6_12,6876
+Offences Affecting the Human Body,Attempt to Commit Suicide,False,m6_12,1295
+Offences Affecting the Human Body,"Miscarriage, Infanticide, Foeticide and Abandonment",False,m6_12,363
+Offences Affecting the Human Body,Hurt,False,m6_12,495205
+Offences Affecting the Human Body,Wrongful Restraint/Confinement,False,m6_12,9173
+Offences Affecting the Human Body,Assault on Women with Intent to Outrage her Modesty,True,m6_12,91328
+Offences Affecting the Human Body,Kidnapping and Abduction,True,m6_12,49442
+Offences Affecting the Human Body,Human Trafficking,True,m6_12,909
+Offences Affecting the Human Body,Exploitation of Trafficked Person,False,m6_12,89
+Offences Affecting the Human Body,Selling of Minors for Prostitution,True,m6_12,31
+Offences Affecting the Human Body,Buying of Minors for Prostitution,True,m6_12,7
+Offences Affecting the Human Body,Rape,True,m6_12,29806
+Offences Affecting the Human Body,Attempt to Commit Rape,True,m6_12,2884
+Offences Affecting the Human Body,Unnatural Offences,False,m6_12,877
+Offences against the State,Offences against State,False,m6_12,54
+Offences against Public Tranquillity,Unlawful Assembly,False,m6_12,7986
+Offences against Public Tranquillity,Riots,False,m6_12,80608
+Offences against Public Tranquillity,Offences promoting enmity between different groups,False,m6_12,510
+Offences against Public Tranquillity,Affray,False,m6_12,3715
+Offences against Property,Theft,False,m6_12,164574
+Offences against Property,Burglary,False,m6_12,52164
+Offences against Property,Extortion & Blackmailing,False,m6_12,7280
+Offences against Property,Robbery,False,m6_12,28307
+Offences against Property,Attempt to Commit Dacoity/Robbery,False,m6_12,406
+Offences against Property,Dacoity,False,m6_12,5679
+Offences against Property,Making Preparation and Assembly for committing Dacoity,False,m6_12,3703
+Offences against Property,Criminal Misappropriation,False,m6_12,222
+Offences against Property,Criminal Breach of Trust,False,m6_12,18422
+Offences against Property,Dishonestly Receiving/Dealing-in Stolen Property,False,m6_12,5114
+Offences Relating to Documents & Property Marks,Counterfeiting,False,m6_12,1066
+Offences Relating to Documents & Property Marks,"Forgery, Cheating & Fraud",False,m6_12,69595
+Miscellaneous IPC Crimes,Offences relating to Elections,False,m6_12,932
+Miscellaneous IPC Crimes,Disobedience to order duly promulgated by Public Servant,False,m6_12,170762
+Miscellaneous IPC Crimes,Harbouring an Offender,False,m6_12,63
+Miscellaneous IPC Crimes,Offences relating to Adulteration or Sale of Food/Drugs,False,m6_12,1427
+Miscellaneous IPC Crimes,Rash Driving on Public way,False,m6_12,233475
+Miscellaneous IPC Crimes,Obstruction on Public way,False,m6_12,32241
+Miscellaneous IPC Crimes,Sale of obscene Books/Objects,False,m6_12,179
+Miscellaneous IPC Crimes,Obscene Acts and Songs at Public Places,False,m6_12,21024
+Miscellaneous IPC Crimes,Offences relating to Religion,False,m6_12,1017
+Miscellaneous IPC Crimes,Cheating by Impersonation,False,m6_12,183
+Miscellaneous IPC Crimes,Offences related to Mischief,False,m6_12,1953
+Miscellaneous IPC Crimes,Arson,False,m6_12,7720
+Miscellaneous IPC Crimes,Criminal Trespass,False,m6_12,22965
+Miscellaneous IPC Crimes,Cruelty by Husband or his Relatives,True,m6_12,107594
+Miscellaneous IPC Crimes,Circulate False/Fake News/Rumours,False,m6_12,354
+Miscellaneous IPC Crimes,Criminal Intimidation,False,m6_12,64642
+Miscellaneous IPC Crimes,Insult to the Modesty of Women,True,m6_12,7058
+Other IPC crimes,Other IPC crimes,False,m6_12,423363
+Offences Affecting the Human Body,Murder,False,y1_3,80860
+Offences Affecting the Human Body,Culpable Homicide not amounting to Murder,False,y1_3,8701
+Offences Affecting the Human Body,Causing Death by Negligence,False,y1_3,248353
+Offences Affecting the Human Body,Dowry Deaths,True,y1_3,18790
+Offences Affecting the Human Body,Abetment of Suicide,False,y1_3,12776
+Offences Affecting the Human Body,Attempt to Commit Murder,False,y1_3,112969
+Offences Affecting the Human Body,Attempt to commit Culpable Homicide,False,y1_3,13591
+Offences Affecting the Human Body,Attempt to Commit Suicide,False,y1_3,3647
+Offences Affecting the Human Body,"Miscarriage, Infanticide, Foeticide and Abandonment",False,y1_3,829
+Offences Affecting the Human Body,Hurt,False,y1_3,961706
+Offences Affecting the Human Body,Wrongful Restraint/Confinement,False,y1_3,17052
+Offences Affecting the Human Body,Assault on Women with Intent to Outrage her Modesty,True,y1_3,167863
+Offences Affecting the Human Body,Kidnapping and Abduction,True,y1_3,97163
+Offences Affecting the Human Body,Human Trafficking,True,y1_3,1953
+Offences Affecting the Human Body,Exploitation of Trafficked Person,False,y1_3,195
+Offences Affecting the Human Body,Selling of Minors for Prostitution,True,y1_3,176
+Offences Affecting the Human Body,Buying of Minors for Prostitution,True,y1_3,13
+Offences Affecting the Human Body,Rape,True,y1_3,61915
+Offences Affecting the Human Body,Attempt to Commit Rape,True,y1_3,6060
+Offences Affecting the Human Body,Unnatural Offences,False,y1_3,2185
+Offences against the State,Offences against State,False,y1_3,168
+Offences against Public Tranquillity,Unlawful Assembly,False,y1_3,16339
+Offences against Public Tranquillity,Riots,False,y1_3,181207
+Offences against Public Tranquillity,Offences promoting enmity between different groups,False,y1_3,1282
+Offences against Public Tranquillity,Affray,False,y1_3,6806
+Offences against Property,Theft,False,y1_3,395159
+Offences against Property,Burglary,False,y1_3,130727
+Offences against Property,Extortion & Blackmailing,False,y1_3,15311
+Offences against Property,Robbery,False,y1_3,74039
+Offences against Property,Attempt to Commit Dacoity/Robbery,False,y1_3,928
+Offences against Property,Dacoity,False,y1_3,12608
+Offences against Property,Making Preparation and Assembly for committing Dacoity,False,y1_3,10125
+Offences against Property,Criminal Misappropriation,False,y1_3,842
+Offences against Property,Criminal Breach of Trust,False,y1_3,44550
+Offences against Property,Dishonestly Receiving/Dealing-in Stolen Property,False,y1_3,10670
+Offences Relating to Documents & Property Marks,Counterfeiting,False,y1_3,3429
+Offences Relating to Documents & Property Marks,"Forgery, Cheating & Fraud",False,y1_3,170424
+Miscellaneous IPC Crimes,Offences relating to Elections,False,y1_3,2566
+Miscellaneous IPC Crimes,Disobedience to order duly promulgated by Public Servant,False,y1_3,83575
+Miscellaneous IPC Crimes,Harbouring an Offender,False,y1_3,211
+Miscellaneous IPC Crimes,Offences relating to Adulteration or Sale of Food/Drugs,False,y1_3,1555
+Miscellaneous IPC Crimes,Rash Driving on Public way,False,y1_3,436168
+Miscellaneous IPC Crimes,Obstruction on Public way,False,y1_3,67098
+Miscellaneous IPC Crimes,Sale of obscene Books/Objects,False,y1_3,418
+Miscellaneous IPC Crimes,Obscene Acts and Songs at Public Places,False,y1_3,50061
+Miscellaneous IPC Crimes,Offences relating to Religion,False,y1_3,2431
+Miscellaneous IPC Crimes,Cheating by Impersonation,False,y1_3,1255
+Miscellaneous IPC Crimes,Offences related to Mischief,False,y1_3,3782
+Miscellaneous IPC Crimes,Arson,False,y1_3,18077
+Miscellaneous IPC Crimes,Criminal Trespass,False,y1_3,52457
+Miscellaneous IPC Crimes,Cruelty by Husband or his Relatives,True,y1_3,238157
+Miscellaneous IPC Crimes,Circulate False/Fake News/Rumours,False,y1_3,385
+Miscellaneous IPC Crimes,Criminal Intimidation,False,y1_3,158517
+Miscellaneous IPC Crimes,Insult to the Modesty of Women,True,y1_3,16232
+Other IPC crimes,Other IPC crimes,False,y1_3,744092
+Offences Affecting the Human Body,Murder,False,y3_5,56581
+Offences Affecting the Human Body,Culpable Homicide not amounting to Murder,False,y3_5,5494
+Offences Affecting the Human Body,Causing Death by Negligence,False,y3_5,135376
+Offences Affecting the Human Body,Dowry Deaths,True,y3_5,11805
+Offences Affecting the Human Body,Abetment of Suicide,False,y3_5,7640
+Offences Affecting the Human Body,Attempt to Commit Murder,False,y3_5,68278
+Offences Affecting the Human Body,Attempt to commit Culpable Homicide,False,y3_5,7695
+Offences Affecting the Human Body,Attempt to Commit Suicide,False,y3_5,1640
+Offences Affecting the Human Body,"Miscarriage, Infanticide, Foeticide and Abandonment",False,y3_5,439
+Offences Affecting the Human Body,Hurt,False,y3_5,621245
+Offences Affecting the Human Body,Wrongful Restraint/Confinement,False,y3_5,10315
+Offences Affecting the Human Body,Assault on Women with Intent to Outrage her Modesty,True,y3_5,79393
+Offences Affecting the Human Body,Kidnapping and Abduction,True,y3_5,53243
+Offences Affecting the Human Body,Human Trafficking,True,y3_5,645
+Offences Affecting the Human Body,Exploitation of Trafficked Person,False,y3_5,72
+Offences Affecting the Human Body,Selling of Minors for Prostitution,True,y3_5,190
+Offences Affecting the Human Body,Buying of Minors for Prostitution,True,y3_5,14
+Offences Affecting the Human Body,Rape,True,y3_5,33610
+Offences Affecting the Human Body,Attempt to Commit Rape,True,y3_5,3744
+Offences Affecting the Human Body,Unnatural Offences,False,y3_5,971
+Offences against the State,Offences against State,False,y3_5,162
+Offences against Public Tranquillity,Unlawful Assembly,False,y3_5,10339
+Offences against Public Tranquillity,Riots,False,y3_5,119931
+Offences against Public Tranquillity,Offences promoting enmity between different groups,False,y3_5,542
+Offences against Public Tranquillity,Affray,False,y3_5,2641
+Offences against Property,Theft,False,y3_5,225418
+Offences against Property,Burglary,False,y3_5,74899
+Offences against Property,Extortion & Blackmailing,False,y3_5,6866
+Offences against Property,Robbery,False,y3_5,39923
+Offences against Property,Attempt to Commit Dacoity/Robbery,False,y3_5,378
+Offences against Property,Dacoity,False,y3_5,7810
+Offences against Property,Making Preparation and Assembly for committing Dacoity,False,y3_5,6854
+Offences against Property,Criminal Misappropriation,False,y3_5,320
+Offences against Property,Criminal Breach of Trust,False,y3_5,29698
+Offences against Property,Dishonestly Receiving/Dealing-in Stolen Property,False,y3_5,4893
+Offences Relating to Documents & Property Marks,Counterfeiting,False,y3_5,2175
+Offences Relating to Documents & Property Marks,"Forgery, Cheating & Fraud",False,y3_5,118762
+Miscellaneous IPC Crimes,Offences relating to Elections,False,y3_5,827
+Miscellaneous IPC Crimes,Disobedience to order duly promulgated by Public Servant,False,y3_5,10980
+Miscellaneous IPC Crimes,Harbouring an Offender,False,y3_5,40
+Miscellaneous IPC Crimes,Offences relating to Adulteration or Sale of Food/Drugs,False,y3_5,477
+Miscellaneous IPC Crimes,Rash Driving on Public way,False,y3_5,208259
+Miscellaneous IPC Crimes,Obstruction on Public way,False,y3_5,16420
+Miscellaneous IPC Crimes,Sale of obscene Books/Objects,False,y3_5,191
+Miscellaneous IPC Crimes,Obscene Acts and Songs at Public Places,False,y3_5,18876
+Miscellaneous IPC Crimes,Offences relating to Religion,False,y3_5,1089
+Miscellaneous IPC Crimes,Cheating by Impersonation,False,y3_5,442
+Miscellaneous IPC Crimes,Offences related to Mischief,False,y3_5,1746
+Miscellaneous IPC Crimes,Arson,False,y3_5,10154
+Miscellaneous IPC Crimes,Criminal Trespass,False,y3_5,28883
+Miscellaneous IPC Crimes,Cruelty by Husband or his Relatives,True,y3_5,148549
+Miscellaneous IPC Crimes,Circulate False/Fake News/Rumours,False,y3_5,119
+Miscellaneous IPC Crimes,Criminal Intimidation,False,y3_5,64749
+Miscellaneous IPC Crimes,Insult to the Modesty of Women,True,y3_5,8497
+Other IPC crimes,Other IPC crimes,False,y3_5,425866
+Offences Affecting the Human Body,Murder,False,y5_10,28417
+Offences Affecting the Human Body,Culpable Homicide not amounting to Murder,False,y5_10,2546
+Offences Affecting the Human Body,Causing Death by Negligence,False,y5_10,59777
+Offences Affecting the Human Body,Dowry Deaths,True,y5_10,4564
+Offences Affecting the Human Body,Abetment of Suicide,False,y5_10,3318
+Offences Affecting the Human Body,Attempt to Commit Murder,False,y5_10,39845
+Offences Affecting the Human Body,Attempt to commit Culpable Homicide,False,y5_10,3630
+Offences Affecting the Human Body,Attempt to Commit Suicide,False,y5_10,565
+Offences Affecting the Human Body,"Miscarriage, Infanticide, Foeticide and Abandonment",False,y5_10,213
+Offences Affecting the Human Body,Hurt,False,y5_10,300944
+Offences Affecting the Human Body,Wrongful Restraint/Confinement,False,y5_10,5064
+Offences Affecting the Human Body,Assault on Women with Intent to Outrage her Modesty,True,y5_10,31960
+Offences Affecting the Human Body,Kidnapping and Abduction,True,y5_10,20729
+Offences Affecting the Human Body,Human Trafficking,True,y5_10,206
+Offences Affecting the Human Body,Exploitation of Trafficked Person,False,y5_10,26
+Offences Affecting the Human Body,Selling of Minors for Prostitution,True,y5_10,83
+Offences Affecting the Human Body,Buying of Minors for Prostitution,True,y5_10,9
+Offences Affecting the Human Body,Rape,True,y5_10,14090
+Offences Affecting the Human Body,Attempt to Commit Rape,True,y5_10,1743
+Offences Affecting the Human Body,Unnatural Offences,False,y5_10,269
+Offences against the State,Offences against State,False,y5_10,78
+Offences against Public Tranquillity,Unlawful Assembly,False,y5_10,4334
+Offences against Public Tranquillity,Riots,False,y5_10,57893
+Offences against Public Tranquillity,Offences promoting enmity between different groups,False,y5_10,193
+Offences against Public Tranquillity,Affray,False,y5_10,998
+Offences against Property,Theft,False,y5_10,108951
+Offences against Property,Burglary,False,y5_10,31151
+Offences against Property,Extortion & Blackmailing,False,y5_10,2860
+Offences against Property,Robbery,False,y5_10,19084
+Offences against Property,Attempt to Commit Dacoity/Robbery,False,y5_10,67
+Offences against Property,Dacoity,False,y5_10,4601
+Offences against Property,Making Preparation and Assembly for committing Dacoity,False,y5_10,3594
+Offences against Property,Criminal Misappropriation,False,y5_10,18
+Offences against Property,Criminal Breach of Trust,False,y5_10,16406
+Offences against Property,Dishonestly Receiving/Dealing-in Stolen Property,False,y5_10,1771
+Offences Relating to Documents & Property Marks,Counterfeiting,False,y5_10,1285
+Offences Relating to Documents & Property Marks,"Forgery, Cheating & Fraud",False,y5_10,63758
+Miscellaneous IPC Crimes,Offences relating to Elections,False,y5_10,306
+Miscellaneous IPC Crimes,Disobedience to order duly promulgated by Public Servant,False,y5_10,2430
+Miscellaneous IPC Crimes,Harbouring an Offender,False,y5_10,7
+Miscellaneous IPC Crimes,Offences relating to Adulteration or Sale of Food/Drugs,False,y5_10,162
+Miscellaneous IPC Crimes,Rash Driving on Public way,False,y5_10,83227
+Miscellaneous IPC Crimes,Obstruction on Public way,False,y5_10,11197
+Miscellaneous IPC Crimes,Sale of obscene Books/Objects,False,y5_10,34
+Miscellaneous IPC Crimes,Obscene Acts and Songs at Public Places,False,y5_10,6793
+Miscellaneous IPC Crimes,Offences relating to Religion,False,y5_10,496
+Miscellaneous IPC Crimes,Cheating by Impersonation,False,y5_10,271
+Miscellaneous IPC Crimes,Offences related to Mischief,False,y5_10,512
+Miscellaneous IPC Crimes,Arson,False,y5_10,3998
+Miscellaneous IPC Crimes,Criminal Trespass,False,y5_10,12361
+Miscellaneous IPC Crimes,Cruelty by Husband or his Relatives,True,y5_10,75305
+Miscellaneous IPC Crimes,Circulate False/Fake News/Rumours,False,y5_10,21
+Miscellaneous IPC Crimes,Criminal Intimidation,False,y5_10,21721
+Miscellaneous IPC Crimes,Insult to the Modesty of Women,True,y5_10,3172
+Other IPC crimes,Other IPC crimes,False,y5_10,211819
+Offences Affecting the Human Body,Murder,False,y10plus,10752
+Offences Affecting the Human Body,Culpable Homicide not amounting to Murder,False,y10plus,593
+Offences Affecting the Human Body,Causing Death by Negligence,False,y10plus,13679
+Offences Affecting the Human Body,Dowry Deaths,True,y10plus,952
+Offences Affecting the Human Body,Abetment of Suicide,False,y10plus,1078
+Offences Affecting the Human Body,Attempt to Commit Murder,False,y10plus,11444
+Offences Affecting the Human Body,Attempt to commit Culpable Homicide,False,y10plus,1057
+Offences Affecting the Human Body,Attempt to Commit Suicide,False,y10plus,186
+Offences Affecting the Human Body,"Miscarriage, Infanticide, Foeticide and Abandonment",False,y10plus,79
+Offences Affecting the Human Body,Hurt,False,y10plus,78752
+Offences Affecting the Human Body,Wrongful Restraint/Confinement,False,y10plus,3553
+Offences Affecting the Human Body,Assault on Women with Intent to Outrage her Modesty,True,y10plus,7540
+Offences Affecting the Human Body,Kidnapping and Abduction,True,y10plus,6636
+Offences Affecting the Human Body,Human Trafficking,True,y10plus,45
+Offences Affecting the Human Body,Exploitation of Trafficked Person,False,y10plus,16
+Offences Affecting the Human Body,Selling of Minors for Prostitution,True,y10plus,82
+Offences Affecting the Human Body,Buying of Minors for Prostitution,True,y10plus,4
+Offences Affecting the Human Body,Rape,True,y10plus,3973
+Offences Affecting the Human Body,Attempt to Commit Rape,True,y10plus,592
+Offences Affecting the Human Body,Unnatural Offences,False,y10plus,94
+Offences against the State,Offences against State,False,y10plus,101
+Offences against Public Tranquillity,Unlawful Assembly,False,y10plus,810
+Offences against Public Tranquillity,Riots,False,y10plus,21289
+Offences against Public Tranquillity,Offences promoting enmity between different groups,False,y10plus,37
+Offences against Public Tranquillity,Affray,False,y10plus,156
+Offences against Property,Theft,False,y10plus,39492
+Offences against Property,Burglary,False,y10plus,9485
+Offences against Property,Extortion & Blackmailing,False,y10plus,1209
+Offences against Property,Robbery,False,y10plus,5281
+Offences against Property,Attempt to Commit Dacoity/Robbery,False,y10plus,33
+Offences against Property,Dacoity,False,y10plus,2647
+Offences against Property,Making Preparation and Assembly for committing Dacoity,False,y10plus,973
+Offences against Property,Criminal Misappropriation,False,y10plus,5
+Offences against Property,Criminal Breach of Trust,False,y10plus,7451
+Offences against Property,Dishonestly Receiving/Dealing-in Stolen Property,False,y10plus,1128
+Offences Relating to Documents & Property Marks,Counterfeiting,False,y10plus,537
+Offences Relating to Documents & Property Marks,"Forgery, Cheating & Fraud",False,y10plus,25125
+Miscellaneous IPC Crimes,Offences relating to Elections,False,y10plus,48
+Miscellaneous IPC Crimes,Disobedience to order duly promulgated by Public Servant,False,y10plus,1562
+Miscellaneous IPC Crimes,Harbouring an Offender,False,y10plus,1
+Miscellaneous IPC Crimes,Offences relating to Adulteration or Sale of Food/Drugs,False,y10plus,20
+Miscellaneous IPC Crimes,Rash Driving on Public way,False,y10plus,25042
+Miscellaneous IPC Crimes,Obstruction on Public way,False,y10plus,3758
+Miscellaneous IPC Crimes,Sale of obscene Books/Objects,False,y10plus,87
+Miscellaneous IPC Crimes,Obscene Acts and Songs at Public Places,False,y10plus,1090
+Miscellaneous IPC Crimes,Offences relating to Religion,False,y10plus,89
+Miscellaneous IPC Crimes,Cheating by Impersonation,False,y10plus,257
+Miscellaneous IPC Crimes,Offences related to Mischief,False,y10plus,156
+Miscellaneous IPC Crimes,Arson,False,y10plus,1178
+Miscellaneous IPC Crimes,Criminal Trespass,False,y10plus,5128
+Miscellaneous IPC Crimes,Cruelty by Husband or his Relatives,True,y10plus,21827
+Miscellaneous IPC Crimes,Circulate False/Fake News/Rumours,False,y10plus,9
+Miscellaneous IPC Crimes,Criminal Intimidation,False,y10plus,6918
+Miscellaneous IPC Crimes,Insult to the Modesty of Women,True,y10plus,1374
+Other IPC crimes,Other IPC crimes,False,y10plus,74604

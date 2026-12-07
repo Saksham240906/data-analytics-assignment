@@ -1,0 +1,1394 @@
+{
+  "shapes": {
+    "S1": [
+      39,
+      12
+    ],
+    "S2": [
+      39,
+      22
+    ],
+    "S3": [
+      69,
+      22
+    ],
+    "S4": [
+      62,
+      9
+    ],
+    "S5": [
+      31,
+      6
+    ],
+    "S6": [
+      33,
+      6
+    ]
+  },
+  "audit": {
+    "columns": [
+      "check",
+      "result",
+      "detail"
+    ],
+    "index": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "data": [
+      [
+        "4A.6 total for trial = carried over + sent this year",
+        "PASS",
+        ""
+      ],
+      [
+        "4A.6 pending at year end = total - disposed by court",
+        "PASS",
+        ""
+      ],
+      [
+        "4A.6 trials completed = convicted + discharged + acquitted",
+        "PASS",
+        ""
+      ],
+      [
+        "4A.6 published pendency % = recomputed (+-0.1)",
+        "PASS",
+        ""
+      ],
+      [
+        "4A.6 States + UTs add up to All-India",
+        "PASS",
+        "(541,800)"
+      ],
+      [
+        "18A.7 age bands add up to cases pending",
+        "FLAG",
+        "-> ['Riots']: bands sum to 502,725, published 502,726"
+      ],
+      [
+        "RS262 disposal rate = disposed / instituted x 100",
+        "PASS",
+        ""
+      ],
+      [
+        "RS270 no trial time where zero FTSCs function",
+        "FLAG",
+        "-> ['Jharkhand']"
+      ],
+      [
+        "S1 every CVR / CPP within [0, 100]",
+        "PASS",
+        ""
+      ]
+    ]
+  },
+  "conflicts": {
+    "columns": [
+      "ftsc_courts_2023",
+      "ftsc_courts_2025"
+    ],
+    "index": [
+      "Andaman and Nicobar Islands",
+      "Arunachal Pradesh",
+      "Bihar",
+      "Haryana",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Maharashtra",
+      "Tamil Nadu",
+      "West Bengal"
+    ],
+    "data": [
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        0
+      ],
+      [
+        46.0,
+        54
+      ],
+      [
+        16.0,
+        18
+      ],
+      [
+        22.0,
+        0
+      ],
+      [
+        31.0,
+        30
+      ],
+      [
+        54.0,
+        55
+      ],
+      [
+        20.0,
+        37
+      ],
+      [
+        14.0,
+        20
+      ],
+      [
+        3.0,
+        8
+      ]
+    ]
+  },
+  "imputation": {
+    "columns": [
+      "RMSE",
+      "MAE"
+    ],
+    "index": [
+      "k-NN (k=5)",
+      "Median",
+      "Regression (iterative)",
+      "Mean"
+    ],
+    "data": [
+      [
+        15.727950661163712,
+        9.103200000000001
+      ],
+      [
+        20.232389873665444,
+        15.020000000000003
+      ],
+      [
+        20.788520637542447,
+        11.364052325383604
+      ],
+      [
+        21.245632167147967,
+        16.91980105820106
+      ]
+    ]
+  },
+  "imputed_gaps": [
+    [
+      "Ladakh",
+      2016,
+      55.4
+    ],
+    [
+      "Ladakh",
+      2017,
+      51.7
+    ],
+    [
+      "Ladakh",
+      2018,
+      61.3
+    ],
+    [
+      "Ladakh",
+      2019,
+      58.7
+    ],
+    [
+      "Lakshadweep",
+      2016,
+      19.2
+    ],
+    [
+      "Lakshadweep",
+      2017,
+      20.6
+    ],
+    [
+      "Lakshadweep",
+      2018,
+      26.1
+    ]
+  ],
+  "outliers": {
+    "columns": [
+      "n",
+      "|z|>3",
+      "|z|>2",
+      "Tukey fences",
+      "Tukey outliers"
+    ],
+    "index": [
+      "CAC cases pending trial 2022",
+      "Avg FTSC trial days 2024",
+      "CAC conviction rate % 2022",
+      "CAW pendency % 2020"
+    ],
+    "data": [
+      [
+        36,
+        "Uttar Pradesh",
+        "Madhya Pradesh, Maharashtra, Uttar Pradesh",
+        "[-29,167.1, 50,333.9]",
+        "Madhya Pradesh, Maharashtra, Uttar Pradesh"
+      ],
+      [
+        29,
+        "-",
+        "Delhi",
+        "[-160.0, 1,600.0]",
+        "Delhi"
+      ],
+      [
+        36,
+        "-",
+        "Lakshadweep",
+        "[-38.5, 104.6]",
+        "-"
+      ],
+      [
+        36,
+        "Ladakh",
+        "Ladakh",
+        "[84.5, 104.1]",
+        "Ladakh, Puducherry"
+      ]
+    ]
+  },
+  "binning": {
+    "columns": [
+      "n",
+      "low",
+      "high",
+      "mean"
+    ],
+    "index": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "data": [
+      [
+        8,
+        180.0,
+        500.0,
+        373.0
+      ],
+      [
+        7,
+        512.0,
+        796.0,
+        598.0
+      ],
+      [
+        7,
+        817.0,
+        940.0,
+        890.0
+      ],
+      [
+        7,
+        941.0,
+        1640.0,
+        1293.0
+      ]
+    ]
+  },
+  "pairs": {
+    "columns": [
+      "attribute A",
+      "attribute B",
+      "r"
+    ],
+    "index": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "data": [
+      [
+        "cac_total_for_trial",
+        "cac_pending_end",
+        0.9989105010304624
+      ],
+      [
+        "cac_cvr_2022",
+        "cac_acquittal_share",
+        -0.9775038881791619
+      ],
+      [
+        "cac_new_share",
+        "caw_cpp_2020",
+        -0.844827503370397
+      ],
+      [
+        "caw_cvr_2020",
+        "ftsc_cvr_2025",
+        0.6980113104209438
+      ],
+      [
+        "cac_cvr_2022",
+        "ftsc_cvr_2025",
+        0.609514964387904
+      ],
+      [
+        "cac_acquittal_share",
+        "ftsc_cvr_2025",
+        -0.5906976854885254
+      ],
+      [
+        "cac_acquittal_share",
+        "caw_cvr_2020",
+        -0.5859144054542296
+      ],
+      [
+        "cac_new_share",
+        "trial_days_2024",
+        -0.5620978339467906
+      ]
+    ]
+  },
+  "chi_region": {
+    "chi2": 10.600375939849624,
+    "dof": 10,
+    "p": 0.38948737261157607,
+    "cramers_v": 0.383702285123535,
+    "small_expected_pct": 100.0
+  },
+  "ct_region": {
+    "columns": [
+      "<=90%",
+      "90-95%",
+      ">95%"
+    ],
+    "index": [
+      "Central",
+      "East",
+      "North",
+      "North-East",
+      "South",
+      "West"
+    ],
+    "data": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        3
+      ],
+      [
+        5,
+        2,
+        1
+      ],
+      [
+        4,
+        2,
+        2
+      ],
+      [
+        6,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        1
+      ]
+    ]
+  },
+  "leakage": {
+    "columns": [
+      "balanced_accuracy",
+      "sd"
+    ],
+    "index": [
+      "Leakage-free Pipeline (preprocessing inside each fold)",
+      "Leakage-free Pipeline - decision tree (depth 2)",
+      "LEAKY: imputer/scaler fitted on all rows before CV",
+      "LEAKY: target-derived feature included"
+    ],
+    "data": [
+      [
+        0.7300000000000001,
+        0.13254716141811562
+      ],
+      [
+        0.5875,
+        0.1284523257866513
+      ],
+      [
+        0.725,
+        0.11858541225631422
+      ],
+      [
+        0.8462500000000001,
+        0.11585955938117493
+      ]
+    ]
+  },
+  "coef": {
+    "disposal_rate_2023": -0.7132491550873769,
+    "caw_cpp_trend": -0.6726553015398422,
+    "cac_share_without_trial": -0.6425967007489622,
+    "cac_total_for_trial": -0.20168919161968876,
+    "cac_new_share": -0.1537718919746294,
+    "cac_cvr_2022": 0.09876544677600323,
+    "caw_cpp_2020": 0.1877053132223106,
+    "trial_days_2024": 0.4315176185515908,
+    "caw_cvr_2020": 0.5255139135808405
+  },
+  "scaling": {
+    "columns": [
+      "raw",
+      "z_score",
+      "robust"
+    ],
+    "index": [
+      "Ladakh",
+      "Arunachal Pradesh",
+      "Jharkhand",
+      "Odisha",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Uttar Pradesh"
+    ],
+    "data": [
+      [
+        10,
+        -0.74,
+        -0.28
+      ],
+      [
+        630,
+        -0.71,
+        -0.26
+      ],
+      [
+        6166,
+        -0.46,
+        -0.0
+      ],
+      [
+        22421,
+        0.28,
+        0.74
+      ],
+      [
+        68853,
+        2.39,
+        2.88
+      ],
+      [
+        74000,
+        2.62,
+        3.11
+      ],
+      [
+        89306,
+        3.32,
+        3.81
+      ]
+    ]
+  },
+  "pca_ev": {
+    "PC1": 0.5374154972565879,
+    "PC2": 0.19349367923736172,
+    "PC3": 0.09546615907648312,
+    "PC4": 0.09153679552293888,
+    "PC5": 0.03769741362507248,
+    "PC6": 0.034702173580779594,
+    "PC7": 0.008414055840836198,
+    "PC8": 0.001274225859940029
+  },
+  "pca_load": {
+    "columns": [
+      "PC1",
+      "PC2"
+    ],
+    "index": [
+      "caw_cpp_2020",
+      "caw_cvr_2020",
+      "cac_cvr_2022",
+      "cac_cpp_2022",
+      "cac_share_without_trial",
+      "cac_acquittal_share",
+      "cac_new_share",
+      "cac_total_for_trial"
+    ],
+    "data": [
+      [
+        0.7203613668953188,
+        -0.09424474761570845
+      ],
+      [
+        -0.10516493842114771,
+        0.5069509262678842
+      ],
+      [
+        0.12710609422750502,
+        0.4924390715821279
+      ],
+      [
+        0.16963345563935106,
+        0.35740787066793606
+      ],
+      [
+        0.08677414881042578,
+        -0.29048488009762946
+      ],
+      [
+        -0.1391606891584461,
+        -0.49945097180957854
+      ],
+      [
+        -0.6076300173046428,
+        0.02830826847767548
+      ],
+      [
+        0.17023125480121729,
+        -0.1710203607640275
+      ]
+    ]
+  },
+  "haar": {
+    "columns": [
+      "compression",
+      "energy_retained_%",
+      "mean_RMSE",
+      "max_RMSE"
+    ],
+    "index": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "data": [
+      [
+        "4.0:1",
+        77.21698553690092,
+        0.09580382726336492,
+        0.15877118620001163
+      ],
+      [
+        "2.7:1",
+        90.0917482530334,
+        0.0617515266909862,
+        0.1001511337068352
+      ],
+      [
+        "2.0:1",
+        96.77082061906546,
+        0.03183461855244425,
+        0.05304991148383179
+      ],
+      [
+        "1.0:1",
+        100.0,
+        8.091447924019464e-17,
+        1.2944338730181992e-16
+      ]
+    ]
+  },
+  "regression": {
+    "intercept": -0.15352476940980253,
+    "slope": 1.005937439642226,
+    "r2": 0.9988708446752443,
+    "cpp_trend_pp_per_year": 1.6041587301587301
+  },
+  "kmeans": {
+    "columns": [
+      "cac_cpp_2022",
+      "cac_cvr_2022",
+      "caw_cpp_2020",
+      "caw_cvr_2020",
+      "cac_share_without_trial",
+      "n",
+      "members"
+    ],
+    "index": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "data": [
+      [
+        97.0,
+        67.2,
+        99.2,
+        33.4,
+        0.4,
+        4,
+        "Arunachal Pradesh, Bihar, Manipur, Uttarakhand"
+      ],
+      [
+        86.9,
+        23.8,
+        93.6,
+        20.3,
+        3.3,
+        8,
+        "Assam, Haryana, Karnataka, Kerala, Madhya Pradesh, Punjab, Tamil Nadu, Andaman and Nicobar Islands"
+      ],
+      [
+        89.5,
+        39.0,
+        96.5,
+        20.0,
+        15.6,
+        3,
+        "Himachal Pradesh, Tripura, Delhi"
+      ],
+      [
+        91.4,
+        53.2,
+        92.3,
+        50.1,
+        2.9,
+        6,
+        "Chhattisgarh, Jharkhand, Meghalaya, Mizoram, Rajasthan, Uttar Pradesh"
+      ],
+      [
+        95.2,
+        13.9,
+        98.2,
+        7.0,
+        2.7,
+        6,
+        "Goa, Gujarat, Maharashtra, Odisha, West Bengal, Jammu and Kashmir"
+      ],
+      [
+        86.6,
+        19.0,
+        87.0,
+        16.0,
+        12.7,
+        2,
+        "Andhra Pradesh, Telangana"
+      ]
+    ]
+  },
+  "silhouette": {
+    "3": 0.29533048381086663,
+    "4": 0.28148061874492475,
+    "5": 0.28017978304836083,
+    "6": 0.320349747270694
+  },
+  "sampling": {
+    "columns": [
+      "population",
+      "stratified",
+      "simple_random"
+    ],
+    "index": [
+      "Central",
+      "East",
+      "North",
+      "North-East",
+      "South",
+      "West",
+      "mean of caw_cpp"
+    ],
+    "data": [
+      [
+        0.114,
+        0.114,
+        0.086
+      ],
+      [
+        0.114,
+        0.114,
+        0.157
+      ],
+      [
+        0.205,
+        0.2,
+        0.243
+      ],
+      [
+        0.227,
+        0.229,
+        0.186
+      ],
+      [
+        0.227,
+        0.229,
+        0.243
+      ],
+      [
+        0.114,
+        0.114,
+        0.086
+      ],
+      [
+        88.37897727272727,
+        87.73285714285714,
+        88.84571428571428
+      ]
+    ]
+  },
+  "discretisation": {
+    "trial_days_2024": {
+      "cuts": [
+        839.0,
+        926.5
+      ],
+      "table": [
+        [
+          11,
+          5
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "intervals": [
+        "(-inf, 839.0]",
+        "(839.0, 926.5]",
+        "(926.5, inf]"
+      ]
+    },
+    "caw_cpp_2020": {
+      "cuts": [
+        96.9
+      ],
+      "table": [
+        [
+          18,
+          9
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "intervals": [
+        "(-inf, 96.9]",
+        "(96.9, inf]"
+      ]
+    }
+  },
+  "olap_rollup": {
+    "columns": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "index": [
+      "North",
+      "Central",
+      "East",
+      "North-East",
+      "West",
+      "South"
+    ],
+    "data": [
+      [
+        83.8,
+        82.0,
+        84.6,
+        85.9,
+        90.5
+      ],
+      [
+        84.0,
+        85.3,
+        88.2,
+        86.0,
+        94.2
+      ],
+      [
+        91.6,
+        93.4,
+        94.4,
+        94.4,
+        97.3
+      ],
+      [
+        83.8,
+        84.8,
+        88.0,
+        89.0,
+        94.4
+      ],
+      [
+        88.6,
+        88.2,
+        88.3,
+        90.1,
+        94.9
+      ],
+      [
+        87.5,
+        86.7,
+        88.0,
+        87.8,
+        90.0
+      ]
+    ]
+  },
+  "olap_drill": {
+    "columns": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "index": [
+      "Bihar",
+      "Jharkhand",
+      "Odisha",
+      "West Bengal"
+    ],
+    "data": [
+      [
+        94.3,
+        95.5,
+        97.3,
+        96.1,
+        99.4
+      ],
+      [
+        83.5,
+        86.5,
+        88.1,
+        88.3,
+        92.2
+      ],
+      [
+        92.3,
+        94.7,
+        94.7,
+        96.5,
+        98.9
+      ],
+      [
+        96.3,
+        97.0,
+        97.5,
+        96.8,
+        98.8
+      ]
+    ]
+  },
+  "olap_pivot": {
+    "columns": [
+      "North",
+      "Central",
+      "East",
+      "North-East",
+      "West",
+      "South"
+    ],
+    "index": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "data": [
+      [
+        20.4,
+        38.4,
+        14.9,
+        42.5,
+        7.8,
+        18.6
+      ],
+      [
+        22.8,
+        49.7,
+        18.8,
+        42.0,
+        9.7,
+        9.0
+      ],
+      [
+        24.9,
+        45.5,
+        16.9,
+        43.1,
+        9.8,
+        17.6
+      ],
+      [
+        25.8,
+        41.2,
+        18.5,
+        44.2,
+        7.0,
+        20.8
+      ],
+      [
+        32.0,
+        43.4,
+        26.5,
+        39.2,
+        10.3,
+        28.4
+      ]
+    ]
+  },
+  "olap_roll2": {
+    "columns": [
+      "m3_6",
+      "m6_12",
+      "y1_3",
+      "y3_5",
+      "y5_10",
+      "y10plus"
+    ],
+    "index": [
+      "Miscellaneous IPC Crimes",
+      "Offences Affecting the Human Body",
+      "Offences Relating to Documents & Property Marks",
+      "Offences against Property",
+      "Offences against Public Tranquillity",
+      "Offences against the State",
+      "Other IPC crimes"
+    ],
+    "data": [
+      [
+        497678,
+        673589,
+        1132945,
+        520298,
+        222013,
+        68544
+      ],
+      [
+        521537,
+        916103,
+        1816797,
+        1098390,
+        517998,
+        141107
+      ],
+      [
+        32645,
+        70661,
+        173853,
+        120937,
+        65043,
+        25662
+      ],
+      [
+        142336,
+        285871,
+        694959,
+        397059,
+        188503,
+        67704
+      ],
+      [
+        50490,
+        92819,
+        205634,
+        133453,
+        63418,
+        22292
+      ],
+      [
+        14,
+        54,
+        168,
+        162,
+        78,
+        101
+      ],
+      [
+        269033,
+        423363,
+        744092,
+        425866,
+        211819,
+        74604
+      ]
+    ]
+  },
+  "olap_slice": {
+    "columns": [
+      "region",
+      "caw_cpp",
+      "caw_cvr"
+    ],
+    "index": [
+      "Arunachal Pradesh",
+      "Bihar",
+      "Manipur",
+      "Odisha",
+      "West Bengal"
+    ],
+    "data": [
+      [
+        "North-East",
+        99.9,
+        25.0
+      ],
+      [
+        "East",
+        99.4,
+        43.9
+      ],
+      [
+        "North-East",
+        98.9,
+        22.2
+      ],
+      [
+        "East",
+        98.9,
+        9.2
+      ],
+      [
+        "East",
+        98.8,
+        2.0
+      ]
+    ]
+  },
+  "olap_slice10": {
+    "columns": [
+      "cases"
+    ],
+    "index": [
+      "Cruelty by Husband or his Relatives",
+      "Assault on Women with Intent to Outrage her Modesty",
+      "Kidnapping and Abduction",
+      "Rape",
+      "Insult to the Modesty of Women",
+      "Dowry Deaths",
+      "Attempt to Commit Rape",
+      "Selling of Minors for Prostitution",
+      "Human Trafficking",
+      "Buying of Minors for Prostitution"
+    ],
+    "data": [
+      [
+        21827
+      ],
+      [
+        7540
+      ],
+      [
+        6636
+      ],
+      [
+        3973
+      ],
+      [
+        1374
+      ],
+      [
+        952
+      ],
+      [
+        592
+      ],
+      [
+        82
+      ],
+      [
+        45
+      ],
+      [
+        4
+      ]
+    ]
+  },
+  "describe": {
+    "columns": [
+      "count",
+      "mean",
+      "50%",
+      "std",
+      "min",
+      "max"
+    ],
+    "index": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "data": [
+      [
+        35.0,
+        86.09,
+        87.0,
+        8.38,
+        60.7,
+        100.0
+      ],
+      [
+        35.0,
+        86.13,
+        88.0,
+        9.8,
+        67.1,
+        100.0
+      ],
+      [
+        35.0,
+        88.11,
+        90.3,
+        8.54,
+        68.2,
+        100.0
+      ],
+      [
+        35.0,
+        88.51,
+        88.9,
+        6.91,
+        75.9,
+        99.4
+      ],
+      [
+        36.0,
+        92.92,
+        94.0,
+        7.06,
+        59.2,
+        99.9
+      ]
+    ]
+  },
+  "hypotheses": {
+    "H1": {
+      "F": 4.1106185738015375,
+      "p": 0.0033141730757574304,
+      "eta2": 0.08772010910030315,
+      "levene_p": 0.017467632480458958,
+      "kruskal_p": 0.0009918837104482573,
+      "wilcoxon_p": 8.37560466339872e-06,
+      "median_change": 8.0
+    },
+    "H2": {
+      "F": 0.5060852432925286,
+      "p": 0.7692871136100241,
+      "eta2": 0.07778644520747412,
+      "levene_p": 0.8863845032643602,
+      "kruskal_p": 0.5858636511567139
+    },
+    "H3": {
+      "r": -0.07714822009595862,
+      "p": 0.6907961553157029,
+      "n": 29,
+      "spearman_p": 0.5940312948755789
+    },
+    "H4": {
+      "chi2": 5880.13005684311,
+      "dof": 5,
+      "p": 0.0,
+      "cramers_v": 0.021178598722796132,
+      "small_expected_pct": 0.0,
+      "old_related": 33.3,
+      "old_other": 33.3
+    }
+  },
+  "region_stats": {
+    "columns": [
+      "count",
+      "mean",
+      "median"
+    ],
+    "index": [
+      "North",
+      "Central",
+      "East",
+      "North-East",
+      "West",
+      "South"
+    ],
+    "data": [
+      [
+        8,
+        88.84,
+        89.75
+      ],
+      [
+        4,
+        92.22,
+        91.75
+      ],
+      [
+        4,
+        94.52,
+        96.3
+      ],
+      [
+        8,
+        90.25,
+        91.7
+      ],
+      [
+        4,
+        88.6,
+        93.5
+      ],
+      [
+        8,
+        89.79,
+        87.85
+      ]
+    ]
+  },
+  "age_profile": {
+    "columns": [
+      "m3_6",
+      "m6_12",
+      "y1_3",
+      "y3_5",
+      "y5_10",
+      "y10plus"
+    ],
+    "index": [
+      "Rape",
+      "Attempt to Commit Rape",
+      "Assault on Women with Intent to Outrage her Modesty",
+      "Cruelty by Husband or his Relatives",
+      "Dowry Deaths",
+      "Kidnapping and Abduction",
+      "Insult to the Modesty of Women",
+      "ALL cognizable IPC"
+    ],
+    "data": [
+      [
+        10.2,
+        18.7,
+        38.8,
+        21.1,
+        8.8,
+        2.5
+      ],
+      [
+        8.8,
+        17.5,
+        36.8,
+        22.7,
+        10.6,
+        3.6
+      ],
+      [
+        11.2,
+        21.5,
+        39.4,
+        18.6,
+        7.5,
+        1.8
+      ],
+      [
+        9.2,
+        16.5,
+        36.6,
+        22.8,
+        11.6,
+        3.4
+      ],
+      [
+        10.0,
+        18.5,
+        37.2,
+        23.4,
+        9.0,
+        1.9
+      ],
+      [
+        10.7,
+        19.4,
+        38.2,
+        20.9,
+        8.2,
+        2.6
+      ],
+      [
+        9.2,
+        17.6,
+        40.6,
+        21.2,
+        7.9,
+        3.4
+      ],
+      [
+        11.5,
+        18.8,
+        36.4,
+        20.6,
+        9.7,
+        3.1
+      ]
+    ]
+  },
+  "funnel": {
+    "Total cases for trial": 588214,
+    "Disposed by courts": 46414,
+    "Trials completed": 44340,
+    "Convicted": 14890,
+    "Acquitted": 27374,
+    "Discharged": 2076,
+    "Pending at year end": 541800
+  },
+  "years_to_clear": {
+    "Uttarakhand": 38.6,
+    "Arunachal Pradesh": 34.0,
+    "West Bengal": 33.1,
+    "Delhi": 32.5,
+    "Bihar": 31.9,
+    "Gujarat": 23.9,
+    "Odisha": 21.5,
+    "Manipur": 19.5
+  },
+  "pocso": {
+    "pending": 239188,
+    "cvr": 31.7,
+    "cpp": 89.2,
+    "acquitted": 18202,
+    "convicted": 8909
+  },
+  "key": {
+    "caw_cpp_2016": 89.8,
+    "caw_cpp_2020": 95.5,
+    "caw_cvr_2016": 18.9,
+    "caw_cvr_2020": 29.8,
+    "cac_total_for_trial": 588214,
+    "cac_disposed": 46414,
+    "cac_pending": 541800,
+    "cac_cpp": 92.1,
+    "years_to_clear": 11.67320205110527,
+    "trial_days_min": 180.0,
+    "trial_days_max": 1640.0
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "check": "4A.6 total for trial = carried over + sent this year",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "4A.6 pending at year end = total - disposed by court",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "4A.6 trials completed = convicted + discharged + acquitted",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "4A.6 published pendency % = recomputed (+-0.1)",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "4A.6 States + UTs add up to All-India",
+    "result": "PASS",
+    "detail": "(541,800)"
+  },
+  {
+    "check": "18A.7 age bands add up to cases pending",
+    "result": "FLAG",
+    "detail": "-> ['Riots']: bands sum to 502,725, published 502,726"
+  },
+  {
+    "check": "RS262 disposal rate = disposed / instituted x 100",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "RS270 no trial time where zero FTSCs function",
+    "result": "FLAG",
+    "detail": "-> ['Jharkhand']"
+  },
+  {
+    "check": "S1 every CVR / CPP within [0, 100]",
+    "result": "PASS",
+    "detail": ""
+  }
+]

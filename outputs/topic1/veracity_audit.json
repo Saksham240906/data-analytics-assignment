@@ -1,0 +1,62 @@
+[
+  {
+    "check": "2021: arms & ammunition components add to totals",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "2021: State/UT rows add to All-India total arms",
+    "result": "PASS",
+    "detail": "(84,623)"
+  },
+  {
+    "check": "2021: serial numbers unique",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "2022: arms & ammunition components add to totals",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "2022: State/UT rows add to All-India total arms",
+    "result": "PASS",
+    "detail": "(104,390)"
+  },
+  {
+    "check": "2022: serial numbers unique",
+    "result": "FLAG",
+    "detail": "-> Sl. No. '1' used for ['Andhra Pradesh', 'Madhya Pradesh'] (source typo; rows keyed by name)"
+  },
+  {
+    "check": "2023: arms & ammunition components add to totals",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "2023: State/UT rows add to All-India total arms",
+    "result": "PASS",
+    "detail": "(82,756)"
+  },
+  {
+    "check": "2023: serial numbers unique",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "2019: charge-sheeted <= registered",
+    "result": "FLAG",
+    "detail": "-> ['Meghalaya', 'Uttar Pradesh', 'Dadra & Nagar Haveli']: charge-sheets include earlier-year cases (rate capped at 100%)"
+  },
+  {
+    "check": "2019: rows add to All-India cases",
+    "result": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "FDI: parsed amounts reproduce published total (Rs 96.1 crore)",
+    "result": "PASS",
+    "detail": ""
+  }
+]

@@ -1,0 +1,841 @@
+state,year,cell,count,source,licence,item,region
+Andaman and Nicobar Islands,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Andhra Pradesh,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Arunachal Pradesh,2021,ne_lic_arms,2,NE insurgent,Licensed,Arms,North-East
+Assam,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Bihar,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Chandigarh,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Chhattisgarh,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Delhi,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Goa,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Gujarat,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Haryana,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Himachal Pradesh,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Jharkhand,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Karnataka,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Kerala,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Lakshadweep,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Madhya Pradesh,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,Central
+Maharashtra,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Manipur,2021,ne_lic_arms,1,NE insurgent,Licensed,Arms,North-East
+Meghalaya,2021,ne_lic_arms,2,NE insurgent,Licensed,Arms,North-East
+Mizoram,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Nagaland,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Odisha,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Puducherry,2021,ne_lic_arms,1,NE insurgent,Licensed,Arms,South
+Punjab,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Rajasthan,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Sikkim,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Tamil Nadu,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Telangana,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Tripura,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Uttar Pradesh,2021,ne_lic_arms,493,NE insurgent,Licensed,Arms,Central
+Uttarakhand,2021,ne_lic_arms,5,NE insurgent,Licensed,Arms,Central
+West Bengal,2021,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Andaman and Nicobar Islands,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Andhra Pradesh,2022,ne_lic_arms,4,NE insurgent,Licensed,Arms,South
+Arunachal Pradesh,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Assam,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Bihar,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Chandigarh,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Chhattisgarh,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Delhi,2022,ne_lic_arms,2,NE insurgent,Licensed,Arms,North
+Goa,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Gujarat,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Haryana,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Himachal Pradesh,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Jharkhand,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Karnataka,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Kerala,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Lakshadweep,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Madhya Pradesh,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,Central
+Maharashtra,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Manipur,2022,ne_lic_arms,1,NE insurgent,Licensed,Arms,North-East
+Meghalaya,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Mizoram,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Nagaland,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Odisha,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Puducherry,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Punjab,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Rajasthan,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Sikkim,2022,ne_lic_arms,1,NE insurgent,Licensed,Arms,North-East
+Tamil Nadu,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Telangana,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Tripura,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Uttar Pradesh,2022,ne_lic_arms,142,NE insurgent,Licensed,Arms,Central
+Uttarakhand,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,Central
+West Bengal,2022,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Andaman and Nicobar Islands,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Andhra Pradesh,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Arunachal Pradesh,2023,ne_lic_arms,1,NE insurgent,Licensed,Arms,North-East
+Assam,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Bihar,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Chandigarh,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Chhattisgarh,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Delhi,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Goa,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Gujarat,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Haryana,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Himachal Pradesh,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Jharkhand,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Karnataka,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Kerala,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Lakshadweep,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Madhya Pradesh,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,Central
+Maharashtra,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,West
+Manipur,2023,ne_lic_arms,4,NE insurgent,Licensed,Arms,North-East
+Meghalaya,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Mizoram,2023,ne_lic_arms,12,NE insurgent,Licensed,Arms,North-East
+Nagaland,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Odisha,2023,ne_lic_arms,2,NE insurgent,Licensed,Arms,East
+Puducherry,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Punjab,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Rajasthan,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North
+Sikkim,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Tamil Nadu,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Telangana,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,South
+Tripura,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,North-East
+Uttar Pradesh,2023,ne_lic_arms,109,NE insurgent,Licensed,Arms,Central
+Uttarakhand,2023,ne_lic_arms,1,NE insurgent,Licensed,Arms,Central
+West Bengal,2023,ne_lic_arms,0,NE insurgent,Licensed,Arms,East
+Andaman and Nicobar Islands,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Andhra Pradesh,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Arunachal Pradesh,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Assam,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Bihar,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Chandigarh,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Chhattisgarh,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Delhi,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Goa,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Gujarat,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Haryana,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Himachal Pradesh,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Jharkhand,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Karnataka,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Kerala,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Lakshadweep,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Madhya Pradesh,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+Maharashtra,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Manipur,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Meghalaya,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Mizoram,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Nagaland,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Odisha,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Puducherry,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Punjab,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Rajasthan,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Sikkim,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Tamil Nadu,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Telangana,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Tripura,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Uttar Pradesh,2021,ne_lic_ammo,16,NE insurgent,Licensed,Ammunition,Central
+Uttarakhand,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+West Bengal,2021,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Andaman and Nicobar Islands,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Andhra Pradesh,2022,ne_lic_ammo,11,NE insurgent,Licensed,Ammunition,South
+Arunachal Pradesh,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Assam,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Bihar,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Chandigarh,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Chhattisgarh,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Delhi,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Goa,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Gujarat,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Haryana,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Himachal Pradesh,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Jharkhand,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Karnataka,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Kerala,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Lakshadweep,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Madhya Pradesh,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+Maharashtra,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Manipur,2022,ne_lic_ammo,101,NE insurgent,Licensed,Ammunition,North-East
+Meghalaya,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Mizoram,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Nagaland,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Odisha,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Puducherry,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Punjab,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Rajasthan,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Sikkim,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Tamil Nadu,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Telangana,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Tripura,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Uttar Pradesh,2022,ne_lic_ammo,30,NE insurgent,Licensed,Ammunition,Central
+Uttarakhand,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+West Bengal,2022,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Andaman and Nicobar Islands,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Andhra Pradesh,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Arunachal Pradesh,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Assam,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Bihar,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Chandigarh,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Chhattisgarh,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Delhi,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Goa,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Gujarat,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Haryana,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Himachal Pradesh,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Jharkhand,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Karnataka,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Kerala,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Lakshadweep,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Madhya Pradesh,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+Maharashtra,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,West
+Manipur,2023,ne_lic_ammo,17,NE insurgent,Licensed,Ammunition,North-East
+Meghalaya,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Mizoram,2023,ne_lic_ammo,569,NE insurgent,Licensed,Ammunition,North-East
+Nagaland,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Odisha,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Puducherry,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Punjab,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Rajasthan,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North
+Sikkim,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Tamil Nadu,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Telangana,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,South
+Tripura,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,North-East
+Uttar Pradesh,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+Uttarakhand,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,Central
+West Bengal,2023,ne_lic_ammo,0,NE insurgent,Licensed,Ammunition,East
+Andaman and Nicobar Islands,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Andhra Pradesh,2021,ne_unl_arms,8,NE insurgent,Unlicensed,Arms,South
+Arunachal Pradesh,2021,ne_unl_arms,4,NE insurgent,Unlicensed,Arms,North-East
+Assam,2021,ne_unl_arms,128,NE insurgent,Unlicensed,Arms,North-East
+Bihar,2021,ne_unl_arms,14,NE insurgent,Unlicensed,Arms,East
+Chandigarh,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Chhattisgarh,2021,ne_unl_arms,84,NE insurgent,Unlicensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Delhi,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Goa,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Gujarat,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Haryana,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Himachal Pradesh,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2021,ne_unl_arms,395,NE insurgent,Unlicensed,Arms,North
+Jharkhand,2021,ne_unl_arms,183,NE insurgent,Unlicensed,Arms,East
+Karnataka,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Kerala,2021,ne_unl_arms,11,NE insurgent,Unlicensed,Arms,South
+Lakshadweep,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Madhya Pradesh,2021,ne_unl_arms,786,NE insurgent,Unlicensed,Arms,Central
+Maharashtra,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Manipur,2021,ne_unl_arms,96,NE insurgent,Unlicensed,Arms,North-East
+Meghalaya,2021,ne_unl_arms,1,NE insurgent,Unlicensed,Arms,North-East
+Mizoram,2021,ne_unl_arms,18,NE insurgent,Unlicensed,Arms,North-East
+Nagaland,2021,ne_unl_arms,91,NE insurgent,Unlicensed,Arms,North-East
+Odisha,2021,ne_unl_arms,3,NE insurgent,Unlicensed,Arms,East
+Puducherry,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Punjab,2021,ne_unl_arms,160,NE insurgent,Unlicensed,Arms,North
+Rajasthan,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Sikkim,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North-East
+Tamil Nadu,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Telangana,2021,ne_unl_arms,4,NE insurgent,Unlicensed,Arms,South
+Tripura,2021,ne_unl_arms,1,NE insurgent,Unlicensed,Arms,North-East
+Uttar Pradesh,2021,ne_unl_arms,3396,NE insurgent,Unlicensed,Arms,Central
+Uttarakhand,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,Central
+West Bengal,2021,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,East
+Andaman and Nicobar Islands,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Andhra Pradesh,2022,ne_unl_arms,3,NE insurgent,Unlicensed,Arms,South
+Arunachal Pradesh,2022,ne_unl_arms,13,NE insurgent,Unlicensed,Arms,North-East
+Assam,2022,ne_unl_arms,41,NE insurgent,Unlicensed,Arms,North-East
+Bihar,2022,ne_unl_arms,31,NE insurgent,Unlicensed,Arms,East
+Chandigarh,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Chhattisgarh,2022,ne_unl_arms,228,NE insurgent,Unlicensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Delhi,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Goa,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Gujarat,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Haryana,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Himachal Pradesh,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2022,ne_unl_arms,469,NE insurgent,Unlicensed,Arms,North
+Jharkhand,2022,ne_unl_arms,134,NE insurgent,Unlicensed,Arms,East
+Karnataka,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Kerala,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Lakshadweep,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Madhya Pradesh,2022,ne_unl_arms,211,NE insurgent,Unlicensed,Arms,Central
+Maharashtra,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Manipur,2022,ne_unl_arms,54,NE insurgent,Unlicensed,Arms,North-East
+Meghalaya,2022,ne_unl_arms,6,NE insurgent,Unlicensed,Arms,North-East
+Mizoram,2022,ne_unl_arms,14,NE insurgent,Unlicensed,Arms,North-East
+Nagaland,2022,ne_unl_arms,12,NE insurgent,Unlicensed,Arms,North-East
+Odisha,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,East
+Puducherry,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Punjab,2022,ne_unl_arms,35,NE insurgent,Unlicensed,Arms,North
+Rajasthan,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Sikkim,2022,ne_unl_arms,1,NE insurgent,Unlicensed,Arms,North-East
+Tamil Nadu,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Telangana,2022,ne_unl_arms,10,NE insurgent,Unlicensed,Arms,South
+Tripura,2022,ne_unl_arms,3,NE insurgent,Unlicensed,Arms,North-East
+Uttar Pradesh,2022,ne_unl_arms,2986,NE insurgent,Unlicensed,Arms,Central
+Uttarakhand,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,Central
+West Bengal,2022,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,East
+Andaman and Nicobar Islands,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Andhra Pradesh,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Arunachal Pradesh,2023,ne_unl_arms,6,NE insurgent,Unlicensed,Arms,North-East
+Assam,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North-East
+Bihar,2023,ne_unl_arms,6,NE insurgent,Unlicensed,Arms,East
+Chandigarh,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Chhattisgarh,2023,ne_unl_arms,259,NE insurgent,Unlicensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Delhi,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Goa,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Gujarat,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Haryana,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Himachal Pradesh,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2023,ne_unl_arms,275,NE insurgent,Unlicensed,Arms,North
+Jharkhand,2023,ne_unl_arms,145,NE insurgent,Unlicensed,Arms,East
+Karnataka,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Kerala,2023,ne_unl_arms,4,NE insurgent,Unlicensed,Arms,South
+Lakshadweep,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Madhya Pradesh,2023,ne_unl_arms,647,NE insurgent,Unlicensed,Arms,Central
+Maharashtra,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,West
+Manipur,2023,ne_unl_arms,81,NE insurgent,Unlicensed,Arms,North-East
+Meghalaya,2023,ne_unl_arms,6,NE insurgent,Unlicensed,Arms,North-East
+Mizoram,2023,ne_unl_arms,5,NE insurgent,Unlicensed,Arms,North-East
+Nagaland,2023,ne_unl_arms,13,NE insurgent,Unlicensed,Arms,North-East
+Odisha,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,East
+Puducherry,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Punjab,2023,ne_unl_arms,4,NE insurgent,Unlicensed,Arms,North
+Rajasthan,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North
+Sikkim,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,North-East
+Tamil Nadu,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,South
+Telangana,2023,ne_unl_arms,3,NE insurgent,Unlicensed,Arms,South
+Tripura,2023,ne_unl_arms,5,NE insurgent,Unlicensed,Arms,North-East
+Uttar Pradesh,2023,ne_unl_arms,1881,NE insurgent,Unlicensed,Arms,Central
+Uttarakhand,2023,ne_unl_arms,2,NE insurgent,Unlicensed,Arms,Central
+West Bengal,2023,ne_unl_arms,0,NE insurgent,Unlicensed,Arms,East
+Andaman and Nicobar Islands,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Andhra Pradesh,2021,ne_unl_ammo,69,NE insurgent,Unlicensed,Ammunition,South
+Arunachal Pradesh,2021,ne_unl_ammo,16,NE insurgent,Unlicensed,Ammunition,North-East
+Assam,2021,ne_unl_ammo,1333,NE insurgent,Unlicensed,Ammunition,North-East
+Bihar,2021,ne_unl_ammo,335,NE insurgent,Unlicensed,Ammunition,East
+Chandigarh,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Chhattisgarh,2021,ne_unl_ammo,93,NE insurgent,Unlicensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Delhi,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Goa,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Gujarat,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Haryana,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Himachal Pradesh,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2021,ne_unl_ammo,14309,NE insurgent,Unlicensed,Ammunition,North
+Jharkhand,2021,ne_unl_ammo,2831,NE insurgent,Unlicensed,Ammunition,East
+Karnataka,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Kerala,2021,ne_unl_ammo,1000,NE insurgent,Unlicensed,Ammunition,South
+Lakshadweep,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Madhya Pradesh,2021,ne_unl_ammo,14,NE insurgent,Unlicensed,Ammunition,Central
+Maharashtra,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Manipur,2021,ne_unl_ammo,1441,NE insurgent,Unlicensed,Ammunition,North-East
+Meghalaya,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North-East
+Mizoram,2021,ne_unl_ammo,206,NE insurgent,Unlicensed,Ammunition,North-East
+Nagaland,2021,ne_unl_ammo,1790,NE insurgent,Unlicensed,Ammunition,North-East
+Odisha,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,East
+Puducherry,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Punjab,2021,ne_unl_ammo,543,NE insurgent,Unlicensed,Ammunition,North
+Rajasthan,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Sikkim,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North-East
+Tamil Nadu,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Telangana,2021,ne_unl_ammo,17,NE insurgent,Unlicensed,Ammunition,South
+Tripura,2021,ne_unl_ammo,1,NE insurgent,Unlicensed,Ammunition,North-East
+Uttar Pradesh,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,Central
+Uttarakhand,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,Central
+West Bengal,2021,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,East
+Andaman and Nicobar Islands,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Andhra Pradesh,2022,ne_unl_ammo,8,NE insurgent,Unlicensed,Ammunition,South
+Arunachal Pradesh,2022,ne_unl_ammo,16,NE insurgent,Unlicensed,Ammunition,North-East
+Assam,2022,ne_unl_ammo,243,NE insurgent,Unlicensed,Ammunition,North-East
+Bihar,2022,ne_unl_ammo,2473,NE insurgent,Unlicensed,Ammunition,East
+Chandigarh,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Chhattisgarh,2022,ne_unl_ammo,30,NE insurgent,Unlicensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Delhi,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Goa,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Gujarat,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Haryana,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Himachal Pradesh,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2022,ne_unl_ammo,19155,NE insurgent,Unlicensed,Ammunition,North
+Jharkhand,2022,ne_unl_ammo,12343,NE insurgent,Unlicensed,Ammunition,East
+Karnataka,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Kerala,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Lakshadweep,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Madhya Pradesh,2022,ne_unl_ammo,92,NE insurgent,Unlicensed,Ammunition,Central
+Maharashtra,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Manipur,2022,ne_unl_ammo,386,NE insurgent,Unlicensed,Ammunition,North-East
+Meghalaya,2022,ne_unl_ammo,833,NE insurgent,Unlicensed,Ammunition,North-East
+Mizoram,2022,ne_unl_ammo,132,NE insurgent,Unlicensed,Ammunition,North-East
+Nagaland,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North-East
+Odisha,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,East
+Puducherry,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Punjab,2022,ne_unl_ammo,534,NE insurgent,Unlicensed,Ammunition,North
+Rajasthan,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Sikkim,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North-East
+Tamil Nadu,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Telangana,2022,ne_unl_ammo,39,NE insurgent,Unlicensed,Ammunition,South
+Tripura,2022,ne_unl_ammo,3,NE insurgent,Unlicensed,Ammunition,North-East
+Uttar Pradesh,2022,ne_unl_ammo,609,NE insurgent,Unlicensed,Ammunition,Central
+Uttarakhand,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,Central
+West Bengal,2022,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,East
+Andaman and Nicobar Islands,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Andhra Pradesh,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Arunachal Pradesh,2023,ne_unl_ammo,24,NE insurgent,Unlicensed,Ammunition,North-East
+Assam,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North-East
+Bihar,2023,ne_unl_ammo,8021,NE insurgent,Unlicensed,Ammunition,East
+Chandigarh,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Chhattisgarh,2023,ne_unl_ammo,102,NE insurgent,Unlicensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Delhi,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Goa,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Gujarat,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Haryana,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Himachal Pradesh,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2023,ne_unl_ammo,14450,NE insurgent,Unlicensed,Ammunition,North
+Jharkhand,2023,ne_unl_ammo,6938,NE insurgent,Unlicensed,Ammunition,East
+Karnataka,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Kerala,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Lakshadweep,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Madhya Pradesh,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,Central
+Maharashtra,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,West
+Manipur,2023,ne_unl_ammo,137,NE insurgent,Unlicensed,Ammunition,North-East
+Meghalaya,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North-East
+Mizoram,2023,ne_unl_ammo,20,NE insurgent,Unlicensed,Ammunition,North-East
+Nagaland,2023,ne_unl_ammo,121,NE insurgent,Unlicensed,Ammunition,North-East
+Odisha,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,East
+Puducherry,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Punjab,2023,ne_unl_ammo,34,NE insurgent,Unlicensed,Ammunition,North
+Rajasthan,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North
+Sikkim,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North-East
+Tamil Nadu,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,South
+Telangana,2023,ne_unl_ammo,88,NE insurgent,Unlicensed,Ammunition,South
+Tripura,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,North-East
+Uttar Pradesh,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,Central
+Uttarakhand,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,Central
+West Bengal,2023,ne_unl_ammo,0,NE insurgent,Unlicensed,Ammunition,East
+Andaman and Nicobar Islands,2021,oth_lic_arms,0,Other,Licensed,Arms,South
+Andhra Pradesh,2021,oth_lic_arms,1,Other,Licensed,Arms,South
+Arunachal Pradesh,2021,oth_lic_arms,2,Other,Licensed,Arms,North-East
+Assam,2021,oth_lic_arms,3,Other,Licensed,Arms,North-East
+Bihar,2021,oth_lic_arms,0,Other,Licensed,Arms,East
+Chandigarh,2021,oth_lic_arms,0,Other,Licensed,Arms,North
+Chhattisgarh,2021,oth_lic_arms,0,Other,Licensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2021,oth_lic_arms,0,Other,Licensed,Arms,West
+Delhi,2021,oth_lic_arms,5,Other,Licensed,Arms,North
+Goa,2021,oth_lic_arms,0,Other,Licensed,Arms,West
+Gujarat,2021,oth_lic_arms,27,Other,Licensed,Arms,West
+Haryana,2021,oth_lic_arms,7,Other,Licensed,Arms,North
+Himachal Pradesh,2021,oth_lic_arms,13,Other,Licensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2021,oth_lic_arms,0,Other,Licensed,Arms,North
+Jharkhand,2021,oth_lic_arms,0,Other,Licensed,Arms,East
+Karnataka,2021,oth_lic_arms,62,Other,Licensed,Arms,South
+Kerala,2021,oth_lic_arms,4,Other,Licensed,Arms,South
+Lakshadweep,2021,oth_lic_arms,0,Other,Licensed,Arms,South
+Madhya Pradesh,2021,oth_lic_arms,216,Other,Licensed,Arms,Central
+Maharashtra,2021,oth_lic_arms,0,Other,Licensed,Arms,West
+Manipur,2021,oth_lic_arms,2,Other,Licensed,Arms,North-East
+Meghalaya,2021,oth_lic_arms,1,Other,Licensed,Arms,North-East
+Mizoram,2021,oth_lic_arms,0,Other,Licensed,Arms,North-East
+Nagaland,2021,oth_lic_arms,1,Other,Licensed,Arms,North-East
+Odisha,2021,oth_lic_arms,0,Other,Licensed,Arms,East
+Puducherry,2021,oth_lic_arms,0,Other,Licensed,Arms,South
+Punjab,2021,oth_lic_arms,32,Other,Licensed,Arms,North
+Rajasthan,2021,oth_lic_arms,4,Other,Licensed,Arms,North
+Sikkim,2021,oth_lic_arms,0,Other,Licensed,Arms,North-East
+Tamil Nadu,2021,oth_lic_arms,3,Other,Licensed,Arms,South
+Telangana,2021,oth_lic_arms,3,Other,Licensed,Arms,South
+Tripura,2021,oth_lic_arms,0,Other,Licensed,Arms,North-East
+Uttar Pradesh,2021,oth_lic_arms,3145,Other,Licensed,Arms,Central
+Uttarakhand,2021,oth_lic_arms,9,Other,Licensed,Arms,Central
+West Bengal,2021,oth_lic_arms,0,Other,Licensed,Arms,East
+Andaman and Nicobar Islands,2022,oth_lic_arms,0,Other,Licensed,Arms,South
+Andhra Pradesh,2022,oth_lic_arms,0,Other,Licensed,Arms,South
+Arunachal Pradesh,2022,oth_lic_arms,5,Other,Licensed,Arms,North-East
+Assam,2022,oth_lic_arms,22,Other,Licensed,Arms,North-East
+Bihar,2022,oth_lic_arms,4,Other,Licensed,Arms,East
+Chandigarh,2022,oth_lic_arms,3,Other,Licensed,Arms,North
+Chhattisgarh,2022,oth_lic_arms,2,Other,Licensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2022,oth_lic_arms,0,Other,Licensed,Arms,West
+Delhi,2022,oth_lic_arms,26,Other,Licensed,Arms,North
+Goa,2022,oth_lic_arms,0,Other,Licensed,Arms,West
+Gujarat,2022,oth_lic_arms,29,Other,Licensed,Arms,West
+Haryana,2022,oth_lic_arms,2,Other,Licensed,Arms,North
+Himachal Pradesh,2022,oth_lic_arms,21,Other,Licensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2022,oth_lic_arms,1,Other,Licensed,Arms,North
+Jharkhand,2022,oth_lic_arms,0,Other,Licensed,Arms,East
+Karnataka,2022,oth_lic_arms,23,Other,Licensed,Arms,South
+Kerala,2022,oth_lic_arms,7,Other,Licensed,Arms,South
+Lakshadweep,2022,oth_lic_arms,0,Other,Licensed,Arms,South
+Madhya Pradesh,2022,oth_lic_arms,12,Other,Licensed,Arms,Central
+Maharashtra,2022,oth_lic_arms,3,Other,Licensed,Arms,West
+Manipur,2022,oth_lic_arms,2,Other,Licensed,Arms,North-East
+Meghalaya,2022,oth_lic_arms,0,Other,Licensed,Arms,North-East
+Mizoram,2022,oth_lic_arms,4,Other,Licensed,Arms,North-East
+Nagaland,2022,oth_lic_arms,4,Other,Licensed,Arms,North-East
+Odisha,2022,oth_lic_arms,0,Other,Licensed,Arms,East
+Puducherry,2022,oth_lic_arms,0,Other,Licensed,Arms,South
+Punjab,2022,oth_lic_arms,32,Other,Licensed,Arms,North
+Rajasthan,2022,oth_lic_arms,4,Other,Licensed,Arms,North
+Sikkim,2022,oth_lic_arms,0,Other,Licensed,Arms,North-East
+Tamil Nadu,2022,oth_lic_arms,4,Other,Licensed,Arms,South
+Telangana,2022,oth_lic_arms,2,Other,Licensed,Arms,South
+Tripura,2022,oth_lic_arms,0,Other,Licensed,Arms,North-East
+Uttar Pradesh,2022,oth_lic_arms,3223,Other,Licensed,Arms,Central
+Uttarakhand,2022,oth_lic_arms,24,Other,Licensed,Arms,Central
+West Bengal,2022,oth_lic_arms,0,Other,Licensed,Arms,East
+Andaman and Nicobar Islands,2023,oth_lic_arms,0,Other,Licensed,Arms,South
+Andhra Pradesh,2023,oth_lic_arms,0,Other,Licensed,Arms,South
+Arunachal Pradesh,2023,oth_lic_arms,2,Other,Licensed,Arms,North-East
+Assam,2023,oth_lic_arms,2,Other,Licensed,Arms,North-East
+Bihar,2023,oth_lic_arms,5,Other,Licensed,Arms,East
+Chandigarh,2023,oth_lic_arms,2,Other,Licensed,Arms,North
+Chhattisgarh,2023,oth_lic_arms,3,Other,Licensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2023,oth_lic_arms,0,Other,Licensed,Arms,West
+Delhi,2023,oth_lic_arms,0,Other,Licensed,Arms,North
+Goa,2023,oth_lic_arms,0,Other,Licensed,Arms,West
+Gujarat,2023,oth_lic_arms,54,Other,Licensed,Arms,West
+Haryana,2023,oth_lic_arms,36,Other,Licensed,Arms,North
+Himachal Pradesh,2023,oth_lic_arms,18,Other,Licensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2023,oth_lic_arms,2,Other,Licensed,Arms,North
+Jharkhand,2023,oth_lic_arms,2,Other,Licensed,Arms,East
+Karnataka,2023,oth_lic_arms,21,Other,Licensed,Arms,South
+Kerala,2023,oth_lic_arms,11,Other,Licensed,Arms,South
+Lakshadweep,2023,oth_lic_arms,0,Other,Licensed,Arms,South
+Madhya Pradesh,2023,oth_lic_arms,28,Other,Licensed,Arms,Central
+Maharashtra,2023,oth_lic_arms,0,Other,Licensed,Arms,West
+Manipur,2023,oth_lic_arms,17,Other,Licensed,Arms,North-East
+Meghalaya,2023,oth_lic_arms,0,Other,Licensed,Arms,North-East
+Mizoram,2023,oth_lic_arms,1,Other,Licensed,Arms,North-East
+Nagaland,2023,oth_lic_arms,0,Other,Licensed,Arms,North-East
+Odisha,2023,oth_lic_arms,0,Other,Licensed,Arms,East
+Puducherry,2023,oth_lic_arms,0,Other,Licensed,Arms,South
+Punjab,2023,oth_lic_arms,101,Other,Licensed,Arms,North
+Rajasthan,2023,oth_lic_arms,5,Other,Licensed,Arms,North
+Sikkim,2023,oth_lic_arms,0,Other,Licensed,Arms,North-East
+Tamil Nadu,2023,oth_lic_arms,1,Other,Licensed,Arms,South
+Telangana,2023,oth_lic_arms,3,Other,Licensed,Arms,South
+Tripura,2023,oth_lic_arms,1,Other,Licensed,Arms,North-East
+Uttar Pradesh,2023,oth_lic_arms,1680,Other,Licensed,Arms,Central
+Uttarakhand,2023,oth_lic_arms,28,Other,Licensed,Arms,Central
+West Bengal,2023,oth_lic_arms,1,Other,Licensed,Arms,East
+Andaman and Nicobar Islands,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Andhra Pradesh,2021,oth_lic_ammo,3,Other,Licensed,Ammunition,South
+Arunachal Pradesh,2021,oth_lic_ammo,3,Other,Licensed,Ammunition,North-East
+Assam,2021,oth_lic_ammo,36,Other,Licensed,Ammunition,North-East
+Bihar,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,East
+Chandigarh,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,North
+Chhattisgarh,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,West
+Delhi,2021,oth_lic_ammo,14,Other,Licensed,Ammunition,North
+Goa,2021,oth_lic_ammo,1,Other,Licensed,Ammunition,West
+Gujarat,2021,oth_lic_ammo,54,Other,Licensed,Ammunition,West
+Haryana,2021,oth_lic_ammo,270,Other,Licensed,Ammunition,North
+Himachal Pradesh,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2021,oth_lic_ammo,0,Other,Licensed,Ammunition,North
+Jharkhand,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,East
+Karnataka,2021,oth_lic_ammo,34,Other,Licensed,Ammunition,South
+Kerala,2021,oth_lic_ammo,24,Other,Licensed,Ammunition,South
+Lakshadweep,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Madhya Pradesh,2021,oth_lic_ammo,5,Other,Licensed,Ammunition,Central
+Maharashtra,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,West
+Manipur,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Meghalaya,2021,oth_lic_ammo,10,Other,Licensed,Ammunition,North-East
+Mizoram,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Nagaland,2021,oth_lic_ammo,10,Other,Licensed,Ammunition,North-East
+Odisha,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,East
+Puducherry,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Punjab,2021,oth_lic_ammo,73,Other,Licensed,Ammunition,North
+Rajasthan,2021,oth_lic_ammo,5,Other,Licensed,Ammunition,North
+Sikkim,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Tamil Nadu,2021,oth_lic_ammo,9,Other,Licensed,Ammunition,South
+Telangana,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Tripura,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Uttar Pradesh,2021,oth_lic_ammo,1300,Other,Licensed,Ammunition,Central
+Uttarakhand,2021,oth_lic_ammo,280,Other,Licensed,Ammunition,Central
+West Bengal,2021,oth_lic_ammo,0,Other,Licensed,Ammunition,East
+Andaman and Nicobar Islands,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Andhra Pradesh,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Arunachal Pradesh,2022,oth_lic_ammo,7,Other,Licensed,Ammunition,North-East
+Assam,2022,oth_lic_ammo,214,Other,Licensed,Ammunition,North-East
+Bihar,2022,oth_lic_ammo,16,Other,Licensed,Ammunition,East
+Chandigarh,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,North
+Chhattisgarh,2022,oth_lic_ammo,1,Other,Licensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,West
+Delhi,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,North
+Goa,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,West
+Gujarat,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,West
+Haryana,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,North
+Himachal Pradesh,2022,oth_lic_ammo,9,Other,Licensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2022,oth_lic_ammo,6,Other,Licensed,Ammunition,North
+Jharkhand,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,East
+Karnataka,2022,oth_lic_ammo,35,Other,Licensed,Ammunition,South
+Kerala,2022,oth_lic_ammo,4,Other,Licensed,Ammunition,South
+Lakshadweep,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Madhya Pradesh,2022,oth_lic_ammo,35,Other,Licensed,Ammunition,Central
+Maharashtra,2022,oth_lic_ammo,8,Other,Licensed,Ammunition,West
+Manipur,2022,oth_lic_ammo,2,Other,Licensed,Ammunition,North-East
+Meghalaya,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Mizoram,2022,oth_lic_ammo,15,Other,Licensed,Ammunition,North-East
+Nagaland,2022,oth_lic_ammo,28,Other,Licensed,Ammunition,North-East
+Odisha,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,East
+Puducherry,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Punjab,2022,oth_lic_ammo,108,Other,Licensed,Ammunition,North
+Rajasthan,2022,oth_lic_ammo,14,Other,Licensed,Ammunition,North
+Sikkim,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Tamil Nadu,2022,oth_lic_ammo,4,Other,Licensed,Ammunition,South
+Telangana,2022,oth_lic_ammo,5,Other,Licensed,Ammunition,South
+Tripura,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Uttar Pradesh,2022,oth_lic_ammo,751,Other,Licensed,Ammunition,Central
+Uttarakhand,2022,oth_lic_ammo,87,Other,Licensed,Ammunition,Central
+West Bengal,2022,oth_lic_ammo,0,Other,Licensed,Ammunition,East
+Andaman and Nicobar Islands,2023,oth_lic_ammo,1,Other,Licensed,Ammunition,South
+Andhra Pradesh,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Arunachal Pradesh,2023,oth_lic_ammo,9,Other,Licensed,Ammunition,North-East
+Assam,2023,oth_lic_ammo,7,Other,Licensed,Ammunition,North-East
+Bihar,2023,oth_lic_ammo,9,Other,Licensed,Ammunition,East
+Chandigarh,2023,oth_lic_ammo,38,Other,Licensed,Ammunition,North
+Chhattisgarh,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,West
+Delhi,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,North
+Goa,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,West
+Gujarat,2023,oth_lic_ammo,5,Other,Licensed,Ammunition,West
+Haryana,2023,oth_lic_ammo,94,Other,Licensed,Ammunition,North
+Himachal Pradesh,2023,oth_lic_ammo,65,Other,Licensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2023,oth_lic_ammo,1,Other,Licensed,Ammunition,North
+Jharkhand,2023,oth_lic_ammo,32,Other,Licensed,Ammunition,East
+Karnataka,2023,oth_lic_ammo,59,Other,Licensed,Ammunition,South
+Kerala,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Lakshadweep,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Madhya Pradesh,2023,oth_lic_ammo,5,Other,Licensed,Ammunition,Central
+Maharashtra,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,West
+Manipur,2023,oth_lic_ammo,9,Other,Licensed,Ammunition,North-East
+Meghalaya,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Mizoram,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Nagaland,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Odisha,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,East
+Puducherry,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Punjab,2023,oth_lic_ammo,550,Other,Licensed,Ammunition,North
+Rajasthan,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,North
+Sikkim,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Tamil Nadu,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,South
+Telangana,2023,oth_lic_ammo,7,Other,Licensed,Ammunition,South
+Tripura,2023,oth_lic_ammo,0,Other,Licensed,Ammunition,North-East
+Uttar Pradesh,2023,oth_lic_ammo,653,Other,Licensed,Ammunition,Central
+Uttarakhand,2023,oth_lic_ammo,40,Other,Licensed,Ammunition,Central
+West Bengal,2023,oth_lic_ammo,1,Other,Licensed,Ammunition,East
+Andaman and Nicobar Islands,2021,oth_unl_arms,0,Other,Unlicensed,Arms,South
+Andhra Pradesh,2021,oth_unl_arms,69,Other,Unlicensed,Arms,South
+Arunachal Pradesh,2021,oth_unl_arms,0,Other,Unlicensed,Arms,North-East
+Assam,2021,oth_unl_arms,182,Other,Unlicensed,Arms,North-East
+Bihar,2021,oth_unl_arms,4021,Other,Unlicensed,Arms,East
+Chandigarh,2021,oth_unl_arms,34,Other,Unlicensed,Arms,North
+Chhattisgarh,2021,oth_unl_arms,728,Other,Unlicensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2021,oth_unl_arms,0,Other,Unlicensed,Arms,West
+Delhi,2021,oth_unl_arms,3635,Other,Unlicensed,Arms,North
+Goa,2021,oth_unl_arms,4,Other,Unlicensed,Arms,West
+Gujarat,2021,oth_unl_arms,610,Other,Unlicensed,Arms,West
+Haryana,2021,oth_unl_arms,2594,Other,Unlicensed,Arms,North
+Himachal Pradesh,2021,oth_unl_arms,9,Other,Unlicensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2021,oth_unl_arms,69,Other,Unlicensed,Arms,North
+Jharkhand,2021,oth_unl_arms,572,Other,Unlicensed,Arms,East
+Karnataka,2021,oth_unl_arms,213,Other,Unlicensed,Arms,South
+Kerala,2021,oth_unl_arms,115,Other,Unlicensed,Arms,South
+Lakshadweep,2021,oth_unl_arms,0,Other,Unlicensed,Arms,South
+Madhya Pradesh,2021,oth_unl_arms,12095,Other,Unlicensed,Arms,Central
+Maharashtra,2021,oth_unl_arms,3919,Other,Unlicensed,Arms,West
+Manipur,2021,oth_unl_arms,15,Other,Unlicensed,Arms,North-East
+Meghalaya,2021,oth_unl_arms,12,Other,Unlicensed,Arms,North-East
+Mizoram,2021,oth_unl_arms,10,Other,Unlicensed,Arms,North-East
+Nagaland,2021,oth_unl_arms,31,Other,Unlicensed,Arms,North-East
+Odisha,2021,oth_unl_arms,345,Other,Unlicensed,Arms,East
+Puducherry,2021,oth_unl_arms,0,Other,Unlicensed,Arms,South
+Punjab,2021,oth_unl_arms,1159,Other,Unlicensed,Arms,North
+Rajasthan,2021,oth_unl_arms,6786,Other,Unlicensed,Arms,North
+Sikkim,2021,oth_unl_arms,0,Other,Unlicensed,Arms,North-East
+Tamil Nadu,2021,oth_unl_arms,693,Other,Unlicensed,Arms,South
+Telangana,2021,oth_unl_arms,143,Other,Unlicensed,Arms,South
+Tripura,2021,oth_unl_arms,24,Other,Unlicensed,Arms,North-East
+Uttar Pradesh,2021,oth_unl_arms,33178,Other,Unlicensed,Arms,Central
+Uttarakhand,2021,oth_unl_arms,1126,Other,Unlicensed,Arms,Central
+West Bengal,2021,oth_unl_arms,2805,Other,Unlicensed,Arms,East
+Andaman and Nicobar Islands,2022,oth_unl_arms,0,Other,Unlicensed,Arms,South
+Andhra Pradesh,2022,oth_unl_arms,74,Other,Unlicensed,Arms,South
+Arunachal Pradesh,2022,oth_unl_arms,1,Other,Unlicensed,Arms,North-East
+Assam,2022,oth_unl_arms,111,Other,Unlicensed,Arms,North-East
+Bihar,2022,oth_unl_arms,4157,Other,Unlicensed,Arms,East
+Chandigarh,2022,oth_unl_arms,75,Other,Unlicensed,Arms,North
+Chhattisgarh,2022,oth_unl_arms,1196,Other,Unlicensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2022,oth_unl_arms,0,Other,Unlicensed,Arms,West
+Delhi,2022,oth_unl_arms,18258,Other,Unlicensed,Arms,North
+Goa,2022,oth_unl_arms,3,Other,Unlicensed,Arms,West
+Gujarat,2022,oth_unl_arms,656,Other,Unlicensed,Arms,West
+Haryana,2022,oth_unl_arms,3589,Other,Unlicensed,Arms,North
+Himachal Pradesh,2022,oth_unl_arms,4,Other,Unlicensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2022,oth_unl_arms,44,Other,Unlicensed,Arms,North
+Jharkhand,2022,oth_unl_arms,722,Other,Unlicensed,Arms,East
+Karnataka,2022,oth_unl_arms,217,Other,Unlicensed,Arms,South
+Kerala,2022,oth_unl_arms,99,Other,Unlicensed,Arms,South
+Lakshadweep,2022,oth_unl_arms,0,Other,Unlicensed,Arms,South
+Madhya Pradesh,2022,oth_unl_arms,12945,Other,Unlicensed,Arms,Central
+Maharashtra,2022,oth_unl_arms,3965,Other,Unlicensed,Arms,West
+Manipur,2022,oth_unl_arms,23,Other,Unlicensed,Arms,North-East
+Meghalaya,2022,oth_unl_arms,6,Other,Unlicensed,Arms,North-East
+Mizoram,2022,oth_unl_arms,16,Other,Unlicensed,Arms,North-East
+Nagaland,2022,oth_unl_arms,66,Other,Unlicensed,Arms,North-East
+Odisha,2022,oth_unl_arms,93,Other,Unlicensed,Arms,East
+Puducherry,2022,oth_unl_arms,0,Other,Unlicensed,Arms,South
+Punjab,2022,oth_unl_arms,1615,Other,Unlicensed,Arms,North
+Rajasthan,2022,oth_unl_arms,6285,Other,Unlicensed,Arms,North
+Sikkim,2022,oth_unl_arms,0,Other,Unlicensed,Arms,North-East
+Tamil Nadu,2022,oth_unl_arms,610,Other,Unlicensed,Arms,South
+Telangana,2022,oth_unl_arms,102,Other,Unlicensed,Arms,South
+Tripura,2022,oth_unl_arms,3,Other,Unlicensed,Arms,North-East
+Uttar Pradesh,2022,oth_unl_arms,35487,Other,Unlicensed,Arms,Central
+Uttarakhand,2022,oth_unl_arms,1433,Other,Unlicensed,Arms,Central
+West Bengal,2022,oth_unl_arms,4675,Other,Unlicensed,Arms,East
+Andaman and Nicobar Islands,2023,oth_unl_arms,0,Other,Unlicensed,Arms,South
+Andhra Pradesh,2023,oth_unl_arms,33,Other,Unlicensed,Arms,South
+Arunachal Pradesh,2023,oth_unl_arms,16,Other,Unlicensed,Arms,North-East
+Assam,2023,oth_unl_arms,185,Other,Unlicensed,Arms,North-East
+Bihar,2023,oth_unl_arms,4754,Other,Unlicensed,Arms,East
+Chandigarh,2023,oth_unl_arms,49,Other,Unlicensed,Arms,North
+Chhattisgarh,2023,oth_unl_arms,1437,Other,Unlicensed,Arms,Central
+Dadra and Nagar Haveli and Daman and Diu,2023,oth_unl_arms,0,Other,Unlicensed,Arms,West
+Delhi,2023,oth_unl_arms,4358,Other,Unlicensed,Arms,North
+Goa,2023,oth_unl_arms,4,Other,Unlicensed,Arms,West
+Gujarat,2023,oth_unl_arms,644,Other,Unlicensed,Arms,West
+Haryana,2023,oth_unl_arms,3181,Other,Unlicensed,Arms,North
+Himachal Pradesh,2023,oth_unl_arms,3,Other,Unlicensed,Arms,North
+Jammu and Kashmir (incl. Ladakh),2023,oth_unl_arms,48,Other,Unlicensed,Arms,North
+Jharkhand,2023,oth_unl_arms,630,Other,Unlicensed,Arms,East
+Karnataka,2023,oth_unl_arms,350,Other,Unlicensed,Arms,South
+Kerala,2023,oth_unl_arms,72,Other,Unlicensed,Arms,South
+Lakshadweep,2023,oth_unl_arms,0,Other,Unlicensed,Arms,South
+Madhya Pradesh,2023,oth_unl_arms,13244,Other,Unlicensed,Arms,Central
+Maharashtra,2023,oth_unl_arms,4884,Other,Unlicensed,Arms,West
+Manipur,2023,oth_unl_arms,245,Other,Unlicensed,Arms,North-East
+Meghalaya,2023,oth_unl_arms,6,Other,Unlicensed,Arms,North-East
+Mizoram,2023,oth_unl_arms,7,Other,Unlicensed,Arms,North-East
+Nagaland,2023,oth_unl_arms,77,Other,Unlicensed,Arms,North-East
+Odisha,2023,oth_unl_arms,361,Other,Unlicensed,Arms,East
+Puducherry,2023,oth_unl_arms,13,Other,Unlicensed,Arms,South
+Punjab,2023,oth_unl_arms,1570,Other,Unlicensed,Arms,North
+Rajasthan,2023,oth_unl_arms,7577,Other,Unlicensed,Arms,North
+Sikkim,2023,oth_unl_arms,0,Other,Unlicensed,Arms,North-East
+Tamil Nadu,2023,oth_unl_arms,996,Other,Unlicensed,Arms,South
+Telangana,2023,oth_unl_arms,93,Other,Unlicensed,Arms,South
+Tripura,2023,oth_unl_arms,2,Other,Unlicensed,Arms,North-East
+Uttar Pradesh,2023,oth_unl_arms,28218,Other,Unlicensed,Arms,Central
+Uttarakhand,2023,oth_unl_arms,2001,Other,Unlicensed,Arms,Central
+West Bengal,2023,oth_unl_arms,2203,Other,Unlicensed,Arms,East
+Andaman and Nicobar Islands,2021,oth_unl_ammo,0,Other,Unlicensed,Ammunition,South
+Andhra Pradesh,2021,oth_unl_ammo,22,Other,Unlicensed,Ammunition,South
+Arunachal Pradesh,2021,oth_unl_ammo,0,Other,Unlicensed,Ammunition,North-East
+Assam,2021,oth_unl_ammo,1162,Other,Unlicensed,Ammunition,North-East
+Bihar,2021,oth_unl_ammo,10472,Other,Unlicensed,Ammunition,East
+Chandigarh,2021,oth_unl_ammo,85,Other,Unlicensed,Ammunition,North
+Chhattisgarh,2021,oth_unl_ammo,0,Other,Unlicensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2021,oth_unl_ammo,0,Other,Unlicensed,Ammunition,West
+Delhi,2021,oth_unl_ammo,9598,Other,Unlicensed,Ammunition,North
+Goa,2021,oth_unl_ammo,8,Other,Unlicensed,Ammunition,West
+Gujarat,2021,oth_unl_ammo,924,Other,Unlicensed,Ammunition,West
+Haryana,2021,oth_unl_ammo,3482,Other,Unlicensed,Ammunition,North
+Himachal Pradesh,2021,oth_unl_ammo,5,Other,Unlicensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2021,oth_unl_ammo,1178,Other,Unlicensed,Ammunition,North
+Jharkhand,2021,oth_unl_ammo,2136,Other,Unlicensed,Ammunition,East
+Karnataka,2021,oth_unl_ammo,167,Other,Unlicensed,Ammunition,South
+Kerala,2021,oth_unl_ammo,288,Other,Unlicensed,Ammunition,South
+Lakshadweep,2021,oth_unl_ammo,0,Other,Unlicensed,Ammunition,South
+Madhya Pradesh,2021,oth_unl_ammo,2036,Other,Unlicensed,Ammunition,Central
+Maharashtra,2021,oth_unl_ammo,1703,Other,Unlicensed,Ammunition,West
+Manipur,2021,oth_unl_ammo,366,Other,Unlicensed,Ammunition,North-East
+Meghalaya,2021,oth_unl_ammo,573,Other,Unlicensed,Ammunition,North-East
+Mizoram,2021,oth_unl_ammo,0,Other,Unlicensed,Ammunition,North-East
+Nagaland,2021,oth_unl_ammo,428,Other,Unlicensed,Ammunition,North-East
+Odisha,2021,oth_unl_ammo,532,Other,Unlicensed,Ammunition,East
+Puducherry,2021,oth_unl_ammo,0,Other,Unlicensed,Ammunition,South
+Punjab,2021,oth_unl_ammo,8313,Other,Unlicensed,Ammunition,North
+Rajasthan,2021,oth_unl_ammo,3899,Other,Unlicensed,Ammunition,North
+Sikkim,2021,oth_unl_ammo,0,Other,Unlicensed,Ammunition,North-East
+Tamil Nadu,2021,oth_unl_ammo,274,Other,Unlicensed,Ammunition,South
+Telangana,2021,oth_unl_ammo,86,Other,Unlicensed,Ammunition,South
+Tripura,2021,oth_unl_ammo,11,Other,Unlicensed,Ammunition,North-East
+Uttar Pradesh,2021,oth_unl_ammo,6325,Other,Unlicensed,Ammunition,Central
+Uttarakhand,2021,oth_unl_ammo,276,Other,Unlicensed,Ammunition,Central
+West Bengal,2021,oth_unl_ammo,6078,Other,Unlicensed,Ammunition,East
+Andaman and Nicobar Islands,2022,oth_unl_ammo,1,Other,Unlicensed,Ammunition,South
+Andhra Pradesh,2022,oth_unl_ammo,115,Other,Unlicensed,Ammunition,South
+Arunachal Pradesh,2022,oth_unl_ammo,0,Other,Unlicensed,Ammunition,North-East
+Assam,2022,oth_unl_ammo,318,Other,Unlicensed,Ammunition,North-East
+Bihar,2022,oth_unl_ammo,23624,Other,Unlicensed,Ammunition,East
+Chandigarh,2022,oth_unl_ammo,181,Other,Unlicensed,Ammunition,North
+Chhattisgarh,2022,oth_unl_ammo,19,Other,Unlicensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2022,oth_unl_ammo,0,Other,Unlicensed,Ammunition,West
+Delhi,2022,oth_unl_ammo,5729,Other,Unlicensed,Ammunition,North
+Goa,2022,oth_unl_ammo,23,Other,Unlicensed,Ammunition,West
+Gujarat,2022,oth_unl_ammo,1169,Other,Unlicensed,Ammunition,West
+Haryana,2022,oth_unl_ammo,3431,Other,Unlicensed,Ammunition,North
+Himachal Pradesh,2022,oth_unl_ammo,1449,Other,Unlicensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2022,oth_unl_ammo,10,Other,Unlicensed,Ammunition,North
+Jharkhand,2022,oth_unl_ammo,2431,Other,Unlicensed,Ammunition,East
+Karnataka,2022,oth_unl_ammo,130,Other,Unlicensed,Ammunition,South
+Kerala,2022,oth_unl_ammo,430,Other,Unlicensed,Ammunition,South
+Lakshadweep,2022,oth_unl_ammo,0,Other,Unlicensed,Ammunition,South
+Madhya Pradesh,2022,oth_unl_ammo,3152,Other,Unlicensed,Ammunition,Central
+Maharashtra,2022,oth_unl_ammo,1533,Other,Unlicensed,Ammunition,West
+Manipur,2022,oth_unl_ammo,1143,Other,Unlicensed,Ammunition,North-East
+Meghalaya,2022,oth_unl_ammo,254,Other,Unlicensed,Ammunition,North-East
+Mizoram,2022,oth_unl_ammo,748,Other,Unlicensed,Ammunition,North-East
+Nagaland,2022,oth_unl_ammo,1419,Other,Unlicensed,Ammunition,North-East
+Odisha,2022,oth_unl_ammo,216,Other,Unlicensed,Ammunition,East
+Puducherry,2022,oth_unl_ammo,0,Other,Unlicensed,Ammunition,South
+Punjab,2022,oth_unl_ammo,7021,Other,Unlicensed,Ammunition,North
+Rajasthan,2022,oth_unl_ammo,4953,Other,Unlicensed,Ammunition,North
+Sikkim,2022,oth_unl_ammo,0,Other,Unlicensed,Ammunition,North-East
+Tamil Nadu,2022,oth_unl_ammo,98,Other,Unlicensed,Ammunition,South
+Telangana,2022,oth_unl_ammo,61,Other,Unlicensed,Ammunition,South
+Tripura,2022,oth_unl_ammo,0,Other,Unlicensed,Ammunition,North-East
+Uttar Pradesh,2022,oth_unl_ammo,3944,Other,Unlicensed,Ammunition,Central
+Uttarakhand,2022,oth_unl_ammo,553,Other,Unlicensed,Ammunition,Central
+West Bengal,2022,oth_unl_ammo,8386,Other,Unlicensed,Ammunition,East
+Andaman and Nicobar Islands,2023,oth_unl_ammo,0,Other,Unlicensed,Ammunition,South
+Andhra Pradesh,2023,oth_unl_ammo,32,Other,Unlicensed,Ammunition,South
+Arunachal Pradesh,2023,oth_unl_ammo,33,Other,Unlicensed,Ammunition,North-East
+Assam,2023,oth_unl_ammo,1357,Other,Unlicensed,Ammunition,North-East
+Bihar,2023,oth_unl_ammo,29292,Other,Unlicensed,Ammunition,East
+Chandigarh,2023,oth_unl_ammo,76,Other,Unlicensed,Ammunition,North
+Chhattisgarh,2023,oth_unl_ammo,131,Other,Unlicensed,Ammunition,Central
+Dadra and Nagar Haveli and Daman and Diu,2023,oth_unl_ammo,0,Other,Unlicensed,Ammunition,West
+Delhi,2023,oth_unl_ammo,4316,Other,Unlicensed,Ammunition,North
+Goa,2023,oth_unl_ammo,4,Other,Unlicensed,Ammunition,West
+Gujarat,2023,oth_unl_ammo,888,Other,Unlicensed,Ammunition,West
+Haryana,2023,oth_unl_ammo,3595,Other,Unlicensed,Ammunition,North
+Himachal Pradesh,2023,oth_unl_ammo,5,Other,Unlicensed,Ammunition,North
+Jammu and Kashmir (incl. Ladakh),2023,oth_unl_ammo,5,Other,Unlicensed,Ammunition,North
+Jharkhand,2023,oth_unl_ammo,2157,Other,Unlicensed,Ammunition,East
+Karnataka,2023,oth_unl_ammo,285,Other,Unlicensed,Ammunition,South
+Kerala,2023,oth_unl_ammo,94,Other,Unlicensed,Ammunition,South
+Lakshadweep,2023,oth_unl_ammo,0,Other,Unlicensed,Ammunition,South
+Madhya Pradesh,2023,oth_unl_ammo,2740,Other,Unlicensed,Ammunition,Central
+Maharashtra,2023,oth_unl_ammo,1980,Other,Unlicensed,Ammunition,West
+Manipur,2023,oth_unl_ammo,2898,Other,Unlicensed,Ammunition,North-East
+Meghalaya,2023,oth_unl_ammo,3,Other,Unlicensed,Ammunition,North-East
+Mizoram,2023,oth_unl_ammo,0,Other,Unlicensed,Ammunition,North-East
+Nagaland,2023,oth_unl_ammo,4254,Other,Unlicensed,Ammunition,North-East
+Odisha,2023,oth_unl_ammo,173,Other,Unlicensed,Ammunition,East
+Puducherry,2023,oth_unl_ammo,0,Other,Unlicensed,Ammunition,South
+Punjab,2023,oth_unl_ammo,6110,Other,Unlicensed,Ammunition,North
+Rajasthan,2023,oth_unl_ammo,5319,Other,Unlicensed,Ammunition,North
+Sikkim,2023,oth_unl_ammo,0,Other,Unlicensed,Ammunition,North-East
+Tamil Nadu,2023,oth_unl_ammo,725,Other,Unlicensed,Ammunition,South
+Telangana,2023,oth_unl_ammo,77,Other,Unlicensed,Ammunition,South
+Tripura,2023,oth_unl_ammo,8,Other,Unlicensed,Ammunition,North-East
+Uttar Pradesh,2023,oth_unl_ammo,6295,Other,Unlicensed,Ammunition,Central
+Uttarakhand,2023,oth_unl_ammo,507,Other,Unlicensed,Ammunition,Central
+West Bengal,2023,oth_unl_ammo,3789,Other,Unlicensed,Ammunition,East

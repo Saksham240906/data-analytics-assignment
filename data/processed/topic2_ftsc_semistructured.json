@@ -1,0 +1,662 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 16,
+        "oct_2023": 16
+      },
+      "workload": {
+        "pending_dec_2025": 5970
+      },
+      "performance": {
+        "conviction_rate_2025": 3.66,
+        "avg_trial_days_2024": 257.0
+      },
+      "cumulative": {
+        "instituted": 11082,
+        "disposed": 3709,
+        "disposal_rate_pct": 33.47
+      }
+    }
+  },
+  {
+    "state": "Assam",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 17,
+        "oct_2023": 17
+      },
+      "workload": {
+        "pending_dec_2025": 6588
+      },
+      "performance": {
+        "conviction_rate_2025": 17.25,
+        "avg_trial_days_2024": 940.0
+      },
+      "cumulative": {
+        "instituted": 9516,
+        "disposed": 4587,
+        "disposal_rate_pct": 48.2
+      }
+    }
+  },
+  {
+    "state": "Bihar",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 54,
+        "oct_2023": 46
+      },
+      "workload": {
+        "pending_dec_2025": 23333
+      },
+      "performance": {
+        "conviction_rate_2025": 10.83,
+        "avg_trial_days_2024": 941.0
+      },
+      "cumulative": {
+        "instituted": 26714,
+        "disposed": 9393,
+        "disposal_rate_pct": 35.16
+      }
+    }
+  },
+  {
+    "state": "Chandigarh",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 1,
+        "oct_2023": 1
+      },
+      "workload": {
+        "pending_dec_2025": 203
+      },
+      "performance": {
+        "conviction_rate_2025": 22.31,
+        "avg_trial_days_2024": 593.0
+      },
+      "cumulative": {
+        "instituted": 435,
+        "disposed": 223,
+        "disposal_rate_pct": 51.26
+      }
+    }
+  },
+  {
+    "state": "Chhattisgarh",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 15,
+        "oct_2023": 15
+      },
+      "workload": {
+        "pending_dec_2025": 1429
+      },
+      "performance": {
+        "conviction_rate_2025": 19.92,
+        "avg_trial_days_2024": 333.0
+      },
+      "cumulative": {
+        "instituted": 6475,
+        "disposed": 4144,
+        "disposal_rate_pct": 64.0
+      }
+    }
+  },
+  {
+    "state": "Delhi",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 16,
+        "oct_2023": 16
+      },
+      "workload": {
+        "pending_dec_2025": 3361
+      },
+      "performance": {
+        "conviction_rate_2025": 14.33,
+        "avg_trial_days_2024": 1640.0
+      },
+      "cumulative": {
+        "instituted": 5195,
+        "disposed": 1361,
+        "disposal_rate_pct": 26.2
+      }
+    }
+  },
+  {
+    "state": "Goa",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 1,
+        "oct_2023": 1
+      },
+      "workload": {
+        "pending_dec_2025": 158
+      },
+      "performance": {
+        "conviction_rate_2025": 18.75,
+        "avg_trial_days_2024": 548.0
+      },
+      "cumulative": {
+        "instituted": 91,
+        "disposed": 34,
+        "disposal_rate_pct": 37.36
+      }
+    }
+  },
+  {
+    "state": "Gujarat",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 35,
+        "oct_2023": 35
+      },
+      "workload": {
+        "pending_dec_2025": 5095
+      },
+      "performance": {
+        "conviction_rate_2025": 11.84,
+        "avg_trial_days_2024": 1293.0
+      },
+      "cumulative": {
+        "instituted": 16157,
+        "disposed": 9913,
+        "disposal_rate_pct": 61.35
+      }
+    }
+  },
+  {
+    "state": "Haryana",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 18,
+        "oct_2023": 16
+      },
+      "workload": {
+        "pending_dec_2025": 4776
+      },
+      "performance": {
+        "conviction_rate_2025": 26.68,
+        "avg_trial_days_2024": 575.0
+      },
+      "cumulative": {
+        "instituted": 9195,
+        "disposed": 4981,
+        "disposal_rate_pct": 54.17
+      }
+    }
+  },
+  {
+    "state": "Himachal Pradesh",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 6,
+        "oct_2023": 6
+      },
+      "workload": {
+        "pending_dec_2025": 595
+      },
+      "performance": {
+        "conviction_rate_2025": 31.13,
+        "avg_trial_days_2024": 435.0
+      },
+      "cumulative": {
+        "instituted": 2027,
+        "disposed": 1165,
+        "disposal_rate_pct": 57.47
+      }
+    }
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 4,
+        "oct_2023": 4
+      },
+      "workload": {
+        "pending_dec_2025": 491
+      },
+      "performance": {
+        "conviction_rate_2025": 4.44,
+        "avg_trial_days_2024": 913.0
+      },
+      "cumulative": {
+        "instituted": 623,
+        "disposed": 141,
+        "disposal_rate_pct": 22.63
+      }
+    }
+  },
+  {
+    "state": "Karnataka",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 30,
+        "oct_2023": 31
+      },
+      "workload": {
+        "pending_dec_2025": 5209
+      },
+      "performance": {
+        "conviction_rate_2025": 9.84,
+        "avg_trial_days_2024": 817.0
+      },
+      "cumulative": {
+        "instituted": 13735,
+        "disposed": 8270,
+        "disposal_rate_pct": 60.21
+      }
+    }
+  },
+  {
+    "state": "Kerala",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 55,
+        "oct_2023": 54
+      },
+      "workload": {
+        "pending_dec_2025": 6361
+      },
+      "performance": {
+        "conviction_rate_2025": 16.55,
+        "avg_trial_days_2024": 796.0
+      },
+      "cumulative": {
+        "instituted": 23443,
+        "disposed": 15706,
+        "disposal_rate_pct": 67.0
+      }
+    }
+  },
+  {
+    "state": "Madhya Pradesh",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 67,
+        "oct_2023": 67
+      },
+      "workload": {
+        "pending_dec_2025": 10533
+      },
+      "performance": {
+        "conviction_rate_2025": 20.11,
+        "avg_trial_days_2024": 380.0
+      },
+      "cumulative": {
+        "instituted": 32674,
+        "disposed": 22251,
+        "disposal_rate_pct": 68.1
+      }
+    }
+  },
+  {
+    "state": "Maharashtra",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 37,
+        "oct_2023": 20
+      },
+      "workload": {
+        "pending_dec_2025": 35096
+      },
+      "performance": {
+        "conviction_rate_2025": 9.77,
+        "avg_trial_days_2024": 575.0
+      },
+      "cumulative": {
+        "instituted": 20853,
+        "disposed": 16418,
+        "disposal_rate_pct": 78.73
+      }
+    }
+  },
+  {
+    "state": "Manipur",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 2,
+        "oct_2023": 2
+      },
+      "workload": {
+        "pending_dec_2025": 39
+      },
+      "performance": {
+        "conviction_rate_2025": 27.08,
+        "avg_trial_days_2024": 1350.0
+      },
+      "cumulative": {
+        "instituted": 212,
+        "disposed": 112,
+        "disposal_rate_pct": 52.83
+      }
+    }
+  },
+  {
+    "state": "Meghalaya",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 5,
+        "oct_2023": 5
+      },
+      "workload": {
+        "pending_dec_2025": 1143
+      },
+      "performance": {
+        "conviction_rate_2025": 43.36,
+        "avg_trial_days_2024": 910.0
+      },
+      "cumulative": {
+        "instituted": 1399,
+        "disposed": 355,
+        "disposal_rate_pct": 25.38
+      }
+    }
+  },
+  {
+    "state": "Mizoram",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 3,
+        "oct_2023": 3
+      },
+      "workload": {
+        "pending_dec_2025": 92
+      },
+      "performance": {
+        "conviction_rate_2025": 81.03,
+        "avg_trial_days_2024": 1155.0
+      },
+      "cumulative": {
+        "instituted": 252,
+        "disposed": 157,
+        "disposal_rate_pct": 62.3
+      }
+    }
+  },
+  {
+    "state": "Nagaland",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 1,
+        "oct_2023": 1
+      },
+      "workload": {
+        "pending_dec_2025": 58
+      },
+      "performance": {
+        "conviction_rate_2025": 50.0,
+        "avg_trial_days_2024": 1185.0
+      },
+      "cumulative": {
+        "instituted": 108,
+        "disposed": 53,
+        "disposal_rate_pct": 49.07
+      }
+    }
+  },
+  {
+    "state": "Odisha",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 44,
+        "oct_2023": 44
+      },
+      "workload": {
+        "pending_dec_2025": 9125
+      },
+      "performance": {
+        "conviction_rate_2025": 10.31,
+        "avg_trial_days_2024": 500.0
+      },
+      "cumulative": {
+        "instituted": 22132,
+        "disposed": 10861,
+        "disposal_rate_pct": 49.07
+      }
+    }
+  },
+  {
+    "state": "Puducherry",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 1,
+        "oct_2023": 1
+      },
+      "workload": {
+        "pending_dec_2025": 261
+      },
+      "performance": {
+        "conviction_rate_2025": 17.14,
+        "avg_trial_days_2024": 180.0
+      },
+      "cumulative": {
+        "instituted": 249,
+        "disposed": 34,
+        "disposal_rate_pct": 13.65
+      }
+    }
+  },
+  {
+    "state": "Punjab",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 12,
+        "oct_2023": 12
+      },
+      "workload": {
+        "pending_dec_2025": 1489
+      },
+      "performance": {
+        "conviction_rate_2025": 26.06,
+        "avg_trial_days_2024": 590.0
+      },
+      "cumulative": {
+        "instituted": 4865,
+        "disposed": 3320,
+        "disposal_rate_pct": 68.24
+      }
+    }
+  },
+  {
+    "state": "Rajasthan",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 45,
+        "oct_2023": 45
+      },
+      "workload": {
+        "pending_dec_2025": 4240
+      },
+      "performance": {
+        "conviction_rate_2025": 23.07,
+        "avg_trial_days_2024": 880.0
+      },
+      "cumulative": {
+        "instituted": 18700,
+        "disposed": 12347,
+        "disposal_rate_pct": 66.03
+      }
+    }
+  },
+  {
+    "state": "Tamil Nadu",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 20,
+        "oct_2023": 14
+      },
+      "workload": {
+        "pending_dec_2025": 8334
+      },
+      "performance": {
+        "conviction_rate_2025": 27.51,
+        "avg_trial_days_2024": 466.0
+      },
+      "cumulative": {
+        "instituted": 10444,
+        "disposed": 5929,
+        "disposal_rate_pct": 56.77
+      }
+    }
+  },
+  {
+    "state": "Telangana",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 36,
+        "oct_2023": 36
+      },
+      "workload": {
+        "pending_dec_2025": 8992
+      },
+      "performance": {
+        "conviction_rate_2025": 9.72,
+        "avg_trial_days_2024": 435.0
+      },
+      "cumulative": {
+        "instituted": 15892,
+        "disposed": 7490,
+        "disposal_rate_pct": 47.13
+      }
+    }
+  },
+  {
+    "state": "Tripura",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 3,
+        "oct_2023": 3
+      },
+      "workload": {
+        "pending_dec_2025": 229
+      },
+      "performance": {
+        "conviction_rate_2025": 11.76,
+        "avg_trial_days_2024": 1484.0
+      },
+      "cumulative": {
+        "instituted": 581,
+        "disposed": 334,
+        "disposal_rate_pct": 57.49
+      }
+    }
+  },
+  {
+    "state": "Uttarakhand",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 4,
+        "oct_2023": 4
+      },
+      "workload": {
+        "pending_dec_2025": 1271
+      },
+      "performance": {
+        "conviction_rate_2025": 21.29,
+        "avg_trial_days_2024": 512.0
+      },
+      "cumulative": {
+        "instituted": 2220,
+        "disposed": 1307,
+        "disposal_rate_pct": 58.87
+      }
+    }
+  },
+  {
+    "state": "Uttar Pradesh",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 218,
+        "oct_2023": 218
+      },
+      "workload": {
+        "pending_dec_2025": 95457
+      },
+      "performance": {
+        "conviction_rate_2025": 27.32,
+        "avg_trial_days_2024": 861.0
+      },
+      "cumulative": {
+        "instituted": 135930,
+        "disposed": 51920,
+        "disposal_rate_pct": 38.2
+      }
+    }
+  },
+  {
+    "state": "West Bengal",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 8,
+        "oct_2023": 3
+      },
+      "workload": {
+        "pending_dec_2025": 5651
+      },
+      "performance": {
+        "conviction_rate_2025": 7.25,
+        "avg_trial_days_2024": 910.0
+      },
+      "cumulative": {
+        "instituted": 2885,
+        "disposed": 19,
+        "disposal_rate_pct": 0.66
+      }
+    }
+  },
+  {
+    "state": "Jharkhand",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 0,
+        "oct_2023": 22
+      },
+      "workload": {
+        "pending_dec_2025": 0
+      },
+      "performance": {
+        "conviction_rate_2025": 0.0,
+        "avg_trial_days_2024": 641.0
+      },
+      "cumulative": {
+        "instituted": 9744,
+        "disposed": 5383,
+        "disposal_rate_pct": 55.24
+      }
+    }
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 0
+      },
+      "workload": {
+        "pending_dec_2025": 0
+      },
+      "performance": {
+        "conviction_rate_2025": 0.0,
+        "avg_trial_days_2024": 0.0
+      }
+    }
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "ftsc": {
+      "functional_courts": {
+        "dec_2025": 0
+      },
+      "workload": {
+        "pending_dec_2025": 0
+      },
+      "performance": {
+        "conviction_rate_2025": 0.0,
+        "avg_trial_days_2024": 0.0
+      }
+    }
+  }
+]

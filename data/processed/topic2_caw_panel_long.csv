@@ -1,0 +1,177 @@
+state,year,caw_cpp,caw_cvr,region
+Andaman and Nicobar Islands,2016,90.9,14.3,South
+Andaman and Nicobar Islands,2017,91.2,9.2,South
+Andaman and Nicobar Islands,2018,95.2,22.0,South
+Andaman and Nicobar Islands,2019,90.5,12.6,South
+Andaman and Nicobar Islands,2020,94.1,25.9,South
+Andhra Pradesh,2016,70.8,9.3,South
+Andhra Pradesh,2017,67.1,10.3,South
+Andhra Pradesh,2018,71.5,8.0,South
+Andhra Pradesh,2019,76.4,8.1,South
+Andhra Pradesh,2020,85.9,6.4,South
+Arunachal Pradesh,2016,94.4,30.3,North-East
+Arunachal Pradesh,2017,99.1,11.1,North-East
+Arunachal Pradesh,2018,98.8,33.3,North-East
+Arunachal Pradesh,2019,99.4,37.5,North-East
+Arunachal Pradesh,2020,99.9,25.0,North-East
+Assam,2016,85.7,7.2,North-East
+Assam,2017,91.5,9.4,North-East
+Assam,2018,85.0,3.4,North-East
+Assam,2019,91.0,4.4,North-East
+Assam,2020,94.8,3.3,North-East
+Bihar,2016,94.3,18.6,East
+Bihar,2017,95.5,18.4,East
+Bihar,2018,97.3,28.0,East
+Bihar,2019,96.1,16.0,East
+Bihar,2020,99.4,43.9,East
+Chandigarh,2016,72.9,24.4,North
+Chandigarh,2017,69.2,27.1,North
+Chandigarh,2018,76.9,43.4,North
+Chandigarh,2019,83.6,32.8,North
+Chandigarh,2020,92.9,26.8,North
+Chhattisgarh,2016,79.5,27.2,Central
+Chhattisgarh,2017,78.6,34.4,Central
+Chhattisgarh,2018,83.8,34.2,Central
+Chhattisgarh,2019,83.0,32.3,Central
+Chhattisgarh,2020,92.4,37.5,Central
+Dadra and Nagar Haveli and Daman and Diu,2016,79.5,4.9,West
+Dadra and Nagar Haveli and Daman and Diu,2017,77.5,12.7,West
+Dadra and Nagar Haveli and Daman and Diu,2018,72.7,12.3,West
+Dadra and Nagar Haveli and Daman and Diu,2019,79.1,0.0,West
+Dadra and Nagar Haveli and Daman and Diu,2020,87.5,6.5,West
+Delhi,2016,91.9,28.4,North
+Delhi,2017,92.9,35.4,North
+Delhi,2018,93.6,33.0,North
+Delhi,2019,92.5,40.7,North
+Delhi,2020,98.1,47.4,North
+Goa,2016,86.7,11.5,West
+Goa,2017,88.0,10.8,West
+Goa,2018,90.4,10.1,West
+Goa,2019,91.5,8.3,West
+Goa,2020,95.7,14.7,West
+Gujarat,2016,94.8,3.4,West
+Gujarat,2017,94.4,3.1,West
+Gujarat,2018,96.5,3.8,West
+Gujarat,2019,95.8,5.9,West
+Gujarat,2020,98.6,4.8,West
+Haryana,2016,79.7,13.4,North
+Haryana,2017,76.6,15.4,North
+Haryana,2018,79.1,17.1,North
+Haryana,2019,81.3,16.1,North
+Haryana,2020,96.6,16.1,North
+Himachal Pradesh,2016,88.2,13.8,North
+Himachal Pradesh,2017,89.7,11.3,North
+Himachal Pradesh,2018,92.8,14.8,North
+Himachal Pradesh,2019,92.5,19.1,North
+Himachal Pradesh,2020,96.5,20.0,North
+Jammu and Kashmir,2016,87.4,4.1,North
+Jammu and Kashmir,2017,86.3,5.1,North
+Jammu and Kashmir,2018,87.4,5.2,North
+Jammu and Kashmir,2019,88.9,3.4,North
+Jammu and Kashmir,2020,95.8,3.4,North
+Jharkhand,2016,83.5,31.4,East
+Jharkhand,2017,86.5,46.2,East
+Jharkhand,2018,88.1,26.1,East
+Jharkhand,2019,88.3,44.7,East
+Jharkhand,2020,92.2,51.0,East
+Karnataka,2016,86.8,4.7,South
+Karnataka,2017,88.0,5.4,South
+Karnataka,2018,88.4,7.7,South
+Karnataka,2019,87.0,4.8,South
+Karnataka,2020,93.9,4.3,South
+Kerala,2016,92.7,10.7,South
+Kerala,2017,92.0,16.2,South
+Kerala,2018,91.6,15.3,South
+Kerala,2019,93.5,13.4,South
+Kerala,2020,89.6,19.1,South
+Ladakh,2020,59.2,70.0,North
+Lakshadweep,2016,100.0,,South
+Lakshadweep,2017,100.0,,South
+Lakshadweep,2018,100.0,,South
+Lakshadweep,2019,95.6,0.0,South
+Lakshadweep,2020,94.1,66.7,South
+Madhya Pradesh,2016,79.5,27.8,Central
+Madhya Pradesh,2017,79.1,35.0,Central
+Madhya Pradesh,2018,81.3,35.6,Central
+Madhya Pradesh,2019,83.0,26.5,Central
+Madhya Pradesh,2020,93.3,33.2,Central
+Maharashtra,2016,93.4,11.2,West
+Maharashtra,2017,93.1,12.1,West
+Maharashtra,2018,93.5,13.2,West
+Maharashtra,2019,94.0,13.7,West
+Maharashtra,2020,97.8,15.3,West
+Manipur,2016,96.4,43.8,North-East
+Manipur,2017,95.6,60.9,North-East
+Manipur,2018,94.9,43.3,North-East
+Manipur,2019,93.7,58.0,North-East
+Manipur,2020,98.9,22.2,North-East
+Meghalaya,2016,93.0,67.7,North-East
+Meghalaya,2017,97.1,30.6,North-East
+Meghalaya,2018,95.5,31.1,North-East
+Meghalaya,2019,75.9,57.3,North-East
+Meghalaya,2020,94.3,49.2,North-East
+Mizoram,2016,79.1,88.8,North-East
+Mizoram,2017,72.7,71.4,North-East
+Mizoram,2018,90.3,90.2,North-East
+Mizoram,2019,85.0,88.3,North-East
+Mizoram,2020,87.7,75.8,North-East
+Nagaland,2016,60.7,41.8,North-East
+Nagaland,2017,71.5,74.5,North-East
+Nagaland,2018,83.9,89.7,North-East
+Nagaland,2019,96.8,50.0,North-East
+Nagaland,2020,91.7,81.3,North-East
+Odisha,2016,92.3,6.2,East
+Odisha,2017,94.7,7.4,East
+Odisha,2018,94.7,8.3,East
+Odisha,2019,96.5,10.0,East
+Odisha,2020,98.9,9.2,East
+Puducherry,2016,94.8,62.5,South
+Puducherry,2017,99.3,0.0,South
+Puducherry,2018,97.3,40.0,South
+Puducherry,2019,98.3,100.0,South
+Puducherry,2020,82.8,57.8,South
+Punjab,2016,79.2,24.3,North
+Punjab,2017,74.9,23.1,North
+Punjab,2018,74.7,22.0,North
+Punjab,2019,76.8,23.1,North
+Punjab,2020,93.4,25.1,North
+Rajasthan,2016,87.4,34.5,North
+Rajasthan,2017,84.5,42.2,North
+Rajasthan,2018,87.8,39.0,North
+Rajasthan,2019,85.8,45.5,North
+Rajasthan,2020,91.5,47.5,North
+Sikkim,2016,80.5,35.5,North-East
+Sikkim,2017,68.6,55.1,North-East
+Sikkim,2018,68.2,38.7,North-East
+Sikkim,2019,87.7,41.0,North-East
+Sikkim,2020,92.2,37.9,North-East
+Tamil Nadu,2016,83.3,20.9,South
+Tamil Nadu,2017,81.1,15.6,South
+Tamil Nadu,2018,81.3,19.4,South
+Tamil Nadu,2019,84.7,18.3,South
+Tamil Nadu,2020,91.9,21.5,South
+Telangana,2016,80.4,8.1,South
+Telangana,2017,75.2,6.2,South
+Telangana,2018,78.6,10.9,South
+Telangana,2019,76.3,9.5,South
+Telangana,2020,88.0,25.6,South
+Tripura,2016,80.2,24.7,North-East
+Tripura,2017,82.7,22.8,North-East
+Tripura,2018,87.6,15.3,North-East
+Tripura,2019,82.8,17.3,North-East
+Tripura,2020,95.8,18.5,North-East
+Uttar Pradesh,2016,90.0,52.6,Central
+Uttar Pradesh,2017,91.1,66.4,Central
+Uttar Pradesh,2018,91.6,60.3,Central
+Uttar Pradesh,2019,92.4,55.2,Central
+Uttar Pradesh,2020,93.8,61.0,Central
+Uttarakhand,2016,87.0,46.2,Central
+Uttarakhand,2017,92.3,62.9,Central
+Uttarakhand,2018,96.0,52.0,Central
+Uttarakhand,2019,85.4,50.6,Central
+Uttarakhand,2020,97.2,41.8,Central
+West Bengal,2016,96.3,3.3,East
+West Bengal,2017,97.0,3.2,East
+West Bengal,2018,97.5,5.3,East
+West Bengal,2019,96.8,3.4,East
+West Bengal,2020,98.8,2.0,East

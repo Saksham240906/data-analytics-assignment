@@ -1,0 +1,63 @@
+Si. No. (Col. 1),Crime Head (Col. 2),Cases Pending Trial - (Col. 3),Period of Cases Pending Trial - 3 to 6 Months - (Col. 4),Period of Cases Pending Trial - 6 to 12 Months - (Col. 5),Period of Cases Pending Trial - 1 to 3 Yrs - (Col. 6),Period of Cases Pending Trial - 3 to 5 Yrs - (Col. 7),Period of Cases Pending Trial - 5 to 10 Yrs - (Col. 8),Period of Cases Pending Trial - More than 10 Yrs - (Col. 9)
+1,Murder,222367,14205,31552,80860,56581,28417,10752
+2,Culpable Homicide not amounting to Murder,22649,1842,3473,8701,5494,2546,593
+3,Causing Death by Negligence,653077,72899,122993,248353,135376,59777,13679
+4,Dowry Deaths,50513,5074,9328,18790,11805,4564,952
+5,Abetment of Suicide,34055,3460,5783,12776,7640,3318,1078
+6,Attempt to Commit Murder,310488,23263,54689,112969,68278,39845,11444
+7,Attempt to commit Culpable Homicide,36686,3837,6876,13591,7695,3630,1057
+8,Attempt to Commit Suicide,7919,586,1295,3647,1640,565,186
+9,"Miscarriage, Infanticide, Foeticide and Abandonment",2129,206,363,829,439,213,79
+10,Hurt,2751680,293828,495205,961706,621245,300944,78752
+11,Wrongful Restraint/Confinement,53918,8761,9173,17052,10315,5064,3553
+12,Assault on Women with Intent to Outrage her Modesty,425747,47663,91328,167863,79393,31960,7540
+13,Kidnapping and Abduction,254332,27119,49442,97163,53243,20729,6636
+14,Human Trafficking,4090,332,909,1953,645,206,45
+15,Exploitation of Trafficked Person,436,38,89,195,72,26,16
+16,Selling of Minors for Prostitution,571,9,31,176,190,83,82
+17,Buying of Minors for Prostitution,169,122,7,13,14,9,4
+18,Rape,159660,16266,29806,61915,33610,14090,3973
+19,Attempt to Commit Rape,16481,1458,2884,6060,3744,1743,592
+20,Unnatural Offences,4965,569,877,2185,971,269,94
+Offences Affecting the Human Body (Total),Offences Affecting the Human Body (Total),5011932,521537,916103,1816797,1098390,517998,141107
+21,Offences against State,577,14,54,168,162,78,101
+Offences against the State (Total),Offences against the State (Total),577,14,54,168,162,78,101
+22,Unlawful Assembly,45133,5325,7986,16339,10339,4334,810
+23,Riots,502726,41797,80608,181207,119931,57893,21289
+24,Offences promoting enmity between different groups,2869,305,510,1282,542,193,37
+25,Affray,17379,3063,3715,6806,2641,998,156
+Offences against Public Tranquillity (Total),Offences against Public Tranquillity (Total),568107,50490,92819,205634,133453,63418,22292
+26,Theft,1017738,84144,164574,395159,225418,108951,39492
+27,Burglary,322370,23944,52164,130727,74899,31151,9485
+28,Extortion & Blackmailing,37154,3628,7280,15311,6866,2860,1209
+29,Robbery,177873,11239,28307,74039,39923,19084,5281
+30,Attempt to Commit Dacoity/Robbery,2083,271,406,928,378,67,33
+31,Dacoity,35162,1817,5679,12608,7810,4601,2647
+32,Making Preparation and Assembly for committing Dacoity,26778,1529,3703,10125,6854,3594,973
+33,Criminal Misappropriation,1617,210,222,842,320,18,5
+34,Criminal Breach of Trust,126266,9739,18422,44550,29698,16406,7451
+35,Dishonestly Receiving/Dealing-in Stolen Property,29391,5815,5114,10670,4893,1771,1128
+Offences against Property (Total),Offences against Property (Total),1776432,142336,285871,694959,397059,188503,67704
+36,Counterfeiting,8918,426,1066,3429,2175,1285,537
+37,"Forgery, Cheating & Fraud",479883,32219,69595,170424,118762,63758,25125
+Offences Relating to Documents & Property Marks (Total),Offences Relating to Documents & Property Marks (Total),488801,32645,70661,173853,120937,65043,25662
+38,Offences relating to Elections,5205,526,932,2566,827,306,48
+39,Disobedience to order duly promulgated by Public Servant,443371,174062,170762,83575,10980,2430,1562
+40,Harbouring an Offender,352,30,63,211,40,7,1
+41,Offences relating to Adulteration or Sale of Food/Drugs,4447,806,1427,1555,477,162,20
+42,Rash Driving on Public way,1151792,165621,233475,436168,208259,83227,25042
+43,Obstruction on Public way,157000,26286,32241,67098,16420,11197,3758
+44,Sale of obscene Books/Objects,973,64,179,418,191,34,87
+45,Obscene Acts and Songs at Public Places,109050,11206,21024,50061,18876,6793,1090
+46,Offences relating to Religion,5570,448,1017,2431,1089,496,89
+47,Cheating by Impersonation,2596,188,183,1255,442,271,257
+48,Offences related to Mischief,9067,918,1953,3782,1746,512,156
+49,Arson,44699,3572,7720,18077,10154,3998,1178
+50,Criminal Trespass,136803,15009,22965,52457,28883,12361,5128
+51,Cruelty by Husband or his Relatives,651404,59972,107594,238157,148549,75305,21827
+52,Circulate False/Fake News/Rumours,1082,194,354,385,119,21,9
+53,Criminal Intimidation,351652,35105,64642,158517,64749,21721,6918
+54,Insult to the Modesty of Women,40004,3671,7058,16232,8497,3172,1374
+Miscellaneous IPC Crimes(Total),Miscellaneous IPC Crimes(Total),3115067,497678,673589,1132945,520298,222013,68544
+55,Other IPC crimes,2148777,269033,423363,744092,425866,211819,74604
+Total Cognizable IPC crimes,Total Cognizable IPC crimes,13109693,1513733,2462460,4768448,2696165,1268872,400014

@@ -1,0 +1,553 @@
+
+========================================================================================
+0. PROBLEM FORMULATION, HYPOTHESES, UNIVERSE & SAMPLE
+========================================================================================
+Problem : measure the extent and pattern of court pendency for crimes against women (CAW) and
+          children (CAC), locate the bottlenecks, and test whether Fast Track Special Courts (FTSCs) help.
+H1: State CAW pendency % differs across 2016-2020 (it has risen).   H2: CAC pendency % differs by region.
+H3: higher FTSC disposal rate (2023) -> shorter trials (2024).       H4: women/child-related trials are older.
+Universe: all 36 States/UTs. Units: State/UT, State-year (2016-20), IPC crime head (2020).
+
+========================================================================================
+1. DATA ACQUISITION & EXPLORATION (CSV + semi-structured JSON)
+========================================================================================
+
+--- S1 ncrb_caw_conviction_pendency_2016_2020.csv: 39 rows x 12 columns
+  Sl. No.           State/UT  2016 - CVR  2016 - CPP  2017 - CVR  2017 - CPP  2018 - CVR  2018 - CPP  2019 - CVR  \
+0       1     Andhra Pradesh         9.3        70.8        10.3        67.1         8.0        71.5         8.1   
+1       2  Arunachal Pradesh        30.3        94.4        11.1        99.1        33.3        98.8        37.5   
+2       3              Assam         7.2        85.7         9.4        91.5         3.4        85.0         4.4   
+
+   2019 - CPP  2020 - CVR  2020 - CPP  
+0        76.4         6.4        85.9  
+1        99.4        25.0        99.9  
+2        91.0         3.3        94.8  
+
+--- S2 cac_court_disposal_state_2022_NCRB_4A6.csv: 39 rows x 22 columns
+  Sl. No.           State/UT  Cases Pending Trial from  Cases Sent for Trial dur  Total Cases for Trial (C  \
+0       1     Andhra Pradesh                   8224                      2895                     11119      
+1       2  Arunachal Pradesh                    514                       116                       630      
+2       3              Assam                  15713                      3336                     19049      
+
+   Cases Abated by Court -   Cases Withdrawn from Pro  Cases Compounded or Comp  Cases Disposed off by Pl  \
+0                     35                         0                       130                         0      
+1                      0                         0                         0                         0      
+2                      4                        47                        37                         0      
+
+   Cases Quashed - Col.(10)  Cases Disposed off witho  Cases Stayed or Sent to   Cases Convicted Out of C  \
+0                      1                       166                         0                        77      
+1                      0                         0                         0                        13      
+2                      0                        88                         0                       221      
+
+   Cases Convicted Out of C  Cases Convicted (Col.13+  Cases Discharged - Col.(  Cases Acquitted - Col.(1  \
+0                     19                        96                         2                      1095      
+1                      1                        14                         0                         4      
+2                     47                       268                        20                      1954      
+
+   Cases in which Trials we  Cases Disposed off by Co  Cases Pending Trial at E  Conviction Rate (Col.15/  \
+0                   1193                      1359                      9760                       8.0      
+1                     18                        18                       612                      77.8      
+2                   2242                      2330                     16719                      12.0      
+
+   Pendency Percentage (Col  
+0                   87.8     
+1                   97.1     
+2                   87.8     
+
+--- S3 cac_court_disposal_crimehead_2022_NCRB_4A5.csv: 69 rows x 22 columns
+  Sl. No.             Crime Head  Cases Pending Trial from  Cases Sent for Trial dur  Total Cases for Trial (C  \
+0       1                 Murder                  10044                      1089                     11133      
+1     1.1  Murder with Rape/P...                    597                       111                       708      
+2     1.2           Other Murder                   9447                       978                     10425      
+
+   Cases Abated by Court -   Cases Withdrawn from Pro  Cases Compounded or Comp  Cases Disposed off by Pl  \
+0                     19                         0                         0                         0      
+1                      0                         0                         0                         0      
+2                     19                         0                         0                         0      
+
+   Cases Quashed - Col.(10)  Cases Disposed off witho  Cases Stayed or Sent to   Cases Convicted Out of C  \
+0                      0                        19                         0                       188      
+1                      0                         0                         0                        26      
+2                      0                        19                         0                       162      
+
+   Cases Convicted Out of C  Cases Convicted (Col.13+  Cases Discharged - Col.(  Cases Acquitted - Col.(1  \
+0                     16                       204                         9                       140      
+1                      8                        34                         0                         8      
+2                      8                       170                         9                       132      
+
+   Cases in which Trials we  Cases Disposed off by Co  Cases Pending Trial at E  Conviction Rate (Col.15/  \
+0                    353                       372                     10761                      57.8      
+1                     42                        42                       666                      81.0      
+2                    311                       330                     10095                      54.7      
+
+   Pendency Percentage (Col  
+0                   96.7     
+1                   94.1     
+2                   96.8     
+
+--- S4 ipc_pending_trial_age_2020_NCRB_18A7.csv: 62 rows x 9 columns
+  Si. No. (Col. 1)    Crime Head (Col. 2)  Cases Pending Trial - (C  Period of Cases Pending   \
+0                1                 Murder                 222367                     14205      
+1                2  Culpable Homicide ...                  22649                      1842      
+2                3  Causing Death by N...                 653077                     72899      
+
+   Period of Cases Pending   Period of Cases Pending   Period of Cases Pending   Period of Cases Pending   \
+0                  31552                     80860                     56581                     28417      
+1                   3473                      8701                      5494                      2546      
+2                 122993                    248353                    135376                     59777      
+
+   Period of Cases Pending   
+0                  10752     
+1                    593     
+2                  13679     
+
+--- S5 ftsc_disposal_rate_oct2023_RS262.csv: 31 rows x 6 columns
+  Sl. No.      State/UT  Total Number of Function  Cases Instituted since t  Cumulative Disposal sinc  \
+0       1  Chhattisgarh                     15                      6475                      4144      
+1       2       Gujarat                     35                     16157                      9913      
+2       3       Mizoram                      3                       252                       157      
+
+   Rate of Disposal  
+0             64.00  
+1             61.35  
+2             62.30  
+
+--- S6 ftsc_pendency_conviction_trialtime_2025_RS270.csv: 33 rows x 6 columns
+  Sl. No.        State/UT  Functional FTSCs includi  Pendency as on 31-12-202  Conviction Rate January   \
+0       1  Andhra Pradesh                     16                      5970                      3.66      
+1       2           Assam                     17                      6588                     17.25      
+2       3           Bihar                     54                     23333                     10.83      
+
+   Average Time taken for T  
+0                  257.0     
+1                  940.0     
+2                  941.0     
+  [json saved] data/processed/topic2_ftsc_semistructured.json
+
+JSON flattened with json_normalize -> (32, 9); nested keys: ['state', 'ftsc.functional_courts.dec_2025',
+    'ftsc.functional_courts.oct_2023', 'ftsc.workload.pending_dec_2025', 'ftsc.performance.conviction_rate_2025',
+    'ftsc.performance.avg_trial_days_2024', 'ftsc.cumulative.instituted', 'ftsc.cumulative.disposed',
+    'ftsc.cumulative.disposal_rate_pct']
+            state  functional_courts.dec_2025  functional_courts.oct_2023  workload.pending_dec_2025  \
+0  Andhra Pradesh               16                        16.0                        5970             
+1           Assam               17                        17.0                        6588             
+2           Bihar               54                        46.0                       23333             
+
+   performance.conviction_rate_2025  performance.avg_trial_days_2024  cumulative.instituted  cumulative.disposed  \
+0             3.66                             257.0                          11082.0                 3709.0       
+1            17.25                             940.0                           9516.0                 4587.0       
+2            10.83                             941.0                          26714.0                 9393.0       
+
+   cumulative.disposal_rate_pct  
+0            33.47               
+1            48.20               
+2            35.16               
+records without a 2023 block: 2
+
+========================================================================================
+2. VERACITY AUDIT - every published total and ratio recomputed
+========================================================================================
+  [PASS] 4A.6 total for trial = carried over + sent this year 
+  [PASS] 4A.6 pending at year end = total - disposed by court 
+  [PASS] 4A.6 trials completed = convicted + discharged + acquitted 
+  [PASS] 4A.6 published pendency % = recomputed (+-0.1) 
+  [PASS] 4A.6 States + UTs add up to All-India (541,800)
+  [FLAG] 18A.7 age bands add up to cases pending -> ['Riots']: bands sum to 502,725, published 502,726
+  [PASS] RS262 disposal rate = disposed / instituted x 100 
+  [FLAG] RS270 no trial time where zero FTSCs function -> ['Jharkhand']
+  [PASS] S1 every CVR / CPP within [0, 100] 
+  NOTE: units with 0 functional FTSCs report 0% conviction / 0 days -> recoded as 'not applicable' (NaN).
+  [json saved] outputs/topic2/veracity_audit.json
+
+========================================================================================
+3a. ENTITY RESOLUTION, CONFLICT RESOLUTION & MULTI-SOURCE INTEGRATION
+========================================================================================
+raw names not found in S2: {'S1': [], 'S5': ['Tamilnadu'], 'S6': []}
+after canonicalisation    : {'S1': [], 'S5': [], 'S6': []}
+conflicting functional-FTSC counts (2023 vs 2025): 10 States -> latest official figure used for capacity
+                      state  ftsc_courts_2023  ftsc_courts_2025
+Andaman and Nicobar Islands               NaN                 0
+          Arunachal Pradesh               NaN                 0
+                      Bihar              46.0                54
+                    Haryana              16.0                18
+                  Jharkhand              22.0                 0
+                  Karnataka              31.0                30
+                     Kerala              54.0                55
+                Maharashtra              20.0                37
+                 Tamil Nadu              14.0                20
+                West Bengal               3.0                 8
+integrated master table: 36 States/UTs x 16 attributes; missing cells:
+disposal_rate_2023    6
+ftsc_courts_2025      4
+ftsc_pending_2025     7
+ftsc_cvr_2025         7
+trial_days_2024       7
+
+========================================================================================
+3b. MISSING VALUES - Mean, Median, k-NN, Regression (masking experiment)
+========================================================================================
+25 of 173 known cells hidden (seeded) and re-imputed:
+                method   RMSE    MAE
+            k-NN (k=5) 15.728  9.103
+                Median 20.232 15.020
+Regression (iterative) 20.789 11.364
+                  Mean 21.246 16.920
+best = k-NN (k=5); genuine gaps imputed: [('Ladakh', 2016, 55.4), ('Ladakh', 2017, 51.7), ('Ladakh', 2018, 61.3),
+    ('Ladakh', 2019, 58.7), ('Lakshadweep', 2016, 19.2), ('Lakshadweep', 2017, 20.6), ('Lakshadweep', 2018, 26.1)]
+(Ladakh pre-2019 is structurally missing: used only inside multivariate methods)
+  [figure saved] outputs/topic2/figures/t2_01_imputation_comparison.png
+
+========================================================================================
+3c. OUTLIERS - Z-score and Tukey IQR fences
+========================================================================================
+                    variable  n         |z|>3                                      |z|>2          Tukey fences  \
+CAC cases pending trial 2022 36 Uttar Pradesh Madhya Pradesh, Maharashtra, Uttar Pradesh [-29,167.1, 50,333.9]   
+    Avg FTSC trial days 2024 29             -                                      Delhi     [-160.0, 1,600.0]   
+  CAC conviction rate % 2022 36             -                                Lakshadweep        [-38.5, 104.6]   
+         CAW pendency % 2020 36        Ladakh                                     Ladakh         [84.5, 104.1]   
+
+                            Tukey outliers  
+Madhya Pradesh, Maharashtra, Uttar Pradesh  
+                                     Delhi  
+                                         -  
+                        Ladakh, Puducherry  
+Large States (UP, MH, MP) are outliers of scale, not errors: kept, and robust scaling is used downstream.
+  [figure saved] outputs/topic2/figures/t2_02_outliers.png
+
+========================================================================================
+3d. NOISE SMOOTHING BY BINNING (equal-frequency bins)
+========================================================================================
+                  bin  raw_days  by_bin_mean  by_bin_boundary
+state                                                        
+Puducherry         Q1     180.0        373.0            180.0
+Andhra Pradesh     Q1     257.0        373.0            180.0
+Chhattisgarh       Q1     333.0        373.0            180.0
+Madhya Pradesh     Q1     380.0        373.0            500.0
+Telangana          Q1     435.0        373.0            500.0
+Himachal Pradesh   Q1     435.0        373.0            500.0
+Tamil Nadu         Q1     466.0        373.0            500.0
+Odisha             Q1     500.0        373.0            500.0
+Uttarakhand        Q2     512.0        598.0            512.0
+Goa                Q2     548.0        598.0            512.0
+Maharashtra        Q2     575.0        598.0            512.0
+Haryana            Q2     575.0        598.0            512.0
+Punjab             Q2     590.0        598.0            512.0
+Chandigarh         Q2     593.0        598.0            512.0
+Kerala             Q2     796.0        598.0            796.0
+Karnataka          Q3     817.0        890.0            817.0
+Uttar Pradesh      Q3     861.0        890.0            817.0
+Rajasthan          Q3     880.0        890.0            940.0
+Meghalaya          Q3     910.0        890.0            940.0
+West Bengal        Q3     910.0        890.0            940.0
+Jammu and Kashmir  Q3     913.0        890.0            940.0
+Assam              Q3     940.0        890.0            940.0
+Bihar              Q4     941.0       1293.0            941.0
+Mizoram            Q4    1155.0       1293.0            941.0
+Nagaland           Q4    1185.0       1293.0            941.0
+Gujarat            Q4    1293.0       1293.0           1640.0
+Manipur            Q4    1350.0       1293.0           1640.0
+Tripura            Q4    1484.0       1293.0           1640.0
+Delhi              Q4    1640.0       1293.0           1640.0
+
+========================================================================================
+3e. REDUNDANCY - Pearson r and chi-square
+========================================================================================
+Most correlated attribute pairs:
+         attribute A         attribute B      r
+cac_total_for_trial     cac_pending_end  0.999
+       cac_cvr_2022 cac_acquittal_share -0.978
+      cac_new_share        caw_cpp_2020 -0.845
+       caw_cvr_2020       ftsc_cvr_2025  0.698
+       cac_cvr_2022       ftsc_cvr_2025  0.610
+cac_acquittal_share       ftsc_cvr_2025 -0.591
+cac_acquittal_share        caw_cvr_2020 -0.586
+      cac_new_share     trial_days_2024 -0.562
+-> total_for_trial and pending_end are duplicates (r > 0.99): pending_end dropped from models.
+  [figure saved] outputs/topic2/figures/t2_03_correlation_heatmap.png
+cac_pendency_band  <=90%  90-95%  >95%
+region                                
+Central                2       1     1
+East                   1       0     3
+North                  5       2     1
+North-East             4       2     2
+South                  6       0     2
+West                   1       2     1
+Region x pendency band: chi2 = 10.60, dof = 10, p = 0.389, Cramer's V = 0.384; 100% of expected counts < 5
+
+========================================================================================
+3f. LEAKAGE-FREE scikit-learn PIPELINE
+========================================================================================
+target: CAC pendency 2022 > median (89.8%), classes [18 18]
+                                                 setup  balanced_accuracy    sd
+Leakage-free Pipeline (preprocessing inside each fold)              0.730 0.133
+       Leakage-free Pipeline - decision tree (depth 2)              0.588 0.128
+    LEAKY: imputer/scaler fitted on all rows before CV              0.725 0.119
+                LEAKY: target-derived feature included              0.846 0.116
+log-odds coefficients (robust-scaled):
+ disposal_rate_2023        -0.713
+caw_cpp_trend             -0.673
+cac_share_without_trial   -0.643
+cac_total_for_trial       -0.202
+cac_new_share             -0.154
+cac_cvr_2022               0.099
+caw_cpp_2020               0.188
+trial_days_2024            0.432
+caw_cvr_2020               0.526
+
+========================================================================================
+4a. OUTLIER-ROBUST NORMALISATION (median / IQR) vs Z-score
+========================================================================================
+mean 16,339, SD 21,993 | median 6,207, IQR 21,787
+                     raw  z_score  robust
+state                                    
+Ladakh                10    -0.74   -0.28
+Arunachal Pradesh    630    -0.71   -0.26
+Jharkhand           6166    -0.46   -0.00
+Odisha             22421     0.28    0.74
+Madhya Pradesh     68853     2.39    2.88
+Maharashtra        74000     2.62    3.11
+Uttar Pradesh      89306     3.32    3.81
+
+========================================================================================
+4b. DIMENSIONALITY REDUCTION - PCA
+========================================================================================
+explained variance %: {'PC1': 53.7, 'PC2': 19.3, 'PC3': 9.5, 'PC4': 9.2, 'PC5': 3.8, 'PC6': 3.5, 'PC7': 0.8, 'PC8': 0.1}
+    -> 4 PCs keep 90%
+                          PC1   PC2
+caw_cpp_2020             0.72 -0.09
+caw_cvr_2020            -0.11  0.51
+cac_cvr_2022             0.13  0.49
+cac_cpp_2022             0.17  0.36
+cac_share_without_trial  0.09 -0.29
+cac_acquittal_share     -0.14 -0.50
+cac_new_share           -0.61  0.03
+cac_total_for_trial      0.17 -0.17
+  [figure saved] outputs/topic2/figures/t2_04_pca.png
+
+========================================================================================
+4c. HAAR WAVELETS - compressing pendency-age profiles (6 bands padded to 8)
+========================================================================================
+ coefficients_kept compression  energy_retained_%  mean_RMSE  max_RMSE
+                 2       4.0:1             77.217      0.096     0.159
+                 3       2.7:1             90.092      0.062     0.100
+                 4       2.0:1             96.771      0.032     0.053
+                 8       1.0:1            100.000      0.000     0.000
+  [figure saved] outputs/topic2/figures/t2_05_haar_wavelet.png
+
+========================================================================================
+4d. NUMEROSITY - parametric (log-log) regression
+========================================================================================
+log(pending) = -0.154 + 1.0059 log(total for trial), R^2 = 0.9989  (36 rows -> 2 parameters); mean State CAW pendency
+    rises 1.60 pp per year
+
+========================================================================================
+4e. NUMEROSITY - k-Means prototypes
+========================================================================================
+small-base units excluded (< 500 cases for trial): ['Chandigarh', 'Dadra and Nagar Haveli and Daman and Diu', 'Ladakh',
+    'Lakshadweep', 'Nagaland', 'Puducherry', 'Sikkim']
+silhouette by k: {3: 0.295, 4: 0.281, 5: 0.28, 6: 0.32} -> k = 6
+   cac_cpp_2022  cac_cvr_2022  caw_cpp_2020  caw_cvr_2020  cac_share_without_trial  n  \
+0          97.0          67.2          99.2          33.4                      0.4  4   
+1          86.9          23.8          93.6          20.3                      3.3  8   
+2          89.5          39.0          96.5          20.0                     15.6  3   
+3          91.4          53.2          92.3          50.1                      2.9  6   
+4          95.2          13.9          98.2           7.0                      2.7  6   
+5          86.6          19.0          87.0          16.0                     12.7  2   
+
+                                                                 members  
+0                         Arunachal Pradesh, Bihar, Manipur, Uttarakhand  
+1  Assam, Haryana, Karnataka, Kerala, Madhya Pradesh, Punjab, Tamil N...  
+2                                       Himachal Pradesh, Tripura, Delhi  
+3  Chhattisgarh, Jharkhand, Meghalaya, Mizoram, Rajasthan, Uttar Pradesh  
+4      Goa, Gujarat, Maharashtra, Odisha, West Bengal, Jammu and Kashmir  
+5                                              Andhra Pradesh, Telangana  
+
+========================================================================================
+4f. NUMEROSITY - stratified sampling by region
+========================================================================================
+n = 70 of 176
+                 population  stratified  simple_random
+region                                                
+Central               0.114       0.114          0.086
+East                  0.114       0.114          0.157
+North                 0.205       0.200          0.243
+North-East            0.227       0.229          0.186
+South                 0.227       0.229          0.243
+West                  0.114       0.114          0.086
+mean of caw_cpp      88.379      87.733         88.846
+
+========================================================================================
+4g. SUPERVISED (ENTROPY) DISCRETISATION
+========================================================================================
+trial_days_2024: cut points [839.  926.5]
+high_cac_pendency   0  1
+trial_days_2024         
+(-inf, 839.0]      11  5
+(839.0, 926.5]      0  5
+(926.5, inf]        3  5
+caw_cpp_2020: cut points [96.9]
+high_cac_pendency   0  1
+caw_cpp_2020            
+(-inf, 96.9]       18  9
+(96.9, inf]         0  9
+
+========================================================================================
+4h. OLAP CUBES
+========================================================================================
+ROLL-UP State -> Region (mean CPP):
+ year        2016  2017  2018  2019  2020
+region                                  
+North       83.8  82.0  84.6  85.9  90.5
+Central     84.0  85.3  88.2  86.0  94.2
+East        91.6  93.4  94.4  94.4  97.3
+North-East  83.8  84.8  88.0  89.0  94.4
+West        88.6  88.2  88.3  90.1  94.9
+South       87.5  86.7  88.0  87.8  90.0
+ROLL-UP Region -> All-India: {2016: 86.1, 2017: 86.1, 2018: 88.1, 2019: 88.5, 2020: 92.9}
+DRILL-DOWN East -> States:
+ year         2016  2017  2018  2019  2020
+state                                    
+Bihar        94.3  95.5  97.3  96.1  99.4
+Jharkhand    83.5  86.5  88.1  88.3  92.2
+Odisha       92.3  94.7  94.7  96.5  98.9
+West Bengal  96.3  97.0  97.5  96.8  98.8
+SLICE year = 2020 (top 5):
+             state     region  caw_cpp  caw_cvr
+Arunachal Pradesh North-East     99.9     25.0
+            Bihar       East     99.4     43.9
+          Manipur North-East     98.9     22.2
+           Odisha       East     98.9      9.2
+      West Bengal       East     98.8      2.0
+DICE region in {North, Central} and year in {2019, 2020}:
+                   caw_cpp       caw_cvr      
+year                 2019  2020    2019  2020
+state                                        
+Chandigarh           83.6  92.9    32.8  26.8
+Chhattisgarh         83.0  92.4    32.3  37.5
+Delhi                92.5  98.1    40.7  47.4
+Haryana              81.3  96.6    16.1  16.1
+Himachal Pradesh     92.5  96.5    19.1  20.0
+Jammu and Kashmir    88.9  95.8     3.4   3.4
+Ladakh                NaN  59.2     NaN  70.0
+Madhya Pradesh       83.0  93.3    26.5  33.2
+Punjab               76.8  93.4    23.1  25.1
+Rajasthan            85.8  91.5    45.5  47.5
+Uttar Pradesh        92.4  93.8    55.2  61.0
+Uttarakhand          85.4  97.2    50.6  41.8
+PIVOT year x region (mean conviction rate):
+ region  North  Central  East  North-East  West  South
+year                                                 
+2016     20.4     38.4  14.9        42.5   7.8   18.6
+2017     22.8     49.7  18.8        42.0   9.7    9.0
+2018     24.9     45.5  16.9        43.1   9.8   17.6
+2019     25.8     41.2  18.5        44.2   7.0   20.8
+2020     32.0     43.4  26.5        39.2  10.3   28.4
+CUBE 2 ROLL-UP crime head -> group x age band:
+ age_band                                           m3_6   m6_12     y1_3     y3_5   y5_10  y10plus
+group                                                                                             
+Miscellaneous IPC Crimes                         497678  673589  1132945   520298  222013    68544
+Offences Affecting the Human Body                521537  916103  1816797  1098390  517998   141107
+Offences Relating to Documents & Property Marks   32645   70661   173853   120937   65043    25662
+Offences against Property                        142336  285871   694959   397059  188503    67704
+Offences against Public Tranquillity              50490   92819   205634   133453   63418    22292
+Offences against the State                           14      54      168      162      78      101
+Other IPC crimes                                 269033  423363   744092   425866  211819    74604
+CUBE 2 SLICE age > 10 years, women/child-related heads:
+                                          crime_head  cases
+                Cruelty by Husband or his Relatives  21827
+Assault on Women with Intent to Outrage her Modesty   7540
+                           Kidnapping and Abduction   6636
+                                               Rape   3973
+                     Insult to the Modesty of Women   1374
+                                       Dowry Deaths    952
+                             Attempt to Commit Rape    592
+                 Selling of Minors for Prostitution     82
+                                  Human Trafficking     45
+                  Buying of Minors for Prostitution      4
+
+========================================================================================
+5a. DISTRIBUTIONS - histogram, ECDF, box, violin
+========================================================================================
+      count   mean   50%   std   min    max
+year                                       
+2016   35.0  86.09  87.0  8.38  60.7  100.0
+2017   35.0  86.13  88.0  9.80  67.1  100.0
+2018   35.0  88.11  90.3  8.54  68.2  100.0
+2019   35.0  88.51  88.9  6.91  75.9   99.4
+2020   36.0  92.92  94.0  7.06  59.2   99.9
+  [figure saved] outputs/topic2/figures/t2_06_distributions.png
+
+========================================================================================
+5b. HYPOTHESIS TESTS
+========================================================================================
+H1 CAW pendency ~ year: F = 4.111, p = 0.00331, eta^2 = 0.088; Levene p = 0.017; Kruskal-Wallis p = 0.000992
+   paired Wilcoxon 2016 vs 2020: p = 8.38e-06, median change +8.0 pp
+H2 CAC pendency 2022 ~ region: F = 0.506, p = 0.769, eta^2 = 0.078; Levene p = 0.886; Kruskal-Wallis p = 0.586
+H3 Pearson r = -0.077, p = 0.691, n = 29; Spearman p = 0.594
+H4 relatedness x age band: chi2 = 5,880.13, dof = 5, p = 0, Cramer's V = 0.021; 0% of expected counts < 5
+   older than 3 years: women/child-related 33.3% vs other 33.3%
+            count   mean  median    std
+region                                 
+North           8  88.84   89.75   6.91
+Central         4  92.22   91.75   4.59
+East            4  94.52   96.30   4.14
+North-East      8  90.25   91.70   6.81
+West            4  88.60   93.50  11.55
+South           8  89.79   87.85   5.52
+  [figure saved] outputs/topic2/figures/t2_07_anova_region_and_h3.png
+
+========================================================================================
+5c. PENDENCY AGE PROFILE & BOTTLENECKS
+========================================================================================
+                                                     m3_6  m6_12  y1_3  y3_5  y5_10  y10plus
+crime_head                                                                                  
+Rape                                                 10.2   18.7  38.8  21.1    8.8      2.5
+Attempt to Commit Rape                                8.8   17.5  36.8  22.7   10.6      3.6
+Assault on Women with Intent to Outrage her Modesty  11.2   21.5  39.4  18.6    7.5      1.8
+Cruelty by Husband or his Relatives                   9.2   16.5  36.6  22.8   11.6      3.4
+Dowry Deaths                                         10.0   18.5  37.2  23.4    9.0      1.9
+Kidnapping and Abduction                             10.7   19.4  38.2  20.9    8.2      2.6
+Insult to the Modesty of Women                        9.2   17.6  40.6  21.2    7.9      3.4
+ALL cognizable IPC                                   11.5   18.8  36.4  20.6    9.7      3.1
+  [figure saved] outputs/topic2/figures/t2_08_pendency_age_profile.png
+Total cases for trial    588214
+Disposed by courts        46414
+Trials completed          44340
+Convicted                 14890
+Acquitted                 27374
+Discharged                 2076
+Pending at year end      541800
+years to clear at 2022 pace: 11.7 (All-India); worst States:
+state
+Uttarakhand          38.6
+Arunachal Pradesh    34.0
+West Bengal          33.1
+Delhi                32.5
+Bihar                31.9
+Gujarat              23.9
+Odisha               21.5
+Manipur              19.5
+POCSO: 239,188 pending, CVR 31.7%, CPP 89.2%, acquitted 18,202 vs convicted 8,909
+
+========================================================================================
+5d. EXECUTIVE DASHBOARD
+========================================================================================
+  [figure saved] outputs/topic2/figures/t2_09_executive_dashboard.png
+
+========================================================================================
+6. KEY NUMBERS
+========================================================================================
+{
+ "caw_cpp_2016": 89.8,
+ "caw_cpp_2020": 95.5,
+ "caw_cvr_2016": 18.9,
+ "caw_cvr_2020": 29.8,
+ "cac_total_for_trial": 588214,
+ "cac_disposed": 46414,
+ "cac_pending": 541800,
+ "cac_cpp": 92.1,
+ "years_to_clear": 11.67320205110527,
+ "trial_days_min": 180.0,
+ "trial_days_max": 1640.0
+}
+  [json saved] outputs/topic2/results.json
